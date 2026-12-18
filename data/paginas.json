@@ -1,6 +1,6 @@
 {
   "status": "implementado",
-  "paginas_conteudo": 9,
+  "paginas_conteudo": 11,
   "paginas_apoio": 1,
   "paginas": [
     {
@@ -12,19 +12,19 @@
       "contato_principal": "arranjos",
       "whatsapp_flutuante": "arranjos",
       "fonte": "conteudo/home.md",
-      "texto_atualizado_em": "2026-11-02",
+      "texto_atualizado_em": "2026-12-17",
       "imagem": "/imagens/paginas/inicio-abertura.png"
     },
     {
       "id": "sobre",
-      "titulo": "Sobre Nós",
+      "titulo": "Quem somos",
       "url": "/sobre/",
       "tipo": "institucional",
       "conteudo_status": "redigido",
       "contato_principal": "arranjos",
       "whatsapp_flutuante": "arranjos",
       "fonte": "conteudo/sobre.md",
-      "texto_atualizado_em": "2026-11-02",
+      "texto_atualizado_em": "2026-12-17",
       "imagem": "/imagens/paginas/sobre-abertura.png"
     },
     {
@@ -54,6 +54,18 @@
       "imagem": "/imagens/paginas/sao-paulo-abertura.png"
     },
     {
+      "id": "campogrande",
+      "titulo": "Psicólogo homem em Campo Grande–MS",
+      "url": "/campo-grande-ms/",
+      "tipo": "local",
+      "profissional": "leandro",
+      "conteudo_status": "redigido_para_revisao",
+      "contato_principal": "leandro",
+      "whatsapp_flutuante": "leandro",
+      "fonte": "conteudo/campo-grande-ms.md",
+      "texto_atualizado_em": "2026-12-16"
+    },
+    {
       "id": "remoto",
       "titulo": "Atendimento Remoto",
       "url": "/atendimento-remoto/",
@@ -62,12 +74,22 @@
       "contato_principal": null,
       "contatos_cards": [
         "bernardo",
-        "raphael"
+        "raphael",
+        "leandro"
       ],
       "whatsapp_flutuante": null,
       "fonte": "conteudo/atendimento-remoto.md",
       "texto_atualizado_em": "2026-11-02",
       "imagem": "/imagens/paginas/atendimento-online-abertura.png"
+    },
+    {
+      "id": "artigos",
+      "titulo": "Artigos",
+      "url": "/artigos/",
+      "tipo": "indice",
+      "conteudo_status": "redigido",
+      "contato_principal": "arranjos",
+      "whatsapp_flutuante": "arranjos"
     },
     {
       "id": "artigo-preferencia",
@@ -78,7 +100,12 @@
       "conteudo_status": "redigido_revisar_extensao",
       "contato_principal": "arranjos",
       "whatsapp_flutuante": "arranjos",
-      "imagem": "/imagens/paginas/artigo-ja-pensou.png"
+      "imagem": "/imagens/paginas/artigo-ja-pensou.png",
+      "publicado_em": "2026-10-29",
+      "atualizado_em": "2026-10-29",
+      "autor": "bernardo",
+      "revisor": null,
+      "tema": "Primeiros passos"
     },
     {
       "id": "artigo-homens",
@@ -89,7 +116,12 @@
       "conteudo_status": "redigido_revisar_extensao",
       "contato_principal": "arranjos",
       "whatsapp_flutuante": "arranjos",
-      "imagem": "/imagens/paginas/artigo-para-homens.png"
+      "imagem": "/imagens/paginas/artigo-para-homens.png",
+      "publicado_em": "2026-10-29",
+      "atualizado_em": "2026-10-29",
+      "autor": "bernardo",
+      "revisor": null,
+      "tema": "Masculinidades"
     },
     {
       "id": "artigo-mulheres",
@@ -100,7 +132,12 @@
       "conteudo_status": "redigido_revisar_extensao",
       "contato_principal": "arranjos",
       "whatsapp_flutuante": "arranjos",
-      "imagem": "/imagens/paginas/artigo-para-mulheres.png"
+      "imagem": "/imagens/paginas/artigo-para-mulheres.png",
+      "publicado_em": "2026-10-29",
+      "atualizado_em": "2026-10-29",
+      "autor": "bernardo",
+      "revisor": null,
+      "tema": "Para mulheres"
     },
     {
       "id": "artigo-escolha",
@@ -111,7 +148,12 @@
       "conteudo_status": "redigido_adaptado_para_revisao",
       "contato_principal": "arranjos",
       "whatsapp_flutuante": "arranjos",
-      "imagem": "/imagens/paginas/artigo-como-escolher.png"
+      "imagem": "/imagens/paginas/artigo-como-escolher.png",
+      "publicado_em": "2026-11-07",
+      "atualizado_em": "2026-11-07",
+      "autor": "bernardo",
+      "revisor": null,
+      "tema": "Primeiros passos"
     },
     {
       "id": "artigo-acp",
@@ -120,7 +162,12 @@
       "url": "/artigos/terapia-abordagem-centrada-na-pessoa/",
       "fonte": "como-e-a-terapia-com-um-psicologo-homem-da-acp.md",
       "conteudo_status": "redigido_adaptado_para_revisao",
-      "imagem": "/imagens/paginas/artigo-abordagem-centrada.png"
+      "imagem": "/imagens/paginas/artigo-abordagem-centrada.png",
+      "publicado_em": "2026-11-07",
+      "atualizado_em": "2026-11-07",
+      "autor": "bernardo",
+      "revisor": null,
+      "tema": "Como funciona a terapia"
     },
     {
       "id": "artigo-casal",
@@ -129,7 +176,12 @@
       "url": "/artigos/psicologo-homem-terapia-de-casal/",
       "fonte": "como-escolher-um-psicologo-homem-para-terapia-de-casal.md",
       "conteudo_status": "redigido_adaptado_para_revisao",
-      "imagem": "/imagens/paginas/artigo-terapia-de-casal.png"
+      "imagem": "/imagens/paginas/artigo-terapia-de-casal.png",
+      "publicado_em": "2026-11-07",
+      "atualizado_em": "2026-11-07",
+      "autor": "bernardo",
+      "revisor": null,
+      "tema": "Casais e famílias"
     },
     {
       "id": "artigo-familia",
@@ -138,7 +190,12 @@
       "url": "/artigos/psicologo-homem-terapia-familiar/",
       "fonte": "como-escolher-um-psicologo-homem-para-terapia-familiar.md",
       "conteudo_status": "redigido_adaptado_para_revisao",
-      "imagem": "/imagens/paginas/artigo-terapia-familiar.png"
+      "imagem": "/imagens/paginas/artigo-terapia-familiar.png",
+      "publicado_em": "2026-11-07",
+      "atualizado_em": "2026-11-07",
+      "autor": "bernardo",
+      "revisor": null,
+      "tema": "Casais e famílias"
     },
     {
       "id": "privacidade",
@@ -151,5 +208,6 @@
       "fonte": "conteudo/privacidade.md"
     }
   ],
-  "observacao_imagens": "Campo \"imagem\": arquivo mestre em public/. Imagens de ambiência, sem texto alternativo (decorativas). Abertura em 4:5; capas de artigo em 3:2."
+  "observacao_imagens": "Campo \"imagem\": arquivo mestre em public/. Imagens de ambiência, sem texto alternativo (decorativas). Abertura em 4:5; capas de artigo em 3:2.",
+  "observacao_artigos": "Artigos: publicado_em e atualizado_em (AAAA-MM-DD) aparecem na página e no Google; autor e revisor são ids de profissionais em data/site.json (revisor null = não exibido); tema agrupa o \"Leia também\" e a lista de /artigos/. Datas iniciais = data de redação; ajustar para a data real de publicação no lançamento."
 }

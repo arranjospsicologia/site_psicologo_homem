@@ -24,7 +24,7 @@ Se você procura um psicólogo homem em Vitória, conheça **Bernardo Carielo**.
 
 Bernardo é formado em Psicologia pela Universidade Federal do Espírito Santo e tem formação em Abordagem Centrada na Pessoa pelo EncontroACP. Atende presencialmente em Vitória e também online.
 
-Na ACP, a conversa acompanha a experiência de quem procura atendimento. Há espaço para explorar o que você está vivendo, reconhecer sentimentos e pensar nas relações e escolhas que fazem parte da sua vida.
+Na terapia, a conversa acompanha a experiência de quem procura atendimento. Há espaço para explorar o que você está vivendo, reconhecer sentimentos e pensar nas relações e escolhas que fazem parte da sua vida.
 
 Você pode chegar com uma questão definida ou com algo que ainda está difícil de explicar. O contato inicial pode ajudar a esclarecer como funciona o atendimento e quais horários estão disponíveis.
 

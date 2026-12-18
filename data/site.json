@@ -10,7 +10,7 @@
       "url": "/"
     },
     {
-      "rotulo": "Sobre",
+      "rotulo": "Quem somos",
       "url": "/sobre/"
     },
     {
@@ -19,51 +19,13 @@
     },
     {
       "rotulo": "Artigos",
-      "tipo": "submenu",
-      "url": null,
-      "itens": [
-        {
-          "rotulo": "Já pensou por que você busca um psicólogo homem?",
-          "url": "/artigos/ja-pensou-por-que-voce-busca-um-psicologo-homem/",
-          "status": "redigido_revisar_extensao"
-        },
-        {
-          "rotulo": "Para homens que buscam terapia",
-          "url": "/artigos/para-homens-que-buscam-terapia/",
-          "status": "redigido_revisar_extensao"
-        },
-        {
-          "rotulo": "Para mulheres que buscam um psicólogo homem",
-          "url": "/artigos/para-mulheres-que-buscam-um-psicologo-homem/",
-          "status": "redigido_revisar_extensao"
-        },
-        {
-          "rotulo": "Como escolher um psicólogo homem com quem você se sinta à vontade?",
-          "url": "/artigos/como-escolher-um-psicologo-homem/",
-          "status": "redigido_adaptado_para_revisao"
-        },
-        {
-          "rotulo": "Como funciona a terapia na Abordagem Centrada na Pessoa?",
-          "url": "/artigos/terapia-abordagem-centrada-na-pessoa/",
-          "status": "redigido_adaptado_para_revisao"
-        },
-        {
-          "rotulo": "Como escolher um psicólogo homem para terapia de casal?",
-          "url": "/artigos/psicologo-homem-terapia-de-casal/",
-          "status": "redigido_adaptado_para_revisao"
-        },
-        {
-          "rotulo": "Como escolher um psicólogo homem para terapia familiar?",
-          "url": "/artigos/psicologo-homem-terapia-familiar/",
-          "status": "redigido_adaptado_para_revisao"
-        }
-      ]
+      "url": "/artigos/"
     }
   ],
-  "hub_artigos": false,
+  "hub_artigos": true,
   "rodape": {
     "todas_as_paginas": true,
-    "organizacao": "Psicólogo Homem é organizado pela Arranjos Psicologia para facilitar o acesso a profissionais de excelência.",
+    "organizacao": "Psicólogo Homem é organizado pela Arranjos Psicologia e reúne psicólogos homens de diferentes cidades do Brasil.",
     "link_organizacao": "arranjos",
     "ajuda": "Ficou com alguma dúvida? Entre em contato.",
     "contato": "arranjos",
@@ -112,6 +74,10 @@
           {
             "valor": "sao-paulo-sp",
             "rotulo": "São Paulo–SP"
+          },
+          {
+            "valor": "campo-grande-ms",
+            "rotulo": "Campo Grande–MS"
           }
         ],
         "opcoes_dinamicas": "Cidades dos cadastros confirmados incluídos na listagem"
@@ -274,6 +240,70 @@
       ],
       "endereco_presencial": "Rua Vergueiro, 3153, 4º andar — Vila Mariana, São Paulo–SP, CEP 04101-300",
       "fonte_cadastro": "Instagram e ficha do Google informados pelo usuário em 2026-11-07"
+    },
+    {
+      "id": "leandro",
+      "nome_exibicao": "Leandro Nonato",
+      "foto": "/imagens/profissionais/leandro-nonato-psicologo-homem-campo-grande-ms.png",
+      "foto_alt": "Leandro Nonato, psicólogo em Campo Grande, MS",
+      "foto_uso": "enviada_pelo_usuario_2026-12-16",
+      "cidade": "Campo Grande",
+      "uf": "MS",
+      "pagina_local": "/campo-grande-ms/",
+      "contato": "leandro",
+      "abordagem": "Abordagem Centrada na Pessoa",
+      "cadastro_detalhado": "completo_a_confirmar",
+      "servicos": [
+        {
+          "servico_id": "psicoterapia-individual",
+          "modalidades": [
+            "online",
+            "presencial"
+          ]
+        },
+        {
+          "servico_id": "psicoterapia-casais",
+          "modalidades": [
+            "online",
+            "presencial"
+          ]
+        },
+        {
+          "servico_id": "grupos",
+          "modalidades": [
+            "online",
+            "presencial"
+          ]
+        }
+      ],
+      "servicos_status": "grupos confirmado pelo usuário em 2026-12-16; demais extraídos do site/Doctoralia",
+      "foto_aviso_publico": false,
+      "crp": "14/07892-7",
+      "nome_registro": "Leandro Nonato Ramalho",
+      "formacao": [
+        "Graduação em Psicologia pela Universidade Federal de Mato Grosso do Sul",
+        "Formação em Psicoterapia Clínica na Abordagem Centrada na Pessoa"
+      ],
+      "formacao_observacao": "O site dele cita também pós-graduação em Bioneuroemoção, Focalização do Relacionamento Interior, Decodificação Biológica dos Sintomas, Psicologia do Dinheiro e Meta-PNL; não incluídas até decisão do usuário.",
+      "endereco_presencial": "Rua Nero Lerina da Silva, 74 — Chácara Cachoeira, Campo Grande–MS, CEP 79040-382",
+      "redes": [
+        {
+          "rede": "instagram",
+          "usuario": "leandrononato.psi",
+          "url": "https://www.instagram.com/leandrononato.psi/"
+        },
+        {
+          "rede": "site",
+          "usuario": "leandrononato.com.br",
+          "url": "https://leandrononato.com.br/"
+        }
+      ],
+      "redes_status": "extraido_do_site_a_confirmar_2026-12-16",
+      "fonte_cadastro": "https://leandrononato.com.br/ e https://www.doctoralia.com.br/perfil/leandro-nonato-ramalho (consultados em 2026-12-16); CRP do Instagram",
+      "crp_fonte": "Instagram @leandrononato.psi, informado pelo usuário em 2026-12-16",
+      "atuacao_masculinidades": "Organizou o Coletivo MASSA (Masculinidades Autênticas, Sensíveis, Saudáveis e Acolhedoras) de 2018 a 2022; não organiza mais (confirmado pelo usuário em 2026-12-16)",
+      "experiencia": "Consultório particular há 11 anos (Doctoralia, consultado em 2026-12-16)",
+      "endereco_status": "CEP a confirmar: 79040-382 (site dele) x 79040-043 (Doctoralia)"
     }
   ],
   "conteudo_paginas": {
@@ -281,7 +311,8 @@
     "sobre": "conteudo/sobre.md",
     "vitoria": "conteudo/vitoria-es.md",
     "saopaulo": "conteudo/sao-paulo-sp.md",
-    "remoto": "conteudo/atendimento-remoto.md"
+    "remoto": "conteudo/atendimento-remoto.md",
+    "campogrande": "conteudo/campo-grande-ms.md"
   },
   "manual_desenvolvimento": "MANUAL-CRIACAO-DO-SITE.md",
   "design": {
@@ -335,11 +366,12 @@
   },
   "documento_historico": "docs/historico/DECISOES-ARQUITETURA-2026-09-19.md",
   "artigos": {
-    "autoria": "Bernardo Carielo",
+    "autoria": "Padrão quando o artigo não indica autor em data/paginas.json (campo \"autor\", id do profissional).",
     "revisao": "Demais profissionais do projeto; creditar a revisão somente depois de realizada",
     "revisao_final": "Cada publicação será revisada pelo usuário com o site pronto",
     "titulo_quarto_artigo": "provisório até a revisão final",
-    "extensao_alvo_palavras": "350–500, proposta de trabalho"
+    "extensao_alvo_palavras": "350–500, proposta de trabalho",
+    "autor_padrao": "bernardo"
   },
   "grupos": {
     "pagina_dedicada": false,

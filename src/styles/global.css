@@ -329,3 +329,15 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 600;
   color: var(--ph-azul);
 }
+
+/* ---------- Transição entre páginas ----------
+ * Navegação entre páginas do próprio site com um esmaecimento curto, só com
+ * CSS (View Transitions entre documentos). Navegadores sem suporte trocam de
+ * página normalmente. O cabeçalho fica parado durante a troca. Desligado com
+ * movimento reduzido. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation-duration: 180ms; animation-timing-function: ease; }
+  .cabecalho { view-transition-name: cabecalho; }
+}

@@ -15,7 +15,7 @@ function embaralhar<T>(lista: T[]): T[] {
   return a;
 }
 
-function ordemDaVisita(ids: string[]): string[] {
+export function ordemDaVisita(ids: string[]): string[] {
   try {
     const salva = JSON.parse(sessionStorage.getItem(CHAVE_ORDEM) ?? 'null') as string[] | null;
     // Reaproveita o sorteio se ele cobrir exatamente os mesmos profissionais.

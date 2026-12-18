@@ -1,0 +1,25 @@
+---
+/** Os artigos mais recentes, para a página inicial, com link para /artigos/. */
+import CardArtigo from './CardArtigo.astro';
+import Icone from './Icone.astro';
+import { artigos } from '../lib/dados';
+import { url } from '../lib/caminhos';
+
+interface Props { quantidade?: number }
+const { quantidade = 3 } = Astro.props;
+const lista = artigos.slice(0, quantidade);
+---
+<ul class="artigos-recentes">
+  {lista.map((a) => <li><CardArtigo artigo={a} /></li>)}
+</ul>
+<p class="artigos-recentes__todos">
+  <a href={url('/artigos/')}>Ver todos os artigos<Icone nome="seta-direita" classe="ph-icon--p" /></a>
+</p>
+
+<style>
+  .artigos-recentes { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 16px; }
+  .artigos-recentes li { margin: 0; }
+  @media (min-width: 720px) { .artigos-recentes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .artigos-recentes__todos { margin: 20px 0 0; }
+  .artigos-recentes__todos a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; }
+</style>

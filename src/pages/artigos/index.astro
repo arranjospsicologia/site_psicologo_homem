@@ -1,0 +1,134 @@
+---
+/** Índice dos artigos: mais recentes primeiro, com tema, autoria e data. */
+import Base from '../../layouts/Base.astro';
+import CardArtigo from '../../components/CardArtigo.astro';
+import BotaoContato from '../../components/BotaoContato.astro';
+import { artigos, seoDe, autorDe } from '../../lib/dados';
+import { contatoDaPagina } from '../../lib/contatos';
+import { urlAbsoluta } from '../../lib/caminhos';
+
+const seo = seoDe('artigos');
+
+// Autores com artigo publicado, em ordem alfabética, para o filtro.
+const autores = [...new Map(artigos.map((a) => autorDe(a)).filter((p) => !!p).map((p) => [p!.id, p!.nome_exibicao])).entries()]
+  .sort((a, b) => a[1].localeCompare(b[1], 'pt-BR'));
+const contato = contatoDaPagina('artigos', 'principal')!;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      name: seo.titulo,
+      description: seo.descricao,
+      url: urlAbsoluta('/artigos/', Astro.site),
+      inLanguage: 'pt-BR',
+      hasPart: artigos.map((a) => ({
+        '@type': 'Article',
+        headline: a.titulo,
+        url: urlAbsoluta(a.url, Astro.site),
+        datePublished: a.publicado_em,
+        author: autorDe(a) ? { '@type': 'Person', name: autorDe(a)!.nome_registro ?? autorDe(a)!.nome_exibicao } : undefined,
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Início', item: urlAbsoluta('/', Astro.site) },
+        { '@type': 'ListItem', position: 2, name: 'Artigos', item: urlAbsoluta('/artigos/', Astro.site) },
+      ],
+    },
+  ],
+};
+---
+<Base paginaId="artigos" tipoPagina="indice" jsonLd={jsonLd}>
+  <section class="abertura" aria-labelledby="titulo-pagina">
+    <div class="recipiente leitura">
+      <h1 id="titulo-pagina">Artigos</h1>
+      <p>Textos de psicólogos homens sobre terapia, masculinidades, relações e as notícias do país. Cada artigo é assinado por quem escreveu e revisado por outro participante.</p>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-recentes">
+    <div class="recipiente">
+      <h2 id="t-recentes">Mais recentes</h2>
+      <div data-busca-artigos>
+        <form class="busca" data-busca hidden role="search" aria-label="Buscar artigos">
+          <div class="busca__campo">
+            <label for="busca-texto">Buscar no título</label>
+            <input id="busca-texto" type="search" name="q" data-busca-texto autocomplete="off" placeholder="Ex.: paternidade, ansiedade" />
+          </div>
+          <div class="busca__campo">
+            <label for="busca-autor">Autor</label>
+            <select id="busca-autor" name="autor" data-busca-autor>
+              <option value="todos">Todos os autores</option>
+              {autores.map(([id, nome]) => <option value={id}>{nome}</option>)}
+            </select>
+          </div>
+        </form>
+
+        <p class="busca__contagem" role="status" aria-live="polite" data-contagem></p>
+
+        <ul class="indice-artigos">
+          {artigos.map((a) => (
+            <li data-artigo data-titulo={a.titulo} data-autor={autorDe(a)?.id ?? ''}><CardArtigo artigo={a} resumo /></li>
+          ))}
+        </ul>
+
+        <div class="busca__vazia" data-vazio hidden>
+          <p>Nenhum artigo encontrado com essa busca.</p>
+          <button class="botao botao--secundario" type="button" data-limpar>Limpar busca</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--pedra" aria-labelledby="t-conversar">
+    <div class="recipiente leitura">
+      <h2 id="t-conversar">Quer conversar com um psicólogo?</h2>
+      <p>Fale com a gente pelo WhatsApp. Ajudamos você a encontrar o profissional certo.</p>
+      <div class="acoes">
+        <BotaoContato contato={contato} rotulo="Conversar com um psicólogo" paginaId="artigos" tipoPagina="indice" posicionamento="conteudo" />
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { iniciarBuscaArtigos } from '../../scripts/busca-artigos';
+  iniciarBuscaArtigos();
+</script>
+
+<style>
+  .busca { display: grid; gap: 16px; padding: 20px; margin: 0 0 16px; background: var(--ph-pedra); border-radius: var(--ph-raio-bloco); }
+  .busca__campo { display: grid; gap: 6px; align-content: start; }
+  .busca label { font-weight: 600; color: var(--ph-azul); }
+  .busca input, .busca select {
+    appearance: none;
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 14px;
+    border: 1.5px solid var(--ph-azul);
+    border-radius: var(--ph-raio-botao);
+    background-color: var(--ph-giz);
+    color: var(--ph-grafite);
+    font: inherit;
+  }
+  .busca select {
+    padding-right: 44px;
+    background-image: linear-gradient(45deg, transparent 50%, var(--ph-azul) 50%), linear-gradient(135deg, var(--ph-azul) 50%, transparent 50%);
+    background-position: calc(100% - 22px) 50%, calc(100% - 16px) 50%;
+    background-size: 6px 6px;
+    background-repeat: no-repeat;
+  }
+  .busca input:focus-visible, .busca select:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--ph-pedra), 0 0 0 6px var(--ph-azul); }
+  .busca__contagem { font-weight: 600; color: var(--ph-azul); margin: 0 0 16px; min-height: 1.65em; }
+  .busca__vazia { padding: 24px; border: 1.5px dashed var(--ph-pedra); border-radius: var(--ph-raio-bloco); }
+  .busca__vazia p { margin: 0 0 12px; }
+  .indice-artigos li[hidden] { display: none; }
+  @media (min-width: 768px) {
+    .busca { grid-template-columns: 2fr 1fr; padding: 24px; column-gap: 24px; }
+  }
+  .indice-artigos { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+  .indice-artigos li { margin: 0; }
+</style>

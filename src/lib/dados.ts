@@ -36,12 +36,18 @@ export interface Pagina {
   conteudo_status: string;
   /** Imagem de ambiência (arquivo mestre em public/). */
   imagem?: string;
+  /** Artigos: datas AAAA-MM-DD, autor e revisor (ids de profissionais) e tema. */
+  publicado_em?: string;
+  atualizado_em?: string;
+  autor?: string;
+  revisor?: string | null;
+  tema?: string;
 }
 
 export const dadosSite = site;
 export const dadosContatos = contatos;
 export const servicos = servicosCatalogo.servicos as { id: string; rotulo: string }[];
-export const paginas = paginasJson.paginas as Pagina[];
+export const paginas = paginasJson.paginas as unknown as Pagina[];
 
 const colator = new Intl.Collator('pt-BR', { sensitivity: 'base' });
 
@@ -84,4 +90,35 @@ export function textoModalidades(m: Modalidade[]): string {
   if (tem('online')) return 'Online';
   if (tem('presencial')) return 'Presencial';
   return '';
+}
+
+/* ---------- Artigos ---------- */
+
+const autorPadrao = (site as { artigos?: { autor_padrao?: string } }).artigos?.autor_padrao ?? 'bernardo';
+
+/** Artigos publicados, do mais recente para o mais antigo. */
+export const artigos = paginas
+  .filter((p) => p.tipo === 'artigo')
+  .slice()
+  .sort((a, b) => (b.publicado_em ?? '').localeCompare(a.publicado_em ?? '') || colator.compare(a.titulo, b.titulo));
+
+export function autorDe(p: Pagina): Profissional | undefined {
+  return profissionais.find((x) => x.id === (p.autor ?? autorPadrao));
+}
+export function revisorDe(p: Pagina): Profissional | undefined {
+  return p.revisor ? profissionais.find((x) => x.id === p.revisor) : undefined;
+}
+
+/** "29 de outubro de 2026" (data AAAA-MM-DD lida sem fuso). */
+export function dataPorExtenso(iso?: string): string {
+  if (!iso) return '';
+  const [a, m, d] = iso.split('-').map(Number);
+  return new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(a, m - 1, d)));
+}
+
+/** Artigos relacionados: mesmo tema primeiro, depois os mais recentes. */
+export function relacionados(p: Pagina, quantidade = 3): Pagina[] {
+  const outros = artigos.filter((x) => x.id !== p.id);
+  const mesmo = outros.filter((x) => p.tema && x.tema === p.tema);
+  return [...mesmo, ...outros.filter((x) => !mesmo.includes(x))].slice(0, quantidade);
 }

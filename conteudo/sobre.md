@@ -7,11 +7,17 @@ cta_principal: sobre.principal
 whatsapp_flutuante: sobre.flutuante
 ---
 
-# Sobre o Psicólogo Homem
+# Quem somos
 
-Escolher com quem conversar sobre a própria vida é uma decisão pessoal. O Psicólogo Homem nasceu para facilitar uma busca específica: a de quem, neste momento, gostaria de fazer terapia com um homem.
+Somos um grupo de psicólogos homens de diferentes cidades do Brasil. Atendemos homens e mulheres que preferem, neste momento, conversar com um homem, e escrevemos para levar informação e um olhar maduro sobre o que é ser homem hoje.
 
-Reunimos profissionais e suas informações para que você possa conhecer possibilidades de atendimento, presencial ou online, e escolher por onde começar. O site é dirigido a homens e mulheres, com diferentes histórias, dúvidas e motivos para procurar psicoterapia.
+O grupo é fechado e formado por recomendação. Cada participante atende no próprio consultório e também online, e conduz os próprios atendimentos: o site aproxima você de quem pode escutá-lo.
+
+## Masculinidades, no plural
+
+Não existe uma única forma de ser homem. Família, raça, sexualidade, idade, trabalho e história de vida participam dessa experiência. Por isso falamos em masculinidades, no plural.
+
+O grupo é aberto a psicólogos de diferentes orientações sexuais e identidades de gênero, inclusive homens trans, e a perspectivas diversas sobre masculinidades. Alguns de nós têm experiência com rodas de conversa e grupos de homens.
 
 ## Sua preferência pode fazer parte da escolha
 
@@ -19,22 +25,34 @@ Ao procurar um psicólogo, algumas pessoas consideram características com as qu
 
 Essa escolha merece respeito. Ela não estabelece uma hierarquia entre psicólogos homens e psicólogas mulheres: o gênero, por si só, não determina a qualidade do trabalho. A relação com cada profissional será construída no encontro, na maneira como você se sente escutado e no espaço que encontra para falar do que importa.
 
-## Uma abordagem centrada na pessoa
+## Como trabalhamos
 
-Os profissionais apresentados trabalham com a **Abordagem Centrada na Pessoa**, conhecida como ACP. Nessa perspectiva, a qualidade da relação terapêutica tem lugar central: o psicólogo busca compreender a experiência de quem atende com empatia, autenticidade e respeito.
+Todos os participantes têm a prática clínica orientada pela **Abordagem Centrada na Pessoa**, conhecida como ACP. Nessa forma de terapia, a qualidade da relação tem lugar central: o psicólogo busca compreender a sua experiência com empatia, autenticidade e respeito, sem uma ideia pronta de como você deveria ser.
 
-O trabalho considera seus sentimentos, suas perguntas e o sentido que as situações têm para você. A proposta é favorecer a compreensão de si e a autonomia para reconhecer possibilidades e fazer escolhas próprias, com apoio ao longo desse processo.
+O trabalho considera seus sentimentos, suas perguntas e o sentido que as situações têm para você. A proposta é favorecer a compreensão de si e a autonomia para fazer escolhas próprias, com apoio ao longo do processo.
 
-## Conheça as possibilidades
+[Como funciona a terapia na Abordagem Centrada na Pessoa](/artigos/terapia-abordagem-centrada-na-pessoa/)
 
-Você pode começar pela localização do atendimento presencial ou conhecer os profissionais que atendem online. As apresentações ajudam a aproximar sua busca de uma pessoa concreta, com uma história e uma forma de trabalhar.
+## Como escrevemos
 
-O serviço que você procura também faz parte dessa escolha. Psicoterapia individual, de casais, de famílias e coordenação de grupos são possibilidades que podem variar de um profissional para outro. Nos cards, você encontra as ofertas confirmadas; na lista de profissionais, pode filtrar por localização e serviço.
+Os artigos do site respondem a dúvidas de quem procura terapia e comentam notícias e debates do país sobre masculinidades, saúde mental, paternidade, violência e relações.
+
+- Cada artigo é assinado por quem escreveu, com nome completo e CRP.
+- Nenhum artigo é publicado sem a revisão de outro participante.
+- Todo texto passa por uma revisão ética, à luz do Código de Ética Profissional do Psicólogo e das resoluções do Conselho Federal de Psicologia.
+- A inteligência artificial pode apoiar a pesquisa e a revisão. Quem assina revisa, assume e responde pelo conteúdo.
+- Não prometemos resultados, não fazemos diagnósticos a distância e não expomos pessoas atendidas.
+
+[Ler os artigos](/artigos/)
+
+## Conheça os profissionais
+
+Você pode começar pela cidade do atendimento presencial ou conhecer quem atende online. Na lista de profissionais, é possível filtrar por localização e pelo serviço que você procura.
 
 [Conhecer os profissionais](/atendimento-remoto/)
 
-Se quiser conversar antes de escolher, entre em contato. Você pode começar pelas suas dúvidas.
+Se preferir, fale com a gente. Ajudamos você a encontrar o profissional certo.
 
-**Entrar em contato**
+**Conversar com um psicólogo**
 
 <!-- Botão principal: sobre.principal, em data/contatos.json. -->

@@ -10,7 +10,7 @@ const { rotaAtual } = Astro.props;
 
 interface ItemMenu { rotulo: string; url: string | null; tipo?: string; itens?: { rotulo: string; url: string }[] }
 const menu = dadosSite.menu as ItemMenu[];
-const atual = (u: string | null) => (u && u === rotaAtual ? 'page' : undefined);
+const atual = (u: string | null) => (u && (u === rotaAtual || (u === '/artigos/' && rotaAtual.startsWith('/artigos/'))) ? 'page' : undefined);
 const artigoAtivo = (i: ItemMenu) => i.itens?.some((s) => s.url === rotaAtual);
 ---
 <header class="cabecalho" data-cabecalho>

@@ -1,0 +1,18 @@
+---
+/** Texto de apoio sob o botão da abertura: orientação do contato, atalho para mulheres e cidades atendidas. */
+import { profissionais, cidadeUf } from '../lib/dados';
+
+interface Props { ancoraMulheres?: string }
+const { ancoraMulheres = '#mulheres-tambem-nos-procuram' } = Astro.props;
+const cidades = [...new Set(profissionais.map(cidadeUf))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+---
+<p class="apoio__orientacao">Pelo WhatsApp. A gente ajuda você a encontrar o profissional certo.</p>
+<p class="apoio__mulheres">Atendemos homens e mulheres. <a href={ancoraMulheres}>É mulher e prefere um psicólogo homem?</a></p>
+<p class="apoio__cidades">{cidades.join(' · ')} · online em todo o Brasil</p>
+
+<style>
+  .apoio__orientacao { margin: -12px 0 20px; font-size: 0.9375rem; color: var(--ph-cinza); }
+  .apoio__mulheres { margin: 0 0 6px; font-size: 1rem !important; }
+  .apoio__mulheres a { font-weight: 600; }
+  .apoio__cidades { margin: 0; font-size: 0.875rem; color: var(--ph-cinza); }
+</style>

@@ -35,6 +35,10 @@
 /identidade-visual/icones/*.json
 /identidade-visual/icones/README.md
 
+# Documento interno para membros (não versionar; ignorado também pela regra /*)
+/PROPOSTA-DO-SITE.md
+/Proposta-Psicologo-Homem.pdf
+
 # Gerados
 node_modules/
 dist/

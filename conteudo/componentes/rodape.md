@@ -5,7 +5,7 @@ contato: rodape
 origem_da_mensagem: pagina_atual
 ---
 
-Psicólogo Homem é organizado pela [Arranjos Psicologia](https://arranjospsicologia.com.br/) para facilitar o acesso a profissionais de excelência.
+Psicólogo Homem é organizado pela [Arranjos Psicologia](https://arranjospsicologia.com.br/) e reúne psicólogos homens de diferentes cidades do Brasil.
 
 Ficou com alguma dúvida? **Entre em contato.**
 

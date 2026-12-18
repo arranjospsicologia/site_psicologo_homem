@@ -1,0 +1,46 @@
+---
+/** Card de artigo: tema, título, autoria e data. Usado na página inicial e em /artigos/. */
+import { autorDe, dataPorExtenso, seoDe, type Pagina } from '../lib/dados';
+import { url } from '../lib/caminhos';
+
+interface Props { artigo: Pagina; resumo?: boolean; nivel?: 'h2' | 'h3' }
+const { artigo: a, resumo = false, nivel = 'h3' } = Astro.props;
+const autor = autorDe(a);
+const Titulo = nivel;
+---
+<article class="card-artigo">
+  {a.tema && <p class="card-artigo__tema">{a.tema}</p>}
+  <Titulo class="card-artigo__titulo"><a href={url(a.url)}>{a.titulo}</a></Titulo>
+  {resumo && <p class="card-artigo__resumo">{seoDe(a.id).descricao}</p>}
+  <p class="card-artigo__meta">
+    {autor && <span>{autor.nome_exibicao}</span>}
+    {a.publicado_em && <time datetime={a.publicado_em}>{dataPorExtenso(a.publicado_em)}</time>}
+  </p>
+</article>
+
+<style>
+  .card-artigo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: 100%;
+    padding: 20px;
+    background: var(--ph-giz);
+    border: var(--ph-borda);
+    border-radius: var(--ph-raio-bloco);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .card-artigo:hover, .card-artigo:focus-within { transform: translateY(-2px); box-shadow: 0 8px 20px rgb(34 56 70 / 0.12); border-color: var(--ph-azul); }
+  .card-artigo__tema { margin: 0; font-size: 0.8125rem; font-weight: 700; color: var(--ph-cobre); }
+  .card-artigo__titulo { margin: 0; font-family: var(--ph-fonte-editorial); font-weight: 500; font-size: 1.25rem; line-height: 1.3; }
+  .card-artigo__titulo::before { display: none; }
+  .card-artigo__titulo a { text-decoration: none; color: var(--ph-azul); }
+  /* O card inteiro é clicável pelo link do título. */
+  .card-artigo__titulo a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+  .card-artigo__titulo a:focus-visible { outline: none; }
+  .card-artigo:focus-within { outline: 3px solid var(--ph-foco); outline-offset: 3px; }
+  .card-artigo__resumo { margin: 0; font-size: 0.9375rem; line-height: 1.55; }
+  .card-artigo__meta { margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 0.8125rem; color: var(--ph-cinza); }
+  .card-artigo__meta span + time::before { content: '·'; margin-right: 10px; }
+</style>

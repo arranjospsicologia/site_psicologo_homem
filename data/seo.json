@@ -3,12 +3,12 @@
   "sufixo_titulo": "Psicólogo Homem",
   "paginas": {
     "home": {
-      "titulo": "Psicólogo homem presencial e online",
-      "descricao": "Para você que busca um psicólogo homem: profissionais da Abordagem Centrada na Pessoa, com atendimento presencial em Vitória e São Paulo e online em todo o Brasil."
+      "titulo": "Psicólogos homens presencial e online",
+      "descricao": "Psicólogos homens para homens e mulheres, com atendimento presencial em Vitória, São Paulo e Campo Grande e online em todo o Brasil. Fale com a gente e encontre o profissional."
     },
     "sobre": {
-      "titulo": "Sobre o projeto",
-      "descricao": "Por que o Psicólogo Homem existe: facilitar a busca de homens e mulheres que preferem conversar com um psicólogo homem, com respeito à sua escolha e autonomia."
+      "titulo": "Quem somos",
+      "descricao": "Um grupo de psicólogos homens que atende homens e mulheres e escreve sobre masculinidades, no plural. Conheça como trabalhamos e como escrevemos."
     },
     "vitoria": {
       "titulo": "Psicólogo homem em Vitória–ES · Bernardo Carielo",
@@ -18,8 +18,12 @@
       "titulo": "Psicólogo homem em São Paulo–SP · Raphael Coimbra",
       "descricao": "Raphael Coimbra, psicólogo (CRP 06/219272) em São Paulo–SP. Abordagem Centrada na Pessoa, com atendimento presencial e online."
     },
+    "campogrande": {
+      "titulo": "Psicólogo homem em Campo Grande–MS · Leandro Nonato",
+      "descricao": "Leandro Nonato, psicólogo (CRP 14/07892-7) em Campo Grande–MS. Abordagem Centrada na Pessoa, com atendimento presencial e online."
+    },
     "remoto": {
-      "titulo": "Psicólogo homem online · atendimento em todo o Brasil",
+      "titulo": "Psicólogos homens: atendimento online e presencial",
       "descricao": "Conheça psicólogos homens que atendem online, de qualquer região do Brasil. Filtre por localização do profissional e pelo serviço que você procura."
     },
     "artigo-preferencia": {
@@ -27,7 +31,7 @@
       "descricao": "Uma reflexão sobre a preferência por um psicólogo homem: o que você espera desse encontro e por que se sentir acolhido importa na terapia."
     },
     "artigo-homens": {
-      "titulo": "Para homens que buscam terapia",
+      "titulo": "Terapia para homens: masculinidades, sentimentos e vínculos",
       "descricao": "Masculinidades, sentimentos e vínculos: como a terapia pode ser um espaço para homens explorarem suas experiências, no próprio ritmo."
     },
     "artigo-mulheres": {
@@ -57,6 +61,10 @@
     "artigo-familia": {
       "titulo": "Psicólogo homem para terapia familiar: como escolher",
       "descricao": "Quem vai participar, como o profissional organiza o atendimento e o sigilo: o que considerar ao escolher um psicólogo homem para terapia familiar."
+    },
+    "artigos": {
+      "titulo": "Artigos sobre terapia e masculinidades",
+      "descricao": "Textos de psicólogos homens sobre terapia, masculinidades, relações e as notícias do país, assinados e revisados pelos participantes."
     }
   }
 }

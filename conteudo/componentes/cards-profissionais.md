@@ -42,6 +42,25 @@ Formação avançada em prática da psicologia clínica na Abordagem Centrada na
 
 [Conhecer o atendimento em São Paulo](/sao-paulo-sp/)
 
+## Leandro Nonato
+
+**Leandro Nonato Ramalho · Psicólogo · CRP 14/07892-7**  
+Campo Grande–MS · Atendimento online
+
+Formado em Psicologia pela UFMS, com formação em psicoterapia clínica na Abordagem Centrada na Pessoa e 11 anos de consultório. Organizou o Coletivo MASSA, de rodas de conversa sobre masculinidades. Um espaço para falar do que você sente, inclusive do que ainda não tem nome, e explorar suas relações e questões pessoais no seu ritmo.
+
+<!-- Campo visível do card: Serviços oferecidos. Renderizar as ofertas confirmadas em profissionais.leandro.servicos com rótulos de data/servicos.json e modalidade online/presencial de cada uma. Aguardar confirmação do cadastro; não publicar este comentário nem preencher serviços por suposição. -->
+
+**Conversar com Leandro**
+
+<!-- Botão principal do card: remoto.cards.leandro, em data/contatos.json. -->
+
+**Redes sociais**
+
+<!-- Link secundário: redes confirmadas de Leandro no cadastro. -->
+
+[Conhecer o atendimento em Campo Grande](/campo-grande-ms/)
+
 <!-- Microtextos de interface: aplicar as entradas abaixo ao estado correspondente, sem renderizá-las como um bloco adicional de conteúdo. -->
 
 ## Textos dos estados da listagem

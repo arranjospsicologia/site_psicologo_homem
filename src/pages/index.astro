@@ -2,35 +2,88 @@
 import Base from '../layouts/Base.astro';
 import Secoes from '../components/Secoes.astro';
 import BotaoContato from '../components/BotaoContato.astro';
-import LinkBotao from '../components/LinkBotao.astro';
 import PainelMarca from '../components/PainelMarca.astro';
 import ImagemAmbiente from '../components/ImagemAmbiente.astro';
+import ApoioAbertura from '../components/ApoioAbertura.astro';
+import ListaCompacta from '../components/ListaCompacta.astro';
+import ArtigosRecentes from '../components/ArtigosRecentes.astro';
 import { lerDocumento, textoFonte } from '../lib/conteudo';
 import { contatoDaPagina } from '../lib/contatos';
 import { pagina } from '../lib/dados';
+import { urlAbsoluta } from '../lib/caminhos';
 
 const p = pagina('home');
-const doc = lerDocumento(textoFonte(p.fonte!), { faq: ['Algumas dúvidas antes de começar'] });
+const faqTitulo = 'Algumas dúvidas antes de começar';
+const doc = lerDocumento(textoFonte(p.fonte!), { faq: [faqTitulo] });
 const contato = contatoDaPagina('home', 'principal')!;
+const siteUrl = Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site).href : undefined;
+
+// Perguntas frequentes também como dados estruturados (FAQPage).
+const faq = doc.secoes.find((s) => s.titulo === faqTitulo)?.blocos.find((b) => b.tipo === 'faq');
+const textoSimples = (html: string) => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'Psicólogo Homem',
-  url: Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site).href : undefined,
-  inLanguage: 'pt-BR',
-  publisher: { '@type': 'Organization', name: 'Arranjos Psicologia', url: 'https://arranjospsicologia.com.br/' },
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'Psicólogo Homem',
+      url: siteUrl,
+      inLanguage: 'pt-BR',
+      publisher: { '@id': siteUrl ? `${siteUrl}#organizacao` : undefined },
+    },
+    {
+      '@type': 'Organization',
+      '@id': siteUrl ? `${siteUrl}#organizacao` : undefined,
+      name: 'Psicólogo Homem',
+      url: siteUrl,
+      logo: urlAbsoluta('/apple-touch-icon.png', Astro.site),
+      parentOrganization: { '@type': 'Organization', name: 'Arranjos Psicologia', url: 'https://arranjospsicologia.com.br/' },
+    },
+    ...(faq && faq.tipo === 'faq' ? [{
+      '@type': 'FAQPage',
+      mainEntity: faq.itens.map((i) => ({
+        '@type': 'Question',
+        name: i.pergunta,
+        acceptedAnswer: { '@type': 'Answer', text: textoSimples(i.html) },
+      })),
+    }] : []),
+  ],
 };
 ---
 <Base paginaId="home" tipoPagina={p.tipo} jsonLd={jsonLd} imagemOg={p.imagem ? '/og/pagina/home.jpg' : undefined}>
-  <Secoes
-    doc={doc}
-    acoes={{
-      'Entre em contato': { C: BotaoContato, props: { contato, rotulo: 'Entre em contato', paginaId: 'home', tipoPagina: p.tipo, posicionamento: 'abertura' } },
-      'Conheça os profissionais': { C: LinkBotao, props: { href: '/atendimento-remoto/', rotulo: 'Conheça os profissionais', icone: 'profissionais' } },
-    }}
-    laterais={{ abertura: p.imagem
-      ? { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true } }
-      : { C: PainelMarca } }}
-    destaque={['algumas-duvidas-antes-de-comecar']}
-  />
+  <div class="inicio">
+    <Secoes
+      doc={doc}
+      acoes={{
+        'Conversar com um psicólogo': { C: BotaoContato, props: { contato, rotulo: 'Conversar com um psicólogo', paginaId: 'home', tipoPagina: p.tipo, posicionamento: 'abertura' } },
+      }}
+      comentarios={[
+        { padrao: /^Componente apoio da abertura/i, C: ApoioAbertura },
+        { padrao: /^Componente lista compacta/i, C: ListaCompacta },
+        { padrao: /^Componente artigos recentes/i, C: ArtigosRecentes },
+      ]}
+      laterais={{
+        abertura: p.imagem
+          ? { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true } }
+          : { C: PainelMarca },
+        'mulheres-tambem-nos-procuram': { C: ImagemAmbiente, props: { arquivo: '/imagens/paginas/artigo-para-mulheres.png', variante: 'detalhe' } },
+      }}
+      destaque={['conheca-os-profissionais', 'artigos']}
+    />
+  </div>
 </Base>
+
+<style>
+  /* Profissionais e artigos usam a largura toda, não a coluna de leitura. */
+  .inicio :global(#conheca-os-profissionais .leitura),
+  .inicio :global(#artigos .leitura) { max-width: none; }
+  .inicio :global(#conheca-os-profissionais .leitura > p),
+  .inicio :global(#artigos .leitura > p:first-of-type) { max-width: var(--ph-largura-leitura); }
+  /* Três pontos para mulheres, lado a lado em telas largas. */
+  .inicio :global(#mulheres-tambem-nos-procuram ul) { list-style: none; padding: 0; display: grid; gap: 16px; margin: 20px 0 24px; }
+  .inicio :global(#mulheres-tambem-nos-procuram li) { margin: 0; padding-top: 10px; border-top: 2px solid var(--ph-cobre); font-size: 0.9375rem; line-height: 1.55; }
+  .inicio :global(#mulheres-tambem-nos-procuram li strong) { display: block; color: var(--ph-azul); font-size: 1rem; margin-bottom: 4px; }
+  @media (min-width: 720px) { .inicio :global(#mulheres-tambem-nos-procuram ul) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .inicio :global(#mulheres-tambem-nos-procuram .ambiente--detalhe) { max-width: none; }
+</style>

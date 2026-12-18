@@ -23,17 +23,17 @@ Se você procura um psicólogo homem em São Paulo, conheça **Raphael Coimbra**
 
 **Raphael Fernandes Coimbra · Psicólogo · CRP 06/219272**
 
-Raphael é psicólogo em São Paulo, com formação avançada em prática da psicologia clínica na **Abordagem Centrada na Pessoa** e especialização em luto e rompimento de vínculos. Na ACP, a sua experiência orienta a conversa: o que você sente, como vive suas relações e o que deseja compreender sobre si.
+Raphael é psicólogo em São Paulo, com formação avançada em prática da psicologia clínica na Abordagem Centrada na Pessoa e especialização em luto e rompimento de vínculos. No atendimento, a conversa parte da sua experiência: o que você sente, como vive suas relações e o que deseja compreender sobre si.
 
 Você pode procurar terapia para elaborar uma situação específica, conversar sobre algo que tem se repetido ou dedicar atenção a uma parte da vida que está pedindo cuidado. O atendimento oferece espaço para explorar essas questões no seu ritmo.
 
-Ao conhecer o profissional e conversar sobre sua procura, você pode começar a perceber o que espera da relação terapêutica.
+Perdas, separações e rupturas de vínculo costumam pedir tempo e um espaço seguro para serem elaboradas. Você pode trazer o que está vivendo agora ou algo que ainda pesa, mesmo que tenha acontecido há muito tempo.
 
 **Conhecer suas redes sociais**
 
 <!-- Link secundário: redes confirmadas de Raphael no cadastro. -->
 
-## Atendimento presencial em São Paulo
+## Atendimento presencial na Vila Mariana
 
 <!-- Inserir antes do endereço o componente Serviços oferecidos com as categorias confirmadas de Raphael e suas modalidades. Usar o mesmo cadastro dos cards; não presumir atendimento infantil, de casais, de famílias ou coordenação de grupos. -->
 
@@ -45,9 +45,9 @@ Para saber sobre os horários e combinar seu atendimento presencial, converse co
 
 <!-- Link de localização: endereço confirmado de Raphael no cadastro. -->
 
-## Comece pelo que você deseja saber
+## Antes da primeira sessão
 
-Pergunte sobre o funcionamento das sessões e conte o que está buscando, com o nível de detalhe que fizer sentido para você.
+No primeiro contato, você pode perguntar sobre horários, valores e funcionamento das sessões, presenciais ou online, e contar só o que quiser sobre o que está buscando.
 
 **Conversar com Raphael**
 

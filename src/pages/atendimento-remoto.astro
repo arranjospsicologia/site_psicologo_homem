@@ -3,11 +3,14 @@ import Base from '../layouts/Base.astro';
 import Secoes from '../components/Secoes.astro';
 import ListaProfissionais from '../components/ListaProfissionais.astro';
 import ImagemAmbiente from '../components/ImagemAmbiente.astro';
+import BotaoContato from '../components/BotaoContato.astro';
+import { contatoDaPagina } from '../lib/contatos';
 import { lerDocumento, textoFonte, paragrafos } from '../lib/conteudo';
 import { pagina } from '../lib/dados';
 
 const p = pagina('remoto');
 const doc = lerDocumento(textoFonte(p.fonte!));
+const contato = contatoDaPagina('remoto', 'principal')!;
 const secaoLista = doc.secoes.find((s) => s.titulo === 'Escolha com quem conversar');
 if (!secaoLista?.id) throw new Error('Seção da listagem não encontrada em atendimento-remoto.md');
 // Linhas de opções ("Todos · ...") são instruções de composição; as opções vêm do cadastro.
@@ -16,6 +19,8 @@ const [textoLocalizacao, textoCombinacao] = paragrafos(secaoLista).filter((h) =>
 <Base paginaId="remoto" tipoPagina={p.tipo} imagemOg={p.imagem ? '/og/pagina/remoto.jpg' : undefined}>
   <Secoes
     doc={doc}
+    acoes={{ 'Conversar com um psicólogo': { C: BotaoContato, props: { contato, rotulo: 'Conversar com um psicólogo', paginaId: 'remoto', tipoPagina: p.tipo, posicionamento: 'conteudo' } } }}
+    destaque={['prefere-ajuda-para-escolher']}
     substituir={{ [secaoLista.id]: { C: ListaProfissionais, props: { textoLocalizacao, textoCombinacao } } }}
     laterais={p.imagem ? { abertura: { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true } } } : {}}
   />
