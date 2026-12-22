@@ -20,6 +20,8 @@ export interface Profissional {
   abordagem: string;
   crp?: string;
   formacao?: string[];
+  /** Experiência profissional, um item por linha do perfil. */
+  experiencia?: string[];
   endereco_presencial?: string | null;
   redes?: Rede[];
   foto: string;
@@ -42,6 +44,8 @@ export interface Pagina {
   autor?: string;
   revisor?: string | null;
   tema?: string;
+  /** Artigos: houve auxílio de IA? null = ainda não informado. */
+  ia?: boolean | null;
 }
 
 export const dadosSite = site;
@@ -104,6 +108,10 @@ export const artigos = paginas
 
 export function autorDe(p: Pagina): Profissional | undefined {
   return profissionais.find((x) => x.id === (p.autor ?? autorPadrao));
+}
+/** Artigos assinados por um profissional, do mais recente para o mais antigo. */
+export function artigosDe(id: string): Pagina[] {
+  return artigos.filter((a) => autorDe(a)?.id === id);
 }
 export function revisorDe(p: Pagina): Profissional | undefined {
   return p.revisor ? profissionais.find((x) => x.id === p.revisor) : undefined;

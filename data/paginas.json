@@ -104,7 +104,8 @@
       "publicado_em": "2026-10-29",
       "atualizado_em": "2026-10-29",
       "autor": "bernardo",
-      "revisor": null,
+      "revisor": "bernardo",
+      "ia": true,
       "tema": "Primeiros passos"
     },
     {
@@ -120,7 +121,8 @@
       "publicado_em": "2026-10-29",
       "atualizado_em": "2026-10-29",
       "autor": "bernardo",
-      "revisor": null,
+      "revisor": "bernardo",
+      "ia": true,
       "tema": "Masculinidades"
     },
     {
@@ -136,7 +138,8 @@
       "publicado_em": "2026-10-29",
       "atualizado_em": "2026-10-29",
       "autor": "bernardo",
-      "revisor": null,
+      "revisor": "bernardo",
+      "ia": true,
       "tema": "Para mulheres"
     },
     {
@@ -152,7 +155,8 @@
       "publicado_em": "2026-11-07",
       "atualizado_em": "2026-11-07",
       "autor": "bernardo",
-      "revisor": null,
+      "revisor": "bernardo",
+      "ia": true,
       "tema": "Primeiros passos"
     },
     {
@@ -166,7 +170,8 @@
       "publicado_em": "2026-11-07",
       "atualizado_em": "2026-11-07",
       "autor": "bernardo",
-      "revisor": null,
+      "revisor": "bernardo",
+      "ia": true,
       "tema": "Como funciona a terapia"
     },
     {
@@ -180,7 +185,8 @@
       "publicado_em": "2026-11-07",
       "atualizado_em": "2026-11-07",
       "autor": "bernardo",
-      "revisor": null,
+      "revisor": "bernardo",
+      "ia": true,
       "tema": "Casais e famílias"
     },
     {
@@ -194,7 +200,8 @@
       "publicado_em": "2026-11-07",
       "atualizado_em": "2026-11-07",
       "autor": "bernardo",
-      "revisor": null,
+      "revisor": "bernardo",
+      "ia": true,
       "tema": "Casais e famílias"
     },
     {
@@ -209,5 +216,5 @@
     }
   ],
   "observacao_imagens": "Campo \"imagem\": arquivo mestre em public/. Imagens de ambiência, sem texto alternativo (decorativas). Abertura em 4:5; capas de artigo em 3:2.",
-  "observacao_artigos": "Artigos: publicado_em e atualizado_em (AAAA-MM-DD) aparecem na página e no Google; autor e revisor são ids de profissionais em data/site.json (revisor null = não exibido); tema agrupa o \"Leia também\" e a lista de /artigos/. Datas iniciais = data de redação; ajustar para a data real de publicação no lançamento."
+  "observacao_artigos": "Artigos: publicado_em e atualizado_em (AAAA-MM-DD) aparecem na página e no Google; autor e revisor são ids de profissionais em data/site.json (revisor null = não exibido); ia indica se houve auxílio de IA (true = mostra o aviso, false = não mostra, null = Informação pendente); tema agrupa o \"Leia também\" e a lista de /artigos/. Datas iniciais = data de redação; ajustar para a data real de publicação no lançamento."
 }

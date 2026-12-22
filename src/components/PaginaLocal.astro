@@ -1,5 +1,5 @@
 ---
-/** Página local de um profissional (Vitória, São Paulo e futuras cidades). */
+/** Página local de um profissional (Vitória, São Paulo e futuras cidades). É também o perfil dele. */
 import Base from '../layouts/Base.astro';
 import Secoes from './Secoes.astro';
 import BotaoContato from './BotaoContato.astro';
@@ -7,12 +7,14 @@ import RedesSociais from './RedesSociais.astro';
 import LinkLocalizacao from './LinkLocalizacao.astro';
 import ServicosOferecidos from './ServicosOferecidos.astro';
 import Endereco from './Endereco.astro';
+import PerfilProfissional from './PerfilProfissional.astro';
+import CardArtigo from './CardArtigo.astro';
 import Retrato from './Retrato.astro';
 import ImagemAmbiente from './ImagemAmbiente.astro';
 import { lerDocumento, textoFonte } from '../lib/conteudo';
 import { contatoDaPagina } from '../lib/contatos';
-import { pagina, profissional as profDe } from '../lib/dados';
-import { urlAbsoluta } from '../lib/caminhos';
+import { pagina, profissional as profDe, artigosDe } from '../lib/dados';
+import { url, urlAbsoluta } from '../lib/caminhos';
 
 interface Props { paginaId: string }
 const { paginaId } = Astro.props;
@@ -28,7 +30,9 @@ const acoes = (i: number) => ({
   'Conhecer suas redes sociais': { C: RedesSociais, props: { profissional: prof, paginaId } },
   'Ver localização': { C: LinkLocalizacao, props: { profissional: prof, rotulo: 'Ver localização' } },
 });
+const textos = artigosDe(prof.id);
 const comentarios = [
+  { padrao: /^Componente perfil/i, C: PerfilProfissional, props: { profissional: prof } },
   { padrao: /componente Serviços oferecidos/i, C: ServicosOferecidos, props: { profissional: prof } },
   { padrao: /^Componente de endereço/i, C: Endereco, props: { profissional: prof } },
 ];
@@ -59,4 +63,22 @@ const jsonLd = {
     }}
     destaque={[secaoPresencial]}
   />
+  {textos.length > 0 && (
+    <section class="secao" aria-labelledby="t-textos">
+      <div class="recipiente">
+        <h2 id="t-textos">Textos de {prof.nome_exibicao}</h2>
+        <ul class="textos">
+          {textos.slice(0, 3).map((a) => <li><CardArtigo artigo={a} /></li>)}
+        </ul>
+        {textos.length > 3 && <p class="textos__todos"><a href={url(`/artigos/?autor=${prof.id}`)}>Ver os {textos.length} textos de {primeiroNome}</a></p>}
+      </div>
+    </section>
+  )}
 </Base>
+
+<style>
+  .textos { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+  .textos li { margin: 0; }
+  .textos__todos { margin: 20px 0 0; }
+  @media (min-width: 720px) { .textos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

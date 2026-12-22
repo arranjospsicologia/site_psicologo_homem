@@ -21,7 +21,7 @@ Formado em Psicologia pela UFES, com formação em Abordagem Centrada na Pessoa 
 
 <!-- Link secundário: redes confirmadas de Bernardo no cadastro. -->
 
-[Conhecer o atendimento em Vitória](/vitoria-es/)
+[Ver perfil e experiência de Bernardo](/vitoria-es/)
 
 ## Raphael Coimbra
 
@@ -40,7 +40,7 @@ Formação avançada em prática da psicologia clínica na Abordagem Centrada na
 
 <!-- Link secundário: redes confirmadas de Raphael no cadastro. -->
 
-[Conhecer o atendimento em São Paulo](/sao-paulo-sp/)
+[Ver perfil e experiência de Raphael](/sao-paulo-sp/)
 
 ## Leandro Nonato
 
@@ -59,7 +59,7 @@ Formado em Psicologia pela UFMS, com formação em psicoterapia clínica na Abor
 
 <!-- Link secundário: redes confirmadas de Leandro no cadastro. -->
 
-[Conhecer o atendimento em Campo Grande](/campo-grande-ms/)
+[Ver perfil e experiência de Leandro](/campo-grande-ms/)
 
 <!-- Microtextos de interface: aplicar as entradas abaixo ao estado correspondente, sem renderizá-las como um bloco adicional de conteúdo. -->
 
@@ -68,7 +68,7 @@ Formado em Psicologia pela UFMS, com formação em psicoterapia clínica na Abor
 - Um resultado: **1 profissional encontrado.**
 - Vários resultados: **{quantidade} profissionais encontrados.**
 - Sem resultado: **Nenhum profissional encontrado com estes filtros. Tente outra combinação ou veja todos os profissionais.**
-- Ação para remover os dois filtros: **Limpar filtros**.
+- Ação para remover os filtros: **Limpar filtros**.
 - Nome acessível do seletor de localização: **Filtrar profissionais por localização**.
 - Nome acessível do seletor de serviço: **Filtrar profissionais por serviço**.
 - Rótulo do campo no card: **Serviços oferecidos**.

@@ -1,6 +1,6 @@
 ---
 /**
- * Listagem com filtros combináveis (localização E serviço). Sem JavaScript,
+ * Busca de profissionais com filtros combináveis (modalidade, cidade E serviço). Sem JavaScript,
  * todos os profissionais aparecem em ordem alfabética; com JavaScript, a ordem
  * é sorteada uma vez por visita e os filtros passam a funcionar.
  */
@@ -16,14 +16,15 @@ const { textoLocalizacao, textoCombinacao } = Astro.props;
 const { descricoes, microtextos } = lerCards();
 const m = (k: string, padrao: string) => microtextos[k] ?? padrao;
 const filtros = dadosSite.listagem.filtros;
+const fModalidade = filtros.find((f) => f.id === 'modalidade')!;
 const fLocal = filtros.find((f) => f.id === 'localizacao_profissional')!;
 const fServico = filtros.find((f) => f.id === 'servico')!;
 
 // Opções vindas dos cadastros publicados (não de listas fixas).
 const locais = [...new Map(profissionais.map((p) => [idLocalizacao(p), cidadeUf(p)])).entries()]
   .sort((a, b) => a[1].localeCompare(b[1], 'pt-BR'));
-const servicosOnline = servicos.filter((s) =>
-  profissionais.some((p) => p.servicos.some((o) => o.servico_id === s.id && o.modalidades.includes('online'))));
+const servicosOferecidos = servicos.filter((s) =>
+  profissionais.some((p) => p.servicos.some((o) => o.servico_id === s.id && o.modalidades.length > 0)));
 
 const textos = {
   um: m('Um resultado', '1 profissional encontrado.'),
@@ -32,10 +33,16 @@ const textos = {
 };
 ---
 <div class="lista" data-lista>
-  <form class="filtros" data-filtros hidden onsubmit="return false" aria-label="Filtrar profissionais">
+  <form class="filtros" data-filtros hidden onsubmit="return false" role="search" aria-label="Buscar profissionais">
+    <div class="filtros__campo">
+      <label for="filtro-modalidade">{fModalidade.rotulo}</label>
+      <select id="filtro-modalidade" name="modalidade" data-filtro="modalidade">
+        {fModalidade.opcoes?.map((o) => <option value={o.valor}>{o.rotulo}</option>)}
+      </select>
+    </div>
     <div class="filtros__campo">
       <label for="filtro-localizacao">{fLocal.rotulo}</label>
-      <select id="filtro-localizacao" name="localizacao" data-filtro="localizacao" aria-describedby={textoLocalizacao ? 'ajuda-localizacao' : undefined}>
+      <select id="filtro-localizacao" name="cidade" data-filtro="localizacao" aria-describedby={textoLocalizacao ? 'ajuda-localizacao' : undefined}>
         <option value="todos">{fLocal.opcoes_iniciais?.[0]?.rotulo ?? 'Todos'}</option>
         {locais.map(([v, r]) => <option value={v}>{r}</option>)}
       </select>
@@ -45,13 +52,13 @@ const textos = {
       <label for="filtro-servico">{fServico.rotulo}</label>
       <select id="filtro-servico" name="servico" data-filtro="servico">
         <option value="todos">{m('Opção inicial do filtro de serviço', 'Todos os serviços')}</option>
-        {servicosOnline.map((s) => <option value={s.id}>{s.rotulo}</option>)}
+        {servicosOferecidos.map((s) => <option value={s.id}>{s.rotulo}</option>)}
       </select>
     </div>
     <div class="filtros__rodape">
       {textoCombinacao && <div class="filtros__combinacao" set:html={textoCombinacao} />}
       <button class="botao botao--texto" type="button" data-limpar>
-        <Icone nome="fechar" classe="ph-icon--p" />{m('Ação para remover os dois filtros', 'Limpar filtros')}
+        <Icone nome="fechar" classe="ph-icon--p" />{m('Ação para remover os filtros', 'Limpar filtros')}
       </button>
     </div>
   </form>
@@ -67,7 +74,7 @@ const textos = {
 
   <div class="lista__vazia" data-vazio hidden>
     <p>{textos.nenhum}</p>
-    <button class="botao botao--secundario" type="button" data-limpar>{m('Ação para remover os dois filtros', 'Limpar filtros')}</button>
+    <button class="botao botao--secundario" type="button" data-limpar>{m('Ação para remover os filtros', 'Limpar filtros')}</button>
   </div>
 </div>
 
@@ -85,6 +92,7 @@ const textos = {
     background: var(--ph-pedra);
     border-radius: var(--ph-raio-bloco);
   }
+  .filtros[hidden] { display: none; }
   .filtros__campo { display: grid; gap: 6px; align-content: start; }
   .filtros label { font-weight: 600; color: var(--ph-azul); }
   .filtros select {
@@ -109,7 +117,7 @@ const textos = {
   .lista__cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 20px; }
   .lista__vazia { padding: 24px; border: 1.5px dashed var(--ph-pedra); border-radius: var(--ph-raio-bloco); }
   @media (min-width: 768px) {
-    .filtros { grid-template-columns: 1fr 1fr; padding: 24px; column-gap: 24px; }
+    .filtros { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 24px; column-gap: 24px; }
     .filtros__rodape { grid-column: 1 / -1; }
   }
   @media (min-width: 1100px) {

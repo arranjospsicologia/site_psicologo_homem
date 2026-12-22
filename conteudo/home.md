@@ -35,7 +35,7 @@ Muitas mulheres preferem conversar com um psicólogo homem, por razões que são
 
 ## Artigos
 
-Textos assinados pelos participantes e revisados por outro colega, sobre terapia, masculinidades e as notícias do país.
+Textos assinados pelos participantes e revisados antes da publicação, sobre terapia, masculinidades e as notícias do país.
 
 <!-- Componente artigos recentes: os três mais recentes, pela data de publicação em data/paginas.json. -->
 

@@ -4,7 +4,7 @@ rota: /atendimento-remoto/
 status_editorial: redigido
 rodape: comum
 cards: componentes/cards-profissionais.md
-filtros: [localizacao_profissional, servico]
+filtros: [modalidade, localizacao_profissional, servico]
 whatsapp_flutuante: nenhum
 ---
 
@@ -14,13 +14,17 @@ Se você prefere conversar com um psicólogo homem, aqui estão todos os partici
 
 Homens e mulheres podem conhecer as apresentações e falar direto com o profissional escolhido. Se preferir ajuda para escolher, use o botão de contato no fim da página.
 
-Você também pode procurar pelo serviço de que precisa. As possibilidades incluem psicoterapia individual, de casais, de famílias e coordenação de grupos, conforme o trabalho de cada profissional. Os cards mostram os serviços oferecidos e suas modalidades; o filtro desta página considera a disponibilidade online.
+Você pode procurar por atendimento online ou presencial, por cidade e pelo serviço de que precisa. As possibilidades incluem psicoterapia individual, de casais, de famílias e coordenação de grupos, conforme o trabalho de cada profissional. Cada perfil mostra a experiência e a formação de quem atende.
 
 ## Escolha com quem conversar
 
-**Localização do profissional**
+**Como você quer ser atendido**
 
-Todos · Vitória–ES · São Paulo–SP
+Todos · Online · Presencial
+
+**Cidade do profissional**
+
+Todos · Vitória–ES · São Paulo–SP · Campo Grande–MS
 
 O filtro indica a cidade do profissional. Você pode procurar atendimento online mesmo morando em outra região do Brasil.
 
@@ -28,13 +32,13 @@ O filtro indica a cidade do profissional. Você pode procurar atendimento online
 
 Todos os serviços
 
-<!-- Acrescentar ao seletor apenas categorias de data/servicos.json com oferta online confirmada: Psicoterapia individual; Psicoterapia infantil; Psicoterapia de casais; Psicoterapia de famílias; Coordenação de grupos. Esta linha e a lista de localização acima são instruções de composição; as opções efetivas vêm do cadastro. -->
+<!-- Acrescentar ao seletor apenas categorias de data/servicos.json com oferta confirmada: Psicoterapia individual; Psicoterapia infantil; Psicoterapia de casais; Psicoterapia de famílias; Coordenação de grupos. Esta linha e as listas de modalidade e cidade acima são instruções de composição; as opções efetivas vêm do cadastro. -->
 
-Combine localização e serviço para conhecer as opções que correspondem à sua procura.
+Combine modalidade, cidade e serviço para conhecer as opções que correspondem à sua procura.
 
 **Limpar filtros**
 
-<!-- Inserir os dois filtros e os cards de componentes/cards-profissionais.md. Usar lógica E e limpar ambos; opções de cidade crescem com os cadastros. Os contatos são os dos respectivos profissionais; esta página não tem botão flutuante. Coordenação de grupos não confirma inscrições abertas. -->
+<!-- Inserir os três filtros e os cards de componentes/cards-profissionais.md. Usar lógica E e limpar todos; opções de cidade crescem com os cadastros. Os contatos são os dos respectivos profissionais; esta página não tem botão flutuante. Coordenação de grupos não confirma inscrições abertas. -->
 
 ## Como começar o atendimento online
 

@@ -57,8 +57,29 @@
     "fonte_cards": "conteudo/componentes/cards-profissionais.md",
     "filtros": [
       {
+        "id": "modalidade",
+        "rotulo": "Como você quer ser atendido",
+        "obrigatorio": true,
+        "selecao": "unica",
+        "valor_inicial": "todos",
+        "opcoes": [
+          {
+            "valor": "todos",
+            "rotulo": "Online ou presencial"
+          },
+          {
+            "valor": "online",
+            "rotulo": "Online"
+          },
+          {
+            "valor": "presencial",
+            "rotulo": "Presencial"
+          }
+        ]
+      },
+      {
         "id": "localizacao_profissional",
-        "rotulo": "Localização do profissional",
+        "rotulo": "Cidade do profissional",
         "obrigatorio": true,
         "selecao": "unica",
         "valor_inicial": "todos",
@@ -93,12 +114,12 @@
           "rotulo": "Todos os serviços"
         },
         "catalogo": "data/servicos.json",
-        "opcoes_dinamicas": "Serviços confirmados online nos cadastros incluídos na listagem"
+        "opcoes_dinamicas": "Serviços confirmados nos cadastros incluídos na listagem"
       }
     ],
     "combinacao_filtros": "E",
-    "limpar_filtros": "Restaurar localização e serviço para todos",
-    "modalidade_considerada_no_filtro_servico": "online",
+    "limpar_filtros": "Restaurar modalidade, cidade e serviço para todos",
+    "filtro_modalidade_e_servico": "Precisam valer na mesma oferta: o serviço escolhido na modalidade escolhida",
     "servicos_no_card": "Todas as ofertas confirmadas, identificando online/presencial por serviço",
     "ordenacao": {
       "html_sem_javascript": "alfabetica_por_nome_exibicao",
@@ -161,6 +182,12 @@
         "Graduação em Psicologia pela Universidade Federal do Espírito Santo",
         "Formação em Abordagem Centrada na Pessoa pelo EncontroACP"
       ],
+      "experiencia": [
+        "Psicoterapia individual, de casais e de famílias, em consultório em Vitória e online",
+        "Coordenação de grupos e rodas de conversa",
+        "Supervisão profissional"
+      ],
+      "experiencia_fonte": "Serviços: cadastro confirmado pelo usuário. Rodas de conversa e supervisão: https://psicologobernardo.com.br/ (consultado em 2026-12-22). Prioridade à psicoterapia, definida pelo usuário em 2026-12-22",
       "endereco_presencial": "Rua Darcy Grijó, 50, sala 409 — Edifício Madison Office Tower, Jardim da Penha, Vitória–ES, CEP 29060-500",
       "redes": [
         {
@@ -231,6 +258,8 @@
         "Formação Avançada em Prática da Psicologia Clínica na Abordagem Centrada na Pessoa",
         "Especialização em Luto e Rompimento de Vínculos"
       ],
+      "experiencia": [],
+      "experiencia_status": "a_informar",
       "redes": [
         {
           "rede": "instagram",
@@ -285,7 +314,7 @@
         "Formação em Psicoterapia Clínica na Abordagem Centrada na Pessoa"
       ],
       "formacao_observacao": "O site dele cita também pós-graduação em Bioneuroemoção, Focalização do Relacionamento Interior, Decodificação Biológica dos Sintomas, Psicologia do Dinheiro e Meta-PNL; não incluídas até decisão do usuário.",
-      "endereco_presencial": "Rua Nero Lerina da Silva, 74 — Chácara Cachoeira, Campo Grande–MS, CEP 79040-382",
+      "endereco_presencial": "Rua Nero Lerina da Silva, 74 — Chácara Cachoeira, Campo Grande–MS, CEP 79040-043",
       "redes": [
         {
           "rede": "instagram",
@@ -302,8 +331,12 @@
       "fonte_cadastro": "https://leandrononato.com.br/ e https://www.doctoralia.com.br/perfil/leandro-nonato-ramalho (consultados em 2026-12-16); CRP do Instagram",
       "crp_fonte": "Instagram @leandrononato.psi, informado pelo usuário em 2026-12-16",
       "atuacao_masculinidades": "Organizou o Coletivo MASSA (Masculinidades Autênticas, Sensíveis, Saudáveis e Acolhedoras) de 2018 a 2022; não organiza mais (confirmado pelo usuário em 2026-12-16)",
-      "experiencia": "Consultório particular há 11 anos (Doctoralia, consultado em 2026-12-16)",
-      "endereco_status": "CEP a confirmar: 79040-382 (site dele) x 79040-043 (Doctoralia)"
+      "experiencia": [
+        "11 anos de atendimento em consultório",
+        "Organização do Coletivo MASSA (Masculinidades Autênticas, Sensíveis, Saudáveis e Acolhedoras), com rodas de conversa entre homens, de 2018 a 2022"
+      ],
+      "experiencia_fonte": "Tempo de consultório: Doctoralia (consultado em 2026-12-16). Coletivo MASSA: confirmado pelo usuário em 2026-12-16",
+      "endereco_status": "CEP 79040-043 (Doctoralia), definido pelo usuário em 2026-12-22"
     }
   ],
   "conteudo_paginas": {
@@ -367,7 +400,7 @@
   "documento_historico": "docs/historico/DECISOES-ARQUITETURA-2026-09-19.md",
   "artigos": {
     "autoria": "Padrão quando o artigo não indica autor em data/paginas.json (campo \"autor\", id do profissional).",
-    "revisao": "Demais profissionais do projeto; creditar a revisão somente depois de realizada",
+    "revisao": "Bernardo pode escrever e revisar (decidido em 2026-12-22); demais autores são revisados por outro participante. Creditar a revisão somente depois de realizada",
     "revisao_final": "Cada publicação será revisada pelo usuário com o site pronto",
     "titulo_quarto_artigo": "provisório até a revisão final",
     "extensao_alvo_palavras": "350–500, proposta de trabalho",
@@ -394,6 +427,7 @@
     "publicacao": "O build lista todos os placeholders restantes; o build indexável (PUBLIC_INDEXABLE=true) falha se houver algum",
     "campos_atuais": [
       "raphael.whatsapp (botões do perfil e do card)",
+      "raphael.experiencia (perfil)",
       "privacidade: data de publicação da política"
     ],
     "conferir_sem_placeholder": [

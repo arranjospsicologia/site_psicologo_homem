@@ -28,6 +28,8 @@ Na terapia, a conversa acompanha a experiência de quem procura atendimento. Há
 
 Você pode chegar com uma questão definida ou com algo que ainda está difícil de explicar. O contato inicial pode ajudar a esclarecer como funciona o atendimento e quais horários estão disponíveis.
 
+<!-- Componente perfil: experiência, formação, abordagem e registro do cadastro de Bernardo em data/site.json. -->
+
 **Conhecer suas redes sociais**
 
 <!-- Link secundário: redes confirmadas de Bernardo no cadastro. -->

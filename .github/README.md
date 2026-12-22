@@ -32,6 +32,7 @@ O código lê os textos e dados do projeto. Na maior parte das mudanças, não �
 | Rodapé | `conteudo/componentes/rodape.md` |
 | Artigos | arquivos `.md` da raiz, ligados às rotas em `data/paginas.json` |
 | Profissionais, serviços, menu, filtros | `data/site.json` |
+| Perfil (experiência e formação) | `data/site.json` → `profissionais` → `experiencia` e `formacao`, um item por linha |
 | Números e mensagens de WhatsApp | `data/contatos.json` |
 | Título e descrição de busca | `data/seo.json` |
 | Retratos | `public/imagens/profissionais/` (trocar o arquivo mantendo o nome) |
@@ -52,7 +53,8 @@ Para resolver uma pendência, preencha o dado no lugar indicado: por exemplo, `n
 
 1. Crie o `.md` na raiz, com `# Título` na primeira linha.
 2. Em `data/paginas.json`, aponte a `fonte` da página para o arquivo e troque o `conteudo_status` (o que começa com `briefing` mostra o placeholder).
-3. Inclua o artigo no submenu (`data/site.json` → `menu`), em `data/seo.json` e a mensagem em `data/contatos.json`.
+3. Informe `autor` (id do profissional), `revisor` (depois de feita a revisão) e `ia`: `true` mostra o aviso de uso de IA, `false` não mostra nada e `null` aparece como informação pendente. O bloco de autoria usa o cadastro do autor.
+4. Inclua o artigo em `data/seo.json` e a mensagem em `data/contatos.json`.
 
 ## Novo profissional ou cidade
 
@@ -61,7 +63,7 @@ Para resolver uma pendência, preencha o dado no lugar indicado: por exemplo, `n
 3. Inclua a descrição do card em `conteudo/componentes/cards-profissionais.md` (seção com o nome de exibição).
 4. Só se houver atendimento presencial real: crie `conteudo/<cidade-uf>.md` e as entradas em `data/paginas.json` (tipo `local`), `data/contatos.json` e `data/seo.json`. A rota é criada automaticamente.
 
-As opções de localização e de serviço do filtro vêm dos cadastros. Sem JavaScript, a lista mostra todos em ordem alfabética. Com JavaScript, a ordem é sorteada uma vez por visita.
+As opções de cidade e de serviço da busca vêm dos cadastros. A busca aceita endereço pronto, como `/atendimento-remoto/?modalidade=online&cidade=vitoria-es&servico=psicoterapia-casais`. Sem JavaScript, a lista mostra todos em ordem alfabética. Com JavaScript, a ordem é sorteada uma vez por visita.
 
 ## Publicação (GitHub Pages)
 
@@ -93,7 +95,7 @@ O comando ([scripts/deploy.mjs](../scripts/deploy.mjs)) só age na branch `main`
 
 - Defina `PUBLIC_GA_MEASUREMENT_ID` (formato `G-…`) e `PUBLIC_ANALYTICS_ENABLED=true`.
 - Nada é carregado antes de o visitante escolher **Permitir estatísticas** (Consent Mode básico). Em `localhost`, nunca há envio.
-- Eventos do projeto: `contact_click` (`page_id`, `page_type`, `placement`, `professional_id`, `recipient_id`), `professional_filter_change` (`region_id`, `service_id`) e `social_click` (`page_id`, `professional_id`, `network_id`). Cadastre esses parâmetros como dimensões personalizadas no GA4.
+- Eventos do projeto: `contact_click` (`page_id`, `page_type`, `placement`, `professional_id`, `recipient_id`), `professional_filter_change` (`modality_id`, `region_id`, `service_id`) e `social_click` (`page_id`, `professional_id`, `network_id`). Cadastre esses parâmetros como dimensões personalizadas no GA4.
 - No GA4, em **Fluxo de dados → Medição otimizada**, desative **Cliques de saída** para não registrar as URLs do WhatsApp. Os cliques de contato já são medidos pelo evento `contact_click`, sem número nem mensagem.
 - Um `contact_click` indica intenção de contato, não um agendamento.
 

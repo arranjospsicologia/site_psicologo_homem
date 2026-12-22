@@ -1,0 +1,62 @@
+---
+/**
+ * Bloco de autoria ao fim de cada artigo: quem assina, com link para o perfil,
+ * site e redes, crédito de revisão e aviso de uso de IA.
+ * O aviso segue o campo "ia" do artigo em data/paginas.json: true mostra o
+ * aviso, false não mostra nada e null (não informado) mostra a pendência.
+ */
+import Retrato from './Retrato.astro';
+import RedesSociais from './RedesSociais.astro';
+import Icone from './Icone.astro';
+import Pendente from './Pendente.astro';
+import { autorDe, revisorDe, cidadeUf, type Pagina } from '../lib/dados';
+import { url } from '../lib/caminhos';
+
+interface Props { artigo: Pagina }
+const { artigo } = Astro.props;
+const autor = autorDe(artigo);
+const revisor = revisorDe(artigo);
+---
+<section class="autoria" aria-labelledby="titulo-autoria">
+  <h2 class="autoria__titulo" id="titulo-autoria">Quem assina este texto</h2>
+  {autor && (
+    <div class="autoria__pessoa">
+      <Retrato profissional={autor} tamanhos="88px" classe="autoria__foto" />
+      <div class="autoria__quem">
+        <p class="autoria__nome"><a href={url(autor.pagina_local)}>{autor.nome_registro ?? autor.nome_exibicao}</a></p>
+        <p class="autoria__dados">Psicólogo{autor.crp && ` · CRP ${autor.crp}`} · {cidadeUf(autor)}</p>
+      </div>
+      <div class="autoria__links">
+        <a class="autoria__perfil" href={url(autor.pagina_local)}>Ver o perfil de {autor.nome_exibicao}<Icone nome="seta-direita" classe="ph-icon--p" /></a>
+        <RedesSociais profissional={autor} paginaId={artigo.id} />
+      </div>
+    </div>
+  )}
+  {revisor && revisor.id === autor?.id && <p class="autoria__nota">Texto escrito e revisado por quem assina.</p>}
+  {revisor && revisor.id !== autor?.id && (
+    <p class="autoria__nota">Revisado por <a href={url(revisor.pagina_local)}>{revisor.nome_registro ?? revisor.nome_exibicao}</a>{revisor.crp && `, CRP ${revisor.crp}`}.</p>
+  )}
+  {artigo.ia === true && (
+    <p class="autoria__nota"><strong>Uso de inteligência artificial.</strong> Este texto foi criado com auxílio de IA: o tema e as reflexões foram discutidos com ela, que ajudou na redação. Ele não foi gerado automaticamente, e quem assina responde pelo conteúdo.</p>
+  )}
+  {artigo.ia == null && (
+    <p class="autoria__nota"><Pendente descricao="Este texto teve auxílio de IA? (sim ou não)" /></p>
+  )}
+</section>
+
+<style>
+  .autoria { max-width: var(--ph-largura-leitura); margin: 40px 0 28px; padding: 24px; background: var(--ph-pedra); border-radius: var(--ph-raio-bloco); }
+  .autoria__titulo { margin: 0 0 16px; font-size: 1.125rem; }
+  .autoria__pessoa { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 8px 16px; align-items: center; }
+  .autoria__links { grid-column: 1 / -1; }
+  .autoria :global(.autoria__foto) { width: 72px; height: 72px; aspect-ratio: 1; border-radius: 50%; }
+  .autoria__nome { margin: 0; font-family: var(--ph-fonte-editorial); font-size: 1.1875rem; line-height: 1.3; }
+  .autoria__dados { margin: 4px 0 0; font-size: 0.9375rem; }
+  .autoria__perfil { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; }
+  .autoria__nota { margin: 16px 0 0; padding-top: 16px; border-top: 1px solid color-mix(in srgb, var(--ph-azul) 20%, transparent); font-size: 0.9375rem; line-height: 1.55; }
+  @media (min-width: 600px) {
+    .autoria__pessoa { grid-template-columns: 88px minmax(0, 1fr); column-gap: 20px; }
+    .autoria__links { grid-column: 2; }
+    .autoria :global(.autoria__foto) { width: 88px; height: 88px; }
+  }
+</style>

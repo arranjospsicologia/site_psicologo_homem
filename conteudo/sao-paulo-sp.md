@@ -29,6 +29,8 @@ Você pode procurar terapia para elaborar uma situação específica, conversar 
 
 Perdas, separações e rupturas de vínculo costumam pedir tempo e um espaço seguro para serem elaboradas. Você pode trazer o que está vivendo agora ou algo que ainda pesa, mesmo que tenha acontecido há muito tempo.
 
+<!-- Componente perfil: experiência, formação, abordagem e registro do cadastro de Raphael em data/site.json. -->
+
 **Conhecer suas redes sociais**
 
 <!-- Link secundário: redes confirmadas de Raphael no cadastro. -->

@@ -15,7 +15,7 @@ const contato = contatoDaPagina('sobre', 'principal')!;
   <Secoes
     doc={doc}
     acoes={{ 'Conversar com um psicólogo': { C: BotaoContato, props: { contato, rotulo: 'Conversar com um psicólogo', paginaId: 'sobre', tipoPagina: p.tipo, posicionamento: 'conteudo' } } }}
-    destaque={['como-trabalhamos']}
+    destaque={['um-projeto-da-arranjos-psicologia', 'como-trabalhamos']}
     laterais={p.imagem ? { abertura: { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true } } } : {}}
   />
 </Base>

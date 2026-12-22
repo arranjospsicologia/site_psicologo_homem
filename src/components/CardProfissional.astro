@@ -12,10 +12,10 @@ import { url } from '../lib/caminhos';
 
 interface Props { profissional: Profissional; descricao?: string; rotuloServicos: string }
 const { profissional: p, descricao, rotuloServicos } = Astro.props;
-const online = p.servicos.filter((o) => o.modalidades.includes('online')).map((o) => o.servico_id);
-const rotuloLocal = `Conhecer o atendimento em ${p.cidade}`;
+const ofertas = p.servicos.map((o) => `${o.servico_id}:${o.modalidades.join(',')}`).join(' ');
+const rotuloLocal = `Ver perfil e experiência de ${p.nome_exibicao.split(' ')[0]}`;
 ---
-<li class="card" data-card data-id={p.id} data-localizacao={idLocalizacao(p)} data-servicos-online={online.join(' ')}>
+<li class="card" data-card data-id={p.id} data-localizacao={idLocalizacao(p)} data-ofertas={ofertas}>
   <article class="card__corpo" aria-labelledby={`card-${p.id}`}>
     <Retrato profissional={p} tamanhos="(min-width: 900px) 200px, (min-width: 600px) 180px, 120px" classe="card__retrato" />
     <div class="card__identificacao">

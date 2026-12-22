@@ -1,0 +1,46 @@
+---
+/** Perfil do profissional: experiência, formação, abordagem e registro, a partir do cadastro em data/site.json. */
+import Pendente from './Pendente.astro';
+import type { Profissional } from '../lib/dados';
+import links from '../../data/links-institucionais.json';
+
+interface Props { profissional: Profissional }
+const { profissional: p } = Astro.props;
+const blocos = [
+  { titulo: 'Experiência', itens: p.experiencia ?? [] },
+  { titulo: 'Formação', itens: p.formacao ?? [] },
+];
+---
+<div class="perfil">
+  {blocos.map((b) => (
+    <div class="perfil__bloco">
+      <h3>{b.titulo}</h3>
+      {b.itens.length
+        ? <ul>{b.itens.map((i) => <li>{i}</li>)}</ul>
+        : <p><Pendente descricao={`${b.titulo} de ${p.nome_exibicao}`} /></p>}
+    </div>
+  ))}
+  <div class="perfil__bloco">
+    <h3>Abordagem</h3>
+    <p>{p.abordagem}</p>
+  </div>
+  <div class="perfil__bloco">
+    <h3>Registro profissional</h3>
+    <p>
+      {p.crp ? `CRP ${p.crp}` : <Pendente descricao={`CRP de ${p.nome_exibicao}`} />}
+      {' · '}<a href={links.cadastro_cfp.url} target="_blank" rel="noopener noreferrer">Verificar no CFP<span class="visualmente-oculto"> (abre em nova aba)</span></a>
+    </p>
+  </div>
+</div>
+
+<style>
+  .perfil { margin: 28px 0 20px; border-top: var(--ph-borda); }
+  .perfil__bloco { padding: 16px 0; border-bottom: var(--ph-borda); }
+  .perfil h3 { margin: 0 0 6px; font-size: 1.0625rem; }
+  .perfil ul, .perfil p { margin: 0; }
+  .perfil li::marker { color: var(--ph-cobre); }
+  @media (min-width: 640px) {
+    .perfil__bloco { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 20px; }
+    .perfil h3 { margin: 0; line-height: 1.6; }
+  }
+</style>

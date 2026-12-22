@@ -30,6 +30,8 @@ Você pode procurar terapia por um sofrimento que ainda não tem nome, por ansie
 
 Leandro também coordena grupos. Para quem quer conversar sobre ser homem com outros homens, a experiência dele com rodas de conversa pode ser um caminho além da terapia individual.
 
+<!-- Componente perfil: experiência, formação, abordagem e registro do cadastro de Leandro em data/site.json. -->
+
 **Conhecer suas redes sociais**
 
 <!-- Link secundário: redes confirmadas de Leandro no cadastro. -->

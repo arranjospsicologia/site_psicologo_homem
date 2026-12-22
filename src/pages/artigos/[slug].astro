@@ -9,6 +9,7 @@ import { lerArtigo } from '../../lib/conteudo';
 import { contatoDaPagina } from '../../lib/contatos';
 import { paginas, seoDe, autorDe, revisorDe, relacionados, dataPorExtenso, type Pagina } from '../../lib/dados';
 import { url, urlAbsoluta } from '../../lib/caminhos';
+import Autoria from '../../components/Autoria.astro';
 import CardArtigo from '../../components/CardArtigo.astro';
 
 export function getStaticPaths() {
@@ -25,6 +26,7 @@ const titulo = artigo?.titulo ?? p.titulo;
 
 const autor = autorDe(p);
 const revisor = revisorDe(p);
+const autorRevisou = !!autor && revisor?.id === autor.id;
 const contato = contatoDaPagina(p.id, 'principal')!;
 const outros = relacionados(p, 3);
 const capa = p.imagem ? urlAbsoluta(`/og/pagina/${p.id}.jpg`, Astro.site) : undefined;
@@ -34,6 +36,7 @@ const pessoa = (x: typeof autor) => x && ({
   jobTitle: 'Psicólogo',
   identifier: x.crp ? `CRP ${x.crp}` : undefined,
   url: urlAbsoluta(x.pagina_local, Astro.site),
+  sameAs: x.redes?.map((r) => r.url),
 });
 
 const jsonLd = {
@@ -71,8 +74,8 @@ const jsonLd = {
         <p class="artigo__sobretitulo"><Icone nome="artigos" classe="ph-icon--p" />{p.tema ?? 'Artigo'}</p>
         <h1 class="artigo__titulo">{titulo}</h1>
         <p class="artigo__autoria">
-          Por {autor ? <a href={url(autor.pagina_local)}>{autor.nome_registro ?? autor.nome_exibicao}</a> : 'Psicólogo Homem'}{autor?.crp && <>, psicólogo · CRP {autor.crp}</>}
-          {revisor && <><br />Revisado por <a href={url(revisor.pagina_local)}>{revisor.nome_registro ?? revisor.nome_exibicao}</a>{revisor.crp && <>, CRP {revisor.crp}</>}</>}
+          {autorRevisou ? 'Escrito e revisado por' : 'Por'} {autor ? <a href={url(autor.pagina_local)}>{autor.nome_registro ?? autor.nome_exibicao}</a> : 'Psicólogo Homem'}{autor?.crp && <>, psicólogo · CRP {autor.crp}</>}
+          {revisor && !autorRevisou && <><br />Revisado por <a href={url(revisor.pagina_local)}>{revisor.nome_registro ?? revisor.nome_exibicao}</a>{revisor.crp && <>, CRP {revisor.crp}</>}</>}
         </p>
         {p.publicado_em && (
           <p class="artigo__datas">
@@ -89,6 +92,7 @@ const jsonLd = {
           <p><Pendente descricao={`Texto do artigo “${titulo}”`} /></p>
         )}
       </div>
+      <Autoria artigo={p} />
       <aside class="artigo__contato" aria-label="Contato">
         <BotaoContato contato={contato} rotulo="Conversar com um psicólogo" paginaId={p.id} tipoPagina="artigo" posicionamento="conteudo" />
       </aside>

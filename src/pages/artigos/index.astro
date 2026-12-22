@@ -45,7 +45,7 @@ const jsonLd = {
   <section class="abertura" aria-labelledby="titulo-pagina">
     <div class="recipiente leitura">
       <h1 id="titulo-pagina">Artigos</h1>
-      <p>Textos de psicólogos homens sobre terapia, masculinidades, relações e as notícias do país. Cada artigo é assinado por quem escreveu e revisado por outro participante.</p>
+      <p>Textos de psicólogos homens sobre terapia, masculinidades, relações e as notícias do país. Cada artigo é assinado por quem escreveu e revisado antes da publicação.</p>
     </div>
   </section>
 
@@ -101,6 +101,7 @@ const jsonLd = {
 
 <style>
   .busca { display: grid; gap: 16px; padding: 20px; margin: 0 0 16px; background: var(--ph-pedra); border-radius: var(--ph-raio-bloco); }
+  .busca[hidden] { display: none; }
   .busca__campo { display: grid; gap: 6px; align-content: start; }
   .busca label { font-weight: 600; color: var(--ph-azul); }
   .busca input, .busca select {
