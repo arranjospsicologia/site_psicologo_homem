@@ -9,6 +9,7 @@
     "build": "astro build && node scripts/verificar-saida.mjs",
     "preview": "astro preview",
     "check": "astro check",
+    "painel": "node scripts/buscar-painel.mjs",
     "verificar": "node scripts/verificar-saida.mjs",
     "deploy": "node scripts/deploy.mjs"
   },

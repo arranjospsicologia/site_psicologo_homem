@@ -52,7 +52,7 @@ const jsonLd = {
       datePublished: p.publicado_em,
       dateModified: p.atualizado_em ?? p.publicado_em,
       articleSection: p.tema,
-      author: pessoa(autor),
+      author: pessoa(autor) ?? (p.autor_nome && { '@type': 'Person', name: p.autor_nome, jobTitle: 'Psicólogo' }),
       publisher: { '@type': 'Organization', name: 'Psicólogo Homem', logo: { '@type': 'ImageObject', url: urlAbsoluta('/apple-touch-icon.png', Astro.site) } },
     },
     {
@@ -74,7 +74,7 @@ const jsonLd = {
         <p class="artigo__sobretitulo"><Icone nome="artigos" classe="ph-icon--p" />{p.tema ?? 'Artigo'}</p>
         <h1 class="artigo__titulo">{titulo}</h1>
         <p class="artigo__autoria">
-          {autorRevisou ? 'Escrito e revisado por' : 'Por'} {autor ? <a href={url(autor.pagina_local)}>{autor.nome_registro ?? autor.nome_exibicao}</a> : 'Psicólogo Homem'}{autor?.crp && <>, psicólogo · CRP {autor.crp}</>}
+          {autorRevisou ? 'Escrito e revisado por' : 'Por'} {autor ? <a href={url(autor.pagina_local)}>{autor.nome_registro ?? autor.nome_exibicao}</a> : p.autor_nome ?? 'Psicólogo Homem'}{(autor?.crp ?? p.autor_crp) && <>, psicólogo · CRP {autor?.crp ?? p.autor_crp}</>}
           {revisor && !autorRevisou && <><br />Revisado por <a href={url(revisor.pagina_local)}>{revisor.nome_registro ?? revisor.nome_exibicao}</a>{revisor.crp && <>, CRP {revisor.crp}</>}</>}
         </p>
         {p.publicado_em && (

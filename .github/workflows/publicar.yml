@@ -11,6 +11,7 @@
 #   PUBLIC_INDEXABLE          true só no lançamento público
 #   PUBLIC_GA_MEASUREMENT_ID  G-XXXXXXXXXX
 #   PUBLIC_ANALYTICS_ENABLED  true para ativar o GA4 (após permissão do visitante)
+#   PAINEL_URL                ex.: https://painel.psicologohomem.com.br (perfis e textos aprovados)
 name: Publicar no GitHub Pages
 
 on:
@@ -40,9 +41,10 @@ jobs:
         uses: withastro/action@v6
         with:
           node-version: 24
-          build-cmd: npm run check && npm run build
+          build-cmd: npm run painel && npm run check && npm run build
         env:
           ASTRO_TELEMETRY_DISABLED: 1
+          PAINEL_URL: ${{ vars.PAINEL_URL }}
           PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || format('https://{0}.github.io', github.repository_owner) }}
           PUBLIC_BASE_PATH: ${{ vars.PUBLIC_BASE_PATH || format('/{0}/', github.event.repository.name) }}
           PUBLIC_DEPLOY_TARGET: ${{ vars.PUBLIC_DEPLOY_TARGET || 'github-pages' }}

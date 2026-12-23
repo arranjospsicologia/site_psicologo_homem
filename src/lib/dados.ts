@@ -42,6 +42,9 @@ export interface Pagina {
   publicado_em?: string;
   atualizado_em?: string;
   autor?: string;
+  /** Assinatura de quem não tem perfil no site (ex.: saiu do grupo). */
+  autor_nome?: string;
+  autor_crp?: string;
   revisor?: string | null;
   tema?: string;
   /** Artigos: houve auxílio de IA? null = ainda não informado. */

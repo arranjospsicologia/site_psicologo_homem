@@ -62,7 +62,9 @@ function htmlDe(tokens: Token[]): string {
 }
 
 function textoPuro(html: string): string {
-  return html.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim();
+  return html.replace(/<[^>]+>/g, '')
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/&amp;/g, '&').trim();
 }
 
 /** Parágrafo composto apenas por um trecho em negrito → rótulo de ação. */

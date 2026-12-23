@@ -32,6 +32,9 @@ const revisor = revisorDe(artigo);
       </div>
     </div>
   )}
+  {!autor && artigo.autor_nome && (
+    <p class="autoria__nome">{artigo.autor_nome}{artigo.autor_crp && <span class="autoria__dados"> · Psicólogo · CRP {artigo.autor_crp}</span>}</p>
+  )}
   {revisor && revisor.id === autor?.id && <p class="autoria__nota">Texto escrito e revisado por quem assina.</p>}
   {revisor && revisor.id !== autor?.id && (
     <p class="autoria__nota">Revisado por <a href={url(revisor.pagina_local)}>{revisor.nome_registro ?? revisor.nome_exibicao}</a>{revisor.crp && `, CRP ${revisor.crp}`}.</p>

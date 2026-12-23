@@ -65,6 +65,16 @@ Para resolver uma pendência, preencha o dado no lugar indicado: por exemplo, `n
 
 As opções de cidade e de serviço da busca vêm dos cadastros. A busca aceita endereço pronto, como `/atendimento-remoto/?modalidade=online&cidade=vitoria-es&servico=psicoterapia-casais`. Sem JavaScript, a lista mostra todos em ordem alfabética. Com JavaScript, a ordem é sorteada uma vez por visita.
 
+## Painel dos psicólogos
+
+Os psicólogos editam o perfil e enviam textos em um WordPress à parte (`painel.psicologohomem.com.br`). Com a variável `PAINEL_URL` definida no repositório, cada publicação roda `scripts/buscar-painel.mjs` antes do build e junta ao site:
+
+- **perfis:** formação, experiência, abordagem, serviços, endereço, redes, WhatsApp e foto, no lugar dos dados do projeto. Nome, CRP e cidade continuam sendo alterados aqui, porque também aparecem nos textos das páginas;
+- **textos aprovados:** viram artigos em `/artigos/`, com autoria, revisão e aviso de IA;
+- **quem saiu do grupo:** perde a página e o card. Os textos dele ficam no ar, assinados sem link.
+
+Nada disso é gravado no git. Sem `PAINEL_URL`, o site usa só os arquivos do projeto. Se o painel não responder, a publicação falha e a versão no ar continua. Um psicólogo novo só aparece depois de ter página aqui (veja "Novo profissional ou cidade").
+
 ## Publicação (GitHub Pages)
 
 1. Crie o repositório público e envie este projeto. O `.gitignore` libera apenas os arquivos do site.

@@ -38,8 +38,7 @@ Você pode chegar com uma questão definida ou com algo que ainda está difícil
 
 <!-- Inserir antes do endereço o componente Serviços oferecidos com as categorias confirmadas de Bernardo e suas modalidades. Usar o mesmo cadastro dos cards; não presumir atendimento infantil, de casais, de famílias ou coordenação de grupos. -->
 
-Rua Darcy Grijó, 50, sala 409 — Edifício Madison Office Tower.  
-Jardim da Penha, Vitória–ES. CEP 29060-500.
+<!-- Componente de endereço: exibir local real, bairro e link de localização do cadastro de Bernardo. Não publicar dados presumidos. -->
 
 **Ver localização**
 
