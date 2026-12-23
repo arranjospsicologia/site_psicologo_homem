@@ -44,4 +44,4 @@ Além da preferência, vale conhecer a formação, a experiência com os temas q
 
 O Psicólogo Homem acolhe homens e mulheres que, neste momento, buscam conversar com um homem. Os profissionais trabalham com a Abordagem Centrada na Pessoa, com atenção à experiência singular de quem procura atendimento.
 
-**Entre em contato com a Arranjos para conhecer as possibilidades de atendimento.** Você pode começar contando o que busca, com o nível de detalhe que se sentir confortável em compartilhar.
+Se quiser começar, [veja quem atende na sua cidade ou online](/atendimento-remoto/) e mande uma mensagem para quem você escolher. Você pode começar contando o que busca, com o nível de detalhe que se sentir confortável em compartilhar.

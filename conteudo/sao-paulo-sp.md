@@ -13,15 +13,17 @@ whatsapp_flutuante: saopaulo.flutuante
 
 # Psicólogo homem em São Paulo–SP
 
-Se você procura um psicólogo homem em São Paulo, conheça **Raphael Coimbra**. O atendimento é dirigido a homens e mulheres que, neste momento, se sentiriam mais confortáveis em conversar com um homem.
+**Raphael Fernandes Coimbra · Psicólogo · CRP 06/219272**
 
-**Conversar com Raphael**
+**Raphael Coimbra** atende homens e mulheres na Vila Mariana, em São Paulo, e também online.
 
-<!-- Botão principal: saopaulo.principal, com destino a Raphael. -->
+**Mandar mensagem para Raphael**
+
+<!-- Botão principal: saopaulo.principal, em data/contatos.json. -->
+
+A mensagem vai direto para o WhatsApp de Raphael. Pergunte o que quiser e marque um horário.
 
 ## Conheça Raphael Coimbra
-
-**Raphael Fernandes Coimbra · Psicólogo · CRP 06/219272**
 
 Raphael é psicólogo em São Paulo, com formação avançada em prática da psicologia clínica na Abordagem Centrada na Pessoa e especialização em luto e rompimento de vínculos. No atendimento, a conversa parte da sua experiência: o que você sente, como vive suas relações e o que deseja compreender sobre si.
 
@@ -41,18 +43,16 @@ Perdas, separações e rupturas de vínculo costumam pedir tempo e um espaço se
 
 <!-- Componente de endereço: exibir local real, bairro e link de localização do cadastro de Raphael. Não publicar dados presumidos. -->
 
-Para saber sobre os horários e combinar seu atendimento presencial, converse com Raphael. Você pode esclarecer suas dúvidas antes de agendar.
-
 **Ver localização**
 
 <!-- Link de localização: endereço confirmado de Raphael no cadastro. -->
 
-## Antes da primeira sessão
+## Para marcar um horário
 
-No primeiro contato, você pode perguntar sobre horários, valores e funcionamento das sessões, presenciais ou online, e contar só o que quiser sobre o que está buscando.
+Mande uma mensagem para Raphael dizendo se prefere atendimento presencial ou online. Você pode perguntar sobre horários, valores e como são as sessões. Conte só o que quiser sobre o que está buscando.
 
-**Conversar com Raphael**
+**Mandar mensagem para Raphael**
 
 <!-- Mesmo destino do botão principal: saopaulo.principal. O WhatsApp flutuante é um controle distinto, com destino a Bernardo, conforme saopaulo.flutuante. -->
 
-Também é possível [conhecer as opções de atendimento online](/atendimento-remoto/).
+Você também pode [conhecer os outros psicólogos da rede](/atendimento-remoto/).

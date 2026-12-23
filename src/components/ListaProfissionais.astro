@@ -10,8 +10,8 @@ import { profissionais, servicos, cidadeUf, idLocalizacao } from '../lib/dados';
 import { dadosSite } from '../lib/dados';
 import { lerCards } from '../lib/conteudo';
 
-interface Props { textoLocalizacao?: string; textoCombinacao?: string }
-const { textoLocalizacao, textoCombinacao } = Astro.props;
+interface Props { textoLocalizacao?: string }
+const { textoLocalizacao } = Astro.props;
 
 const { descricoes, microtextos } = lerCards();
 const m = (k: string, padrao: string) => microtextos[k] ?? padrao;
@@ -56,14 +56,13 @@ const textos = {
       </select>
     </div>
     <div class="filtros__rodape">
-      {textoCombinacao && <div class="filtros__combinacao" set:html={textoCombinacao} />}
       <button class="botao botao--texto" type="button" data-limpar>
         <Icone nome="fechar" classe="ph-icon--p" />{m('Ação para remover os filtros', 'Limpar filtros')}
       </button>
     </div>
   </form>
 
-  <p class="lista__contagem" role="status" aria-live="polite" data-contagem
+  <p class="lista__contagem" id="psicologos" role="status" aria-live="polite" data-contagem
      data-texto-um={textos.um} data-texto-varios={textos.varios}></p>
 
   <ul class="lista__cards" data-cards>
@@ -111,7 +110,7 @@ const textos = {
     font: inherit;
   }
   .filtros select:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--ph-pedra), 0 0 0 6px var(--ph-azul); }
-  .filtros__ajuda :global(p), .filtros__combinacao :global(p) { margin: 0; font-size: 0.9375rem; color: var(--ph-grafite); }
+  .filtros__ajuda :global(p) { margin: 0; font-size: 0.9375rem; color: var(--ph-grafite); }
   .filtros__rodape { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
   .lista__contagem { font-weight: 600; color: var(--ph-azul); margin: 0 0 16px; min-height: 1.65em; }
   .lista__cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 20px; }

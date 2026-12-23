@@ -20,4 +20,4 @@ Nas primeiras sessões, veja se você encontra espaço para fazer perguntas, diz
 
 A confiança pode se construir aos poucos. Se alguma resposta ou situação deixar você desconfortável, vale conversar sobre o que aconteceu, se você quiser. Você também pode avaliar se faz sentido continuar ou conhecer outro profissional. Seu jeito de se sentir naquela relação faz parte da decisão.
 
-No Psicólogo Homem, todos os profissionais trabalham com a [Abordagem Centrada na Pessoa](/artigos/terapia-abordagem-centrada-na-pessoa/). Você pode conhecer os perfis e começar pelas opções que cabem na sua rotina: [atendimento online](/atendimento-remoto/), [presencial em Vitória](/vitoria-es/) ou [presencial em São Paulo](/sao-paulo-sp/).
+No Psicólogo Homem, todos os profissionais trabalham com a [Abordagem Centrada na Pessoa](/artigos/terapia-abordagem-centrada-na-pessoa/). Você pode conhecer os perfis e começar pelas opções que cabem na sua rotina: [atendimento online](/atendimento-remoto/?modalidade=online#psicologos) ou presencial em [Aracaju](/aracaju-se/), [Campo Grande](/campo-grande-ms/), [São Paulo](/sao-paulo-sp/) ou [Vitória](/vitoria-es/).

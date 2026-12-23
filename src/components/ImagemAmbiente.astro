@@ -21,8 +21,10 @@ interface Props {
   /** Ponto de recorte (sharp): center, top, bottom, left, right ou attention. */
   posicao?: 'center' | 'top' | 'bottom' | 'left' | 'right' | 'attention' | 'entropy';
   classe?: string;
+  /** Só em telas largas: no celular, nem aparece nem é baixada. */
+  soTelaLarga?: boolean;
 }
-const { arquivo, variante, prioridade = false, posicao = 'center', classe } = Astro.props;
+const { arquivo, variante, prioridade = false, posicao = 'center', classe, soTelaLarga = false } = Astro.props;
 const nome = arquivo.split('/').pop();
 const mestre = Object.entries(mestres).find(([k]) => k.endsWith(`/${nome}`))?.[1].default;
 if (!mestre) throw new Error(`Imagem não encontrada em public/imagens/paginas/: ${arquivo}`);
@@ -62,8 +64,9 @@ if (variante === 'abertura') {
   fallback = { src: jpg[1].src, srcset: srcset(jpg), sizes, width: 720, height: 480 };
 }
 ---
-<figure class:list={['ambiente', `ambiente--${variante}`, classe]} aria-hidden="true">
+<figure class:list={['ambiente', `ambiente--${variante}`, soTelaLarga && 'ambiente--so-larga', classe]} aria-hidden="true">
   <picture>
+    {soTelaLarga && <source media="(max-width: 899px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />}
     {fontes.map((f) => <source media={f.media} type={f.type} srcset={f.srcset} sizes={f.sizes} />)}
     <img
       src={fallback.src}
@@ -84,6 +87,7 @@ if (variante === 'abertura') {
   .ambiente img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .ambiente--abertura { aspect-ratio: 16 / 9; }
   @media (min-width: 900px) { .ambiente--abertura { aspect-ratio: 4 / 5; } }
+  @media (max-width: 899px) { .ambiente--so-larga { display: none; } }
   .ambiente--capa, .ambiente--detalhe { aspect-ratio: 3 / 2; }
   .ambiente--detalhe { max-width: 480px; }
 </style>

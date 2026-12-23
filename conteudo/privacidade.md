@@ -28,9 +28,12 @@ Quando permitido, o Google Analytics pode usar cookies próprios para distinguir
 
 ## Contato pelo WhatsApp
 
-Os botões de contato abrem o WhatsApp com uma mensagem inicial que você pode editar antes de enviar. Nada é enviado automaticamente. A conversa acontece diretamente no WhatsApp, entre você e o profissional, e segue também as regras de privacidade do próprio WhatsApp.
+Os botões de contato abrem o WhatsApp com uma mensagem inicial que você pode editar antes de enviar. Nada é enviado automaticamente. A conversa acontece diretamente no WhatsApp, entre você e quem recebe a mensagem, e segue também as regras de privacidade do próprio WhatsApp.
 
-No contato inicial, você pode compartilhar apenas o que se sentir confortável. Informações sobre sua procura por atendimento são tratadas pelo profissional com o sigilo previsto no Código de Ética Profissional do Psicólogo.
+- **Na página ou no card de um psicólogo**, a mensagem vai para o WhatsApp dele.
+- **Nos pedidos de ajuda para escolher, nos artigos e no rodapé**, a mensagem vai para a organização do site, e quem responde é um dos psicólogos da rede.
+
+No contato inicial, você pode compartilhar apenas o que se sentir confortável. Informações sobre sua procura por atendimento são tratadas com o sigilo previsto no Código de Ética Profissional do Psicólogo.
 
 ## Armazenamento no seu navegador
 

@@ -13,7 +13,7 @@ Formado em Psicologia pela UFES, com formação em Abordagem Centrada na Pessoa 
 
 <!-- Campo visível do card: Serviços oferecidos. Renderizar as ofertas confirmadas em profissionais.bernardo.servicos com rótulos de data/servicos.json e modalidade online/presencial de cada uma. Aguardar confirmação do cadastro; não publicar este comentário nem preencher serviços por suposição. -->
 
-**Conversar com Bernardo**
+**Mandar mensagem para Bernardo**
 
 <!-- Botão principal do card: remoto.cards.bernardo, em data/contatos.json. -->
 
@@ -21,7 +21,7 @@ Formado em Psicologia pela UFES, com formação em Abordagem Centrada na Pessoa 
 
 <!-- Link secundário: redes confirmadas de Bernardo no cadastro. -->
 
-[Ver perfil e experiência de Bernardo](/vitoria-es/)
+[Ver a página de Bernardo](/vitoria-es/)
 
 ## Raphael Coimbra
 
@@ -32,7 +32,7 @@ Formação avançada em prática da psicologia clínica na Abordagem Centrada na
 
 <!-- Campo visível do card: Serviços oferecidos. Renderizar as ofertas confirmadas em profissionais.raphael.servicos com rótulos de data/servicos.json e modalidade online/presencial de cada uma. Aguardar confirmação do cadastro; não publicar este comentário nem preencher serviços por suposição. -->
 
-**Conversar com Raphael**
+**Mandar mensagem para Raphael**
 
 <!-- Botão principal do card: remoto.cards.raphael, em data/contatos.json. -->
 
@@ -40,7 +40,7 @@ Formação avançada em prática da psicologia clínica na Abordagem Centrada na
 
 <!-- Link secundário: redes confirmadas de Raphael no cadastro. -->
 
-[Ver perfil e experiência de Raphael](/sao-paulo-sp/)
+[Ver a página de Raphael](/sao-paulo-sp/)
 
 ## Leandro Nonato
 
@@ -51,7 +51,7 @@ Formado em Psicologia pela UFMS, com formação em psicoterapia clínica na Abor
 
 <!-- Campo visível do card: Serviços oferecidos. Renderizar as ofertas confirmadas em profissionais.leandro.servicos com rótulos de data/servicos.json e modalidade online/presencial de cada uma. Aguardar confirmação do cadastro; não publicar este comentário nem preencher serviços por suposição. -->
 
-**Conversar com Leandro**
+**Mandar mensagem para Leandro**
 
 <!-- Botão principal do card: remoto.cards.leandro, em data/contatos.json. -->
 
@@ -59,7 +59,7 @@ Formado em Psicologia pela UFMS, com formação em psicoterapia clínica na Abor
 
 <!-- Link secundário: redes confirmadas de Leandro no cadastro. -->
 
-[Ver perfil e experiência de Leandro](/campo-grande-ms/)
+[Ver a página de Leandro](/campo-grande-ms/)
 
 ## Klécio Barbosa
 
@@ -70,7 +70,7 @@ Formado em Psicologia pela UFS, com atuação voltada a relações étnico-racia
 
 <!-- Campo visível do card: Serviços oferecidos. Renderizar as ofertas confirmadas em profissionais.klecio.servicos com rótulos de data/servicos.json e modalidade online/presencial de cada uma. Aguardar confirmação do cadastro; não publicar este comentário nem preencher serviços por suposição. -->
 
-**Conversar com Klécio**
+**Mandar mensagem para Klécio**
 
 <!-- Botão principal do card: remoto.cards.klecio, em data/contatos.json. -->
 
@@ -78,15 +78,15 @@ Formado em Psicologia pela UFS, com atuação voltada a relações étnico-racia
 
 <!-- Link secundário: redes confirmadas de Klécio no cadastro. -->
 
-[Ver perfil e experiência de Klécio](/aracaju-se/)
+[Ver a página de Klécio](/aracaju-se/)
 
 <!-- Microtextos de interface: aplicar as entradas abaixo ao estado correspondente, sem renderizá-las como um bloco adicional de conteúdo. -->
 
 ## Textos dos estados da listagem
 
-- Um resultado: **1 profissional encontrado.**
-- Vários resultados: **{quantidade} profissionais encontrados.**
-- Sem resultado: **Nenhum profissional encontrado com estes filtros. Tente outra combinação ou veja todos os profissionais.**
+- Um resultado: **1 psicólogo encontrado.**
+- Vários resultados: **{quantidade} psicólogos encontrados.**
+- Sem resultado: **Nenhum psicólogo encontrado com estes filtros. Tente outra combinação ou veja todos os psicólogos.**
 - Ação para remover os filtros: **Limpar filtros**.
 - Nome acessível do seletor de localização: **Filtrar profissionais por localização**.
 - Nome acessível do seletor de serviço: **Filtrar profissionais por serviço**.

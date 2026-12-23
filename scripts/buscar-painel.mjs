@@ -211,7 +211,7 @@ for (const artigo of painel.artigos) {
     titulo,
     descricao: descricao.length >= 20 ? descricao : `${titulo}: texto de ${artigo.autor_nome} no Psicólogo Homem.`,
   };
-  contatos.mensagens[artigo.id] = `Olá, Bernardo! Li o texto “${titulo}” no Psicólogo Homem e queria saber mais sobre o atendimento.`;
+  contatos.mensagens[artigo.id] = `Olá! Li o texto “${titulo}” no Psicólogo Homem e gostaria de ajuda para escolher um psicólogo.`;
   const regra = { destinatario: 'arranjos', mensagem: artigo.id };
   contatos.paginas[artigo.id] = { principal: regra, flutuante: regra };
 }

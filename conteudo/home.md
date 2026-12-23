@@ -7,64 +7,66 @@ cta_principal: home.principal
 whatsapp_flutuante: home.flutuante
 ---
 
-# Psicólogos homens: escuta e um olhar maduro sobre ser homem
+# Encontre um psicólogo homem perto de você ou online
 
-Somos um grupo de psicólogos homens com formação e experiência em psicoterapia, numa escuta que parte da sua história e respeita o seu ritmo. Atendemos homens e mulheres que preferem, neste momento, conversar com um homem, e publicamos textos para um olhar maduro sobre as masculinidades, no plural.
+Somos uma rede de psicólogos homens, para homens e mulheres. Escolha onde quer ser atendido, mande uma mensagem e marque um horário.
 
-**Conversar com um psicólogo**
+<!-- Componente escolha de cidade: um link por cidade com psicólogo cadastrado, em ordem alfabética, e um para o atendimento online. Abaixo, em segundo plano, o pedido de ajuda para escolher (home.principal, em data/contatos.json). -->
 
-<!-- Botão único da abertura: home.principal, em data/contatos.json (WhatsApp da Arranjos, que ajuda a encontrar o profissional). A frase abaixo do botão e a lista de cidades vêm do componente "Apoio da abertura". -->
+## Conheça os psicólogos
 
-<!-- Componente apoio da abertura -->
+A mensagem vai direto para o WhatsApp de quem você escolher.
 
-## Conheça os profissionais
+<!-- Componente lista compacta: até 8 profissionais em ordem sorteada a cada visita, com nome completo, CRP, contato direto e link para a página de cada um. -->
 
-Cada um atende no próprio consultório e também online. O contato é direto, pelo WhatsApp de quem você escolher.
+## Como marcar
 
-<!-- Componente lista compacta: até 8 profissionais em ordem sorteada a cada visita, com link para a página de cada um e para a lista completa com filtros. -->
+1. **Escolha o psicólogo.** Pela cidade ou pelo atendimento online. A página de cada um mostra a formação e a experiência dele.
+2. **Mande uma mensagem.** O botão abre o WhatsApp dele. Basta dizer que quer marcar um horário. Você não precisa contar o motivo.
+3. **Marque um horário.** Vocês combinam o dia, o valor e se a conversa será presencial ou online.
 
 ## Mulheres também nos procuram
 
-Muitas mulheres preferem conversar com um psicólogo homem, por razões que são só delas. Essa escolha é respeitada aqui, sem precisar ser explicada.
-
-- **Sua razão importa.** Você pode contar, ou não, por que prefere um homem.
-- **Sem hierarquia.** O gênero não torna ninguém melhor ou pior. O vínculo se constrói na relação.
-- **Sigilo e ética.** O atendimento segue o Código de Ética Profissional do Psicólogo e as resoluções do Conselho Federal de Psicologia.
+Muitas mulheres preferem conversar com um psicólogo homem, por razões que são só delas. Você pode contar o motivo ou não.
 
 [Leia: Para mulheres que buscam um psicólogo homem](/artigos/para-mulheres-que-buscam-um-psicologo-homem/)
 
-## Artigos
+## Para ler e pensar sobre ser homem
 
-Textos assinados pelos participantes e revisados antes da publicação, sobre terapia, masculinidades e as notícias do país.
+Textos de psicólogos sobre masculinidades, relações e terapia. Para ler com calma, mesmo que você não esteja procurando atendimento agora.
 
-<!-- Componente artigos recentes: os três mais recentes, pela data de publicação em data/paginas.json. -->
+<!-- Componente artigos recentes: o mais recente sobre masculinidades e os mais recentes de outros temas, pela data de publicação em data/paginas.json. -->
 
-## Algumas dúvidas antes de começar
+## Dúvidas antes de marcar
+
+### Não há psicólogo na minha cidade. E agora?
+
+Você pode ser atendido online por um psicólogo da rede, de qualquer lugar do Brasil. Nas primeiras conversas, vocês avaliam juntos se o atendimento online serve para o que você procura.
+
+[Ver quem atende online](/atendimento-remoto/?modalidade=online#psicologos)
+
+### Quanto custa uma sessão?
+
+O valor é combinado direto com o psicólogo, antes de o atendimento começar. Você pode perguntar já na primeira mensagem.
 
 ### Um psicólogo homem atende mulheres?
 
-Sim. Este site é para homens e mulheres que, neste momento, preferem conversar com um psicólogo homem. Você pode considerar essa preferência na sua escolha.
+Sim. A rede atende homens e mulheres que, neste momento, preferem conversar com um psicólogo homem.
 
 ### Um psicólogo homem é melhor do que uma psicóloga mulher?
 
-O gênero não torna um profissional melhor ou pior. A preferência pode ter significado para você, enquanto a confiança e o vínculo serão conhecidos na relação com o profissional.
+Não. O gênero não torna um profissional melhor ou pior. Sua preferência pode ter um significado para você, e a confiança se constrói na relação com cada profissional.
 
 [Entenda essa escolha](/artigos/ja-pensou-por-que-voce-busca-um-psicologo-homem/)
 
-### Como escolher um profissional?
+### Como saber qual psicólogo escolher?
 
-Conheça sua apresentação, formação e forma de trabalhar. No contato, você pode perguntar sobre o atendimento e contar o que procura, com o nível de detalhe que se sentir confortável em compartilhar. Se preferir, fale com a gente e ajudamos você a escolher.
+Leia a página de cada um e veja com quem você se imagina conversando. Você pode tirar dúvidas por mensagem antes de marcar e, se não se sentir à vontade, procurar outro profissional.
 
-[Como escolher um psicólogo homem](/artigos/como-escolher-um-psicologo-homem/) · [Conhecer os profissionais](/atendimento-remoto/)
-
-### Posso fazer terapia online?
-
-Sim. Os profissionais também atendem online, para pessoas em qualquer região do Brasil. Você pode entrar em contato com quem escolher para conversar sobre horários e funcionamento.
-
-[Ver atendimento online](/atendimento-remoto/)
+[Como escolher um psicólogo homem](/artigos/como-escolher-um-psicologo-homem/)
 
 ## Quem somos
 
-Um grupo fechado, formado por recomendação, de psicólogos homens que trabalham orientados pela Abordagem Centrada na Pessoa (ACP), uma forma de terapia em que a relação e a sua experiência ficam no centro. Somos abertos a diferentes orientações sexuais e identidades de gênero, inclusive homens trans.
+Psicólogos homens de diferentes cidades, com registro no Conselho Regional de Psicologia. Cada um atende no próprio consultório e também online. No nosso jeito de trabalhar, a conversa parte da sua experiência, sem uma ideia pronta de como você deveria ser.
 
-[Saiba mais sobre o grupo](/sobre/)
+[Saiba mais sobre a rede](/sobre/)

@@ -1,5 +1,5 @@
 ---
-/** Cabeçalho com a marca e o menu: Início, Sobre, Profissionais e Artigos (submenu). */
+/** Cabeçalho com a marca e o menu: Início, Encontrar um psicólogo (em destaque), Artigos e Quem somos. */
 import Marca from './Marca.astro';
 import Icone from './Icone.astro';
 import { dadosSite } from '../lib/dados';
@@ -8,7 +8,7 @@ import { url } from '../lib/caminhos';
 interface Props { rotaAtual: string }
 const { rotaAtual } = Astro.props;
 
-interface ItemMenu { rotulo: string; url: string | null; tipo?: string; itens?: { rotulo: string; url: string }[] }
+interface ItemMenu { rotulo: string; url: string | null; tipo?: string; destaque?: boolean; itens?: { rotulo: string; url: string }[] }
 const menu = dadosSite.menu as ItemMenu[];
 const atual = (u: string | null) => (u && (u === rotaAtual || (u === '/artigos/' && rotaAtual.startsWith('/artigos/'))) ? 'page' : undefined);
 const artigoAtivo = (i: ItemMenu) => i.itens?.some((s) => s.url === rotaAtual);
@@ -43,7 +43,7 @@ const artigoAtivo = (i: ItemMenu) => i.itens?.some((s) => s.url === rotaAtual);
             </li>
           ) : (
             <li class="navegacao__item">
-              <a class="navegacao__link" href={url(item.url ?? '/')} aria-current={atual(item.url)}>{item.rotulo}</a>
+              <a class:list={['navegacao__link', item.destaque && 'navegacao__link--destaque']} href={url(item.url ?? '/')} aria-current={atual(item.url)}>{item.rotulo}</a>
             </li>
           )
         )}
@@ -154,6 +154,8 @@ const artigoAtivo = (i: ItemMenu) => i.itens?.some((s) => s.url === rotaAtual);
   @media (min-width: 900px) {
     .cabecalho__alternar { display: none !important; }
     .navegacao__lista { display: flex; align-items: center; gap: 4px; }
+    .navegacao__link--destaque { padding-inline: 18px; margin-inline: 6px; border: 1.5px solid var(--ph-azul); font-weight: 600; }
+    .navegacao__link--destaque:hover { background: var(--ph-azul); color: var(--ph-giz); }
     .navegacao__item--sub { position: relative; }
     .navegacao__botao { width: auto; }
     .submenu {

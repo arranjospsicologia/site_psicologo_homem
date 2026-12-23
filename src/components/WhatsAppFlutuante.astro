@@ -1,9 +1,18 @@
 ---
-/** Botão flutuante, conforme a matriz de contatos. Não existe em Atendimento Remoto. */
+/**
+ * Botão flutuante, conforme a matriz de contatos. Não existe na lista de psicólogos.
+ * O rótulo diz com quem a pessoa vai falar: o próprio psicólogo ou a organização do site.
+ */
 import Icone from './Icone.astro';
 import type { Contato } from '../lib/contatos';
+import { profissionais } from '../lib/dados';
 interface Props { contato: Contato | null; paginaId: string; tipoPagina: string; profissionalId?: string }
 const { contato, paginaId, tipoPagina, profissionalId } = Astro.props;
+const prof = profissionais.find((p) => p.id === profissionalId);
+const rotulo = prof
+  ? (contato?.destinatarioId === prof.contato ? 'Mandar mensagem' : 'Pedir informações')
+  : paginaId === 'privacidade' ? 'Tirar uma dúvida' : 'Ajuda para escolher';
+const complemento = prof ? ` ${contato?.destinatarioId === prof.contato ? 'para' : 'sobre'} ${prof.nome_exibicao}` : '';
 ---
 {contato?.href && (
   <aside class="flutuante__regiao" aria-label="Contato rápido">
@@ -19,10 +28,10 @@ const { contato, paginaId, tipoPagina, profissionalId } = Astro.props;
     data-placement="flutuante"
     data-professional-id={profissionalId}
     data-recipient-id={contato.destinatarioId}
-    aria-label={`Conversar com ${contato.nomeSaudacao} pelo WhatsApp (abre em nova aba)`}
+    aria-label={`${rotulo}${complemento} pelo WhatsApp (abre em nova aba)`}
   >
     <Icone nome="conversa" classe="flutuante__icone" />
-    <span class="flutuante__texto" aria-hidden="true">WhatsApp</span>
+    <span class="flutuante__texto" aria-hidden="true">{rotulo}</span>
   </a>
   </aside>
 )}
@@ -37,9 +46,9 @@ const { contato, paginaId, tipoPagina, profissionalId } = Astro.props;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    width: 56px;
-    height: 56px;
-    border-radius: 28px;
+    height: 52px;
+    padding: 0 20px 0 16px;
+    border-radius: 26px;
     background: var(--ph-azul);
     color: var(--ph-giz);
     text-decoration: none;
@@ -49,11 +58,6 @@ const { contato, paginaId, tipoPagina, profissionalId } = Astro.props;
   }
   .flutuante:hover { background: var(--ph-grafite); }
   .flutuante:focus-visible { outline: none; box-shadow: var(--ph-sombra-foco); }
-  .flutuante__icone { width: 26px; height: 26px; }
-  .flutuante__texto { display: none; }
+  .flutuante__icone { width: 24px; height: 24px; }
   .flutuante[data-oculto] { opacity: 0; transform: translateY(12px); pointer-events: none; visibility: hidden; }
-  @media (min-width: 768px) {
-    .flutuante { width: auto; padding: 0 22px 0 18px; }
-    .flutuante__texto { display: inline; }
-  }
 </style>

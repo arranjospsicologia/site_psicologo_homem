@@ -23,10 +23,10 @@ const prof = profDe(p.profissional!);
 const doc = lerDocumento(textoFonte(p.fonte!));
 const contato = contatoDaPagina(paginaId, 'principal')!;
 const primeiroNome = prof.nome_exibicao.split(' ')[0];
-const rotuloConversar = `Conversar com ${primeiroNome}`;
+const rotuloMensagem = `Mandar mensagem para ${primeiroNome}`;
 
 const acoes = (i: number) => ({
-  [rotuloConversar]: { C: BotaoContato, props: { contato, rotulo: rotuloConversar, paginaId, tipoPagina: p.tipo, posicionamento: i === 0 ? 'abertura' : 'perfil', profissionalId: prof.id } },
+  [rotuloMensagem]: { C: BotaoContato, props: { contato, rotulo: rotuloMensagem, paginaId, tipoPagina: p.tipo, posicionamento: i === 0 ? 'abertura' : 'perfil', profissionalId: prof.id } },
   'Conhecer suas redes sociais': { C: RedesSociais, props: { profissional: prof, paginaId } },
   'Ver localização': { C: LinkLocalizacao, props: { profissional: prof, rotulo: 'Ver localização' } },
 });
@@ -58,8 +58,8 @@ const jsonLd = {
     acoes={acoes}
     comentarios={comentarios}
     laterais={{
-      ...(p.imagem ? { abertura: { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true } } } : {}),
-      [secaoConheca]: { C: Retrato, props: { profissional: prof, tamanhos: '(min-width: 900px) 340px, min(360px, 100vw)', prioridade: false } },
+      abertura: { C: Retrato, props: { profissional: prof, tamanhos: '(min-width: 900px) 380px, 280px', prioridade: true } },
+      ...(p.imagem ? { [secaoConheca]: { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura' } } } : {}),
     }}
     destaque={[secaoPresencial]}
   />
@@ -77,6 +77,8 @@ const jsonLd = {
 </Base>
 
 <style>
+  /* No celular, o rosto aparece logo depois do botão, sem ocupar a tela toda. */
+  @media (max-width: 899px) { :global(.abertura__lateral .retrato) { max-width: 280px; } }
   .textos { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
   .textos li { margin: 0; }
   .textos__todos { margin: 20px 0 0; }

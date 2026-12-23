@@ -1,0 +1,75 @@
+---
+/**
+ * Primeira escolha da página inicial: um link por cidade com psicólogo
+ * cadastrado (ordem alfabética, sem privilegiar ninguém) e um para o
+ * atendimento online. Cidade com um psicólogo leva à página dele; com mais de
+ * um, à lista já filtrada. Acima de 8 cidades, os nomes somem para caber mais.
+ */
+import Icone from './Icone.astro';
+import PedirAjuda from './PedirAjuda.astro';
+import { profissionais, cidadeUf, idLocalizacao, type Profissional } from '../lib/dados';
+import { contatoDaPagina } from '../lib/contatos';
+import { url } from '../lib/caminhos';
+
+interface Props { paginaId: string; tipoPagina: string }
+const { paginaId, tipoPagina } = Astro.props;
+
+const presenciais = profissionais.filter((p) => p.servicos.some((o) => o.modalidades.includes('presencial')));
+const porCidade = new Map<string, Profissional[]>();
+for (const p of presenciais) porCidade.set(idLocalizacao(p), [...(porCidade.get(idLocalizacao(p)) ?? []), p]);
+const cidades = [...porCidade.entries()]
+  .map(([id, ps]) => ({
+    rotulo: cidadeUf(ps[0]),
+    quem: ps.length === 1 ? ps[0].nome_exibicao : `${ps.length} psicólogos`,
+    destino: ps.length === 1 ? ps[0].pagina_local : `/atendimento-remoto/?modalidade=presencial&cidade=${id}#psicologos`,
+  }))
+  .sort((a, b) => a.rotulo.localeCompare(b.rotulo, 'pt-BR'));
+const comNomes = cidades.length <= 8;
+const temOnline = profissionais.some((p) => p.servicos.some((o) => o.modalidades.includes('online')));
+const contato = contatoDaPagina(paginaId, 'principal');
+---
+<nav class="escolha" aria-labelledby="t-escolha">
+  <p class="escolha__titulo" id="t-escolha">Onde você quer ser atendido?</p>
+  <ul class="escolha__lista">
+    {cidades.map((c) => (
+      <li>
+        <a class="escolha__opcao" href={url(c.destino)}>
+          <Icone nome="localizacao" />
+          <span class="escolha__texto"><span class="escolha__lugar">{c.rotulo}</span>{comNomes && <span class="escolha__quem">{c.quem}</span>}</span>
+        </a>
+      </li>
+    ))}
+    {temOnline && (
+      <li class="escolha__online">
+        <a class="escolha__opcao" href={url('/atendimento-remoto/?modalidade=online#psicologos')}>
+          <Icone nome="online" />
+          <span class="escolha__texto"><span class="escolha__lugar">Online</span><span class="escolha__quem">De qualquer lugar do Brasil</span></span>
+        </a>
+      </li>
+    )}
+  </ul>
+</nav>
+{contato && <PedirAjuda contato={contato} paginaId={paginaId} tipoPagina={tipoPagina} posicionamento="abertura" />}
+
+<style>
+  .escolha { margin: 0 0 16px; }
+  .escolha__titulo { margin: 0 0 10px; font-weight: 600; color: var(--ph-azul); }
+  .escolha__lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .escolha__lista li { margin: 0; }
+  .escolha__online { grid-column: 1 / -1; }
+  .escolha__opcao {
+    display: flex; align-items: center; gap: 10px;
+    height: 100%; min-height: 60px; padding: 8px 12px;
+    background: var(--ph-azul); color: var(--ph-giz);
+    border-radius: var(--ph-raio-botao); text-decoration: none; line-height: 1.3;
+  }
+  .escolha__opcao:hover { background: var(--ph-grafite); }
+  .escolha__opcao:focus-visible { outline: none; box-shadow: var(--ph-sombra-foco); }
+  .escolha__texto { min-width: 0; display: flex; flex-direction: column; }
+  .escolha__lugar { font-weight: 600; }
+  .escolha__quem { font-size: 0.8125rem; }
+  @media (max-width: 374px) {
+    .escolha__opcao { padding-inline: 10px; gap: 8px; }
+    .escolha__opcao :global(.ph-icon) { display: none; }
+  }
+</style>

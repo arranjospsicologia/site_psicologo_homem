@@ -42,4 +42,4 @@ Escolher um psicólogo homem não exige diminuir o trabalho das psicólogas mulh
 
 No Psicólogo Homem, os profissionais trabalham com a Abordagem Centrada na Pessoa. Essa abordagem valoriza a compreensão empática, a autenticidade na relação e o respeito à experiência de quem procura atendimento, como explica a [Associação Britânica de Aconselhamento e Psicoterapia](https://www.bacp.co.uk/about-therapy/types-of-therapy/person-centred-counselling/).
 
-Se você busca um psicólogo homem, pode começar conhecendo os profissionais e conversando sobre suas expectativas. **Entre em contato com a Arranjos para saber sobre as possibilidades de atendimento.** A escolha pode começar por uma preferência e ganhar sentido na relação que vocês construírem.
+Se você busca um psicólogo homem, pode começar conhecendo os profissionais e conversando sobre suas expectativas. [Veja quem atende na sua cidade ou online](/atendimento-remoto/) e mande uma mensagem para quem você escolher. A escolha pode começar por uma preferência e ganhar sentido na relação que vocês construírem.

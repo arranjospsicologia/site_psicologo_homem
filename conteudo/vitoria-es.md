@@ -12,15 +12,17 @@ whatsapp_flutuante: vitoria.flutuante
 
 # Psicólogo homem em Vitória–ES
 
-Se você procura um psicólogo homem em Vitória, conheça **Bernardo Carielo**. O atendimento presencial acontece em Jardim da Penha, para homens e mulheres que desejam conversar sobre suas questões com um homem.
+**Bernardo Carielo Macedo de Oliveira Pinto · Psicólogo · CRP 16/5527**
 
-**Conversar com Bernardo**
+**Bernardo Carielo** atende homens e mulheres em Jardim da Penha, em Vitória, e também online.
+
+**Mandar mensagem para Bernardo**
 
 <!-- Botão principal: vitoria.principal, em data/contatos.json. -->
 
-## Conheça Bernardo Carielo
+A mensagem vai direto para o WhatsApp de Bernardo. Pergunte o que quiser e marque um horário.
 
-**Bernardo Carielo Macedo de Oliveira Pinto · Psicólogo · CRP 16/5527**
+## Conheça Bernardo Carielo
 
 Bernardo é formado em Psicologia pela Universidade Federal do Espírito Santo e tem formação em Abordagem Centrada na Pessoa pelo EncontroACP. Atende presencialmente em Vitória e também online.
 
@@ -44,12 +46,12 @@ Você pode chegar com uma questão definida ou com algo que ainda está difícil
 
 <!-- Link de localização: endereço confirmado de Bernardo no cadastro. -->
 
-## Quer saber mais sobre o atendimento?
+## Para marcar um horário
 
-Escreva para Bernardo para conversar sobre horários, funcionamento das sessões e o que você procura neste momento.
+Mande uma mensagem para Bernardo dizendo se prefere atendimento presencial ou online. Você pode perguntar sobre horários, valores e como são as sessões.
 
-**Conversar com Bernardo**
+**Mandar mensagem para Bernardo**
 
 <!-- Mesmo destino do botão principal: vitoria.principal. -->
 
-Se preferir conversar à distância, [conheça o atendimento online](/atendimento-remoto/).
+Você também pode [conhecer os outros psicólogos da rede](/atendimento-remoto/).

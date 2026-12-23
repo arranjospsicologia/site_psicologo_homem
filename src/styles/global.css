@@ -130,6 +130,9 @@ a:hover { text-decoration-thickness: 2px; }
 .abertura { padding-block: 40px 48px; }
 .abertura + .secao { border-top: var(--ph-borda); }
 .abertura__texto > p:first-of-type { font-size: 1.125rem; }
+/* Página de cidade: nome completo e CRP antes da apresentação. */
+.abertura__texto > p.identificacao:first-of-type { font-size: 0.9375rem; line-height: 1.45; }
+.abertura__texto > .identificacao + p { font-size: 1.125rem; }
 @media (min-width: 768px) {
   .abertura { padding-block: 72px 64px; }
   .abertura__texto > p:first-of-type { font-size: 1.25rem; }

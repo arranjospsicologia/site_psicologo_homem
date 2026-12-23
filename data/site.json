@@ -10,23 +10,23 @@
       "url": "/"
     },
     {
-      "rotulo": "Quem somos",
-      "url": "/sobre/"
-    },
-    {
-      "rotulo": "Profissionais",
-      "url": "/atendimento-remoto/"
+      "rotulo": "Encontrar um psicólogo",
+      "url": "/atendimento-remoto/",
+      "destaque": true
     },
     {
       "rotulo": "Artigos",
       "url": "/artigos/"
+    },
+    {
+      "rotulo": "Quem somos",
+      "url": "/sobre/"
     }
   ],
   "hub_artigos": true,
   "rodape": {
     "todas_as_paginas": true,
-    "organizacao": "Psicólogo Homem é organizado pela Arranjos Psicologia e reúne psicólogos homens de diferentes cidades do Brasil.",
-    "link_organizacao": "arranjos",
+    "organizacao": "A Arranjos aparece só em Quem somos e na Privacidade (decidido em 2026-12-23).",
     "ajuda": "Ficou com alguma dúvida? Entre em contato.",
     "contato": "arranjos",
     "links_obrigatorios": [
@@ -39,7 +39,7 @@
   "listagem": {
     "pagina": "remoto",
     "url": "/atendimento-remoto/",
-    "rotulo_menu": "Profissionais",
+    "rotulo_menu": "Encontrar um psicólogo",
     "cobertura_online": "Brasil",
     "whatsapp_flutuante": false,
     "campos_card": [

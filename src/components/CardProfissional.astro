@@ -14,7 +14,7 @@ interface Props { profissional: Profissional; descricao?: string; rotuloServicos
 const { profissional: p, descricao, rotuloServicos } = Astro.props;
 const ofertas = p.servicos.map((o) => `${o.servico_id}:${o.modalidades.join(',')}`).join(' ');
 const temOnline = p.servicos.some((o) => o.modalidades.includes('online'));
-const rotuloLocal = `Ver perfil e experiência de ${p.nome_exibicao.split(' ')[0]}`;
+const rotuloLocal = `Ver a página de ${p.nome_exibicao.split(' ')[0]}`;
 ---
 <li class="card" data-card data-id={p.id} data-localizacao={idLocalizacao(p)} data-ofertas={ofertas}>
   <article class="card__corpo" aria-labelledby={`card-${p.id}`}>
@@ -27,13 +27,15 @@ const rotuloLocal = `Ver perfil e experiência de ${p.nome_exibicao.split(' ')[0
       </p>
       <p class="card__local"><Icone nome="localizacao" classe="ph-icon--p" />{cidadeUf(p)}{temOnline && ' · Atendimento online'}</p>
     </div>
+    <div class="card__contato">
+      <BotaoContato contato={contatoDoCard(p.id)} rotulo={`Mandar mensagem para ${p.nome_exibicao.split(' ')[0]}`} paginaId="remoto" tipoPagina="diretorio" posicionamento="card" profissionalId={p.id} />
+    </div>
     <div class="card__texto">
       {descricao ? <Fragment set:html={descricao} /> : <p><Pendente descricao={`Descrição de ${p.nome_exibicao}`} /></p>}
       <p class="card__abordagem"><Icone nome="abordagem" classe="ph-icon--p" />{p.abordagem}</p>
       <ServicosOferecidos profissional={p} rotulo={rotuloServicos} compacto nivel="p" />
     </div>
     <div class="card__acoes">
-      <BotaoContato contato={contatoDoCard(p.id)} rotulo={`Conversar com ${p.nome_exibicao.split(' ')[0]}`} paginaId="remoto" tipoPagina="diretorio" posicionamento="card" profissionalId={p.id} />
       <RedesSociais profissional={p} paginaId="remoto" rotulo="Redes sociais:" />
       <a class="card__local-link" href={url(p.pagina_local)}>{rotuloLocal}<Icone nome="seta-direita" classe="ph-icon--p" /></a>
     </div>
@@ -46,7 +48,7 @@ const rotuloLocal = `Ver perfil e experiência de ${p.nome_exibicao.split(' ')[0
   .card__corpo {
     display: grid;
     grid-template-columns: 96px 1fr;
-    grid-template-areas: 'foto id' 'texto texto' 'acoes acoes';
+    grid-template-areas: 'foto id' 'contato contato' 'texto texto' 'acoes acoes';
     gap: 16px;
     padding: 20px;
     background: var(--ph-giz);
@@ -58,9 +60,10 @@ const rotuloLocal = `Ver perfil e experiência de ${p.nome_exibicao.split(' ')[0
   .card__corpo :global(.card__retrato) { grid-area: foto; align-self: start; }
   .card__identificacao { grid-area: id; align-self: center; }
   .card__texto { grid-area: texto; }
+  .card__contato { grid-area: contato; }
   .card__acoes { grid-area: acoes; display: grid; gap: 8px; justify-items: start; }
-  .card__acoes :global(.botao) { width: 100%; }
-  .card__acoes :global(.acao-pendente) { width: 100%; }
+  .card__contato :global(.botao) { width: 100%; }
+  .card__contato :global(.acao-pendente) { width: 100%; }
   .card__nome { font-size: 1.3125rem; margin: 0 0 4px; }
   .card__registro { margin: 0; font-size: 0.9375rem; color: var(--ph-grafite); line-height: 1.45; }
   .card__nome-completo { display: block; }
@@ -69,10 +72,10 @@ const rotuloLocal = `Ver perfil e experiência de ${p.nome_exibicao.split(' ')[0
   .card__abordagem { display: flex; align-items: center; gap: 8px; font-weight: 500; color: var(--ph-azul); }
   .card__local-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 500; }
   @media (min-width: 600px) {
-    .card__corpo { grid-template-columns: 160px 1fr; grid-template-areas: 'foto id' 'foto texto' 'acoes acoes'; column-gap: 24px; padding: 24px; }
+    .card__corpo { grid-template-columns: 160px 1fr; grid-template-areas: 'foto id' 'foto contato' 'foto texto' 'acoes acoes'; column-gap: 24px; padding: 24px; }
     .card__identificacao { align-self: start; }
-    .card__acoes :global(.botao) { width: auto; }
-    .card__acoes :global(.acao-pendente) { width: auto; }
+    .card__contato :global(.botao) { width: auto; }
+    .card__contato :global(.acao-pendente) { width: auto; }
   }
   @media (min-width: 1000px) {
     .card__corpo { grid-template-columns: 180px 1fr; }

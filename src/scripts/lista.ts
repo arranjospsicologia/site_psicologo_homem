@@ -110,4 +110,7 @@ export function iniciarLista(): void {
     }));
 
   aplicar(false);
+  // Quem já chega com a escolha feita (?modalidade=...#psicologos) vai direto aos cards;
+  // os filtros só aparecem agora e empurrariam a lista para baixo.
+  if (location.hash === '#psicologos') contagem.scrollIntoView();
 }

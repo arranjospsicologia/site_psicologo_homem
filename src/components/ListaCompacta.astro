@@ -1,17 +1,20 @@
 ---
 /**
  * Lista compacta de profissionais para a página inicial: foto redonda, nome,
- * cidade e modalidades, com link para a página de cada um. Pensada para crescer
+ * cidade, modalidades e registro, com contato direto e link para a página de cada um. Pensada para crescer
  * (20+ pessoas): mostra até `limite` cards, sorteados uma vez por visita (mesma
  * ordem da listagem completa), e leva à lista completa com filtros.
  */
 import Retrato from './Retrato.astro';
 import Icone from './Icone.astro';
+import BotaoContato from './BotaoContato.astro';
+import Pendente from './Pendente.astro';
 import { profissionais, cidadeUf, textoModalidades, type Modalidade } from '../lib/dados';
+import { contatoDoCard } from '../lib/contatos';
 import { url } from '../lib/caminhos';
 
-interface Props { limite?: number }
-const { limite = 8 } = Astro.props;
+interface Props { paginaId: string; tipoPagina: string; limite?: number }
+const { paginaId, tipoPagina, limite = 8 } = Astro.props;
 const modalidades = (p: (typeof profissionais)[number]) =>
   textoModalidades([...new Set(p.servicos.flatMap((o) => o.modalidades))] as Modalidade[]);
 const todosOnline = profissionais.every((p) => p.servicos.some((o) => o.modalidades.includes('online')));
@@ -21,22 +24,25 @@ const estados = new Set(profissionais.map((p) => p.uf)).size;
 <div class="compacta" data-lista-compacta style={`--limite: ${limite}`}>
   <ul class="compacta__grade" data-cards>
     {profissionais.map((p) => (
-      <li data-id={p.id}>
-        <a class="compacta__card" href={url(p.pagina_local)}>
-          <Retrato profissional={p} tamanhos="64px" classe="compacta__foto" />
-          <span class="compacta__texto">
-            <span class="compacta__nome">{p.nome_exibicao}</span>
-            <span class="compacta__cidade">{cidadeUf(p)}</span>
-            <span class="compacta__modo">{modalidades(p)}</span>
-          </span>
-        </a>
+      <li class="compacta__card" data-id={p.id}>
+        <Retrato profissional={p} tamanhos="72px" classe="compacta__foto" />
+        <div class="compacta__texto">
+          <h3 class="compacta__nome">{p.nome_exibicao}</h3>
+          <p class="compacta__cidade">{cidadeUf(p)}</p>
+          <p class="compacta__modo">{modalidades(p)}</p>
+        </div>
+        <p class="compacta__registro">{p.nome_registro ?? p.nome_exibicao}<br />Psicólogo · {p.crp ? `CRP ${p.crp}` : <Pendente descricao={`CRP de ${p.nome_exibicao}`} />}</p>
+        <div class="compacta__acoes">
+          <BotaoContato contato={contatoDoCard(p.id)} rotulo="Mandar mensagem" complemento={`para ${p.nome_exibicao}`} paginaId={paginaId} tipoPagina={tipoPagina} posicionamento="card" profissionalId={p.id} />
+          <a class="compacta__perfil" href={url(p.pagina_local)}>Ver a página dele<span class="visualmente-oculto">: {p.nome_exibicao}, {cidadeUf(p)}</span></a>
+        </div>
       </li>
     ))}
   </ul>
   <div class="compacta__rodape">
     <a class="botao botao--secundario" href={url('/atendimento-remoto/')}>
       <Icone nome="profissionais" />
-      {total > limite ? `Ver todos os ${total} profissionais` : 'Ver todos e filtrar por cidade e serviço'}
+      {total > limite ? `Ver os ${total} psicólogos` : 'Buscar por serviço'}
     </a>
     <p class="compacta__resumo">{total} psicólogos em {estados} {estados === 1 ? 'estado' : 'estados'}{todosOnline && ', todos com atendimento online'}.</p>
   </div>
@@ -57,17 +63,19 @@ const estados = new Set(profissionais.map((p) => p.uf)).size;
   .compacta__grade li { margin: 0; }
   .compacta__grade li:nth-child(n + 9) { display: none; }
   .compacta__card {
-    display: flex; align-items: center; gap: 14px; height: 100%; min-height: 92px;
-    padding: 12px 14px; background: var(--ph-giz); border: var(--ph-borda); border-radius: var(--ph-raio-bloco);
-    color: var(--ph-grafite); text-decoration: none;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    display: grid; grid-template-columns: 72px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 10px 14px; align-items: center;
+    padding: 16px; background: var(--ph-giz); border: var(--ph-borda); border-radius: var(--ph-raio-bloco);
   }
-  .compacta__card:hover, .compacta__card:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 20px rgb(34 56 70 / 0.14); border-color: var(--ph-azul); }
-  .compacta__card :global(.compacta__foto) { flex: none; width: 64px; height: 64px; aspect-ratio: 1; border-radius: 50%; }
-  .compacta__texto { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-  .compacta__nome { font-family: var(--ph-fonte-editorial); font-size: 1.125rem; line-height: 1.25; color: var(--ph-azul); }
-  .compacta__cidade { font-size: 0.8125rem; font-weight: 700; color: var(--ph-cobre); }
-  .compacta__modo { font-size: 0.8125rem; color: var(--ph-cinza); }
+  .compacta__card :global(.compacta__foto) { width: 72px; height: 72px; aspect-ratio: 1; border-radius: 50%; }
+  .compacta__card p { margin: 0; max-width: none; }
+  .compacta__nome { margin: 0; font-family: var(--ph-fonte-editorial); font-weight: 500; font-size: 1.1875rem; line-height: 1.25; }
+  .compacta__cidade { font-size: 0.9375rem; font-weight: 700; color: var(--ph-cobre); line-height: 1.4; }
+  .compacta__modo { font-size: 0.875rem; color: var(--ph-cinza); line-height: 1.4; }
+  .compacta__registro { grid-column: 1 / -1; font-size: 0.8125rem; line-height: 1.45; color: var(--ph-cinza); }
+  .compacta__acoes { grid-column: 1 / -1; align-self: end; display: grid; gap: 2px; justify-items: center; }
+  .compacta__acoes :global(.botao) { width: 100%; }
+  .compacta__acoes :global(.acao-pendente) { width: 100%; }
+  .compacta__perfil { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
   .compacta__rodape { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 24px; }
   .compacta__resumo { margin: 0; font-size: 0.9375rem; color: var(--ph-cinza); }
 </style>

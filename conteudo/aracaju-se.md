@@ -14,15 +14,17 @@ fonte_dados: textos enviados pelo usuário em 2026-12-23
 
 # Psicólogo homem em Aracaju–SE
 
-Se você procura um psicólogo homem em Aracaju, conheça **Klécio Barbosa**. O atendimento é dirigido a homens e mulheres que, neste momento, se sentiriam mais confortáveis em conversar com um homem.
+**Klécio Barbosa da Silva Assis · Psicólogo · CRP 19/4639**
 
-**Conversar com Klécio**
+**Klécio Barbosa** atende homens e mulheres em Aracaju e também online, em português ou em **Libras**.
 
-<!-- Botão principal: aracaju.principal, com destino a Klécio. -->
+**Mandar mensagem para Klécio**
+
+<!-- Botão principal: aracaju.principal, em data/contatos.json. -->
+
+A mensagem vai direto para o WhatsApp de Klécio. Pergunte o que quiser e marque um horário.
 
 ## Conheça Klécio Barbosa
-
-**Klécio Barbosa da Silva Assis · Psicólogo · CRP 19/4639**
 
 Klécio é psicólogo em Aracaju, formado pela Universidade Federal de Sergipe, com atuação voltada a relações étnico-raciais, gênero e sexualidade. De 2018 a 2020, integrou o Grupo de Trabalho em Psicologia e Relações Interétnicas do Conselho Regional de Psicologia de Sergipe, e já participou de debates públicos sobre a saúde mental da população negra.
 
@@ -42,18 +44,16 @@ Raça, gênero e sexualidade fazem parte da maneira como cada pessoa vive e é v
 
 <!-- Componente de endereço: exibir local real, bairro e link de localização do cadastro de Klécio. Não publicar dados presumidos. -->
 
-Para saber sobre os horários e combinar seu atendimento presencial, converse com Klécio. Você pode esclarecer suas dúvidas antes de agendar.
-
 **Ver localização**
 
 <!-- Link de localização: endereço do cadastro de Klécio. -->
 
-## Para começar
+## Para marcar um horário
 
-Escreva para Klécio para saber sobre horários e funcionamento das sessões individuais, presenciais ou online, em português ou em Libras.
+Mande uma mensagem para Klécio dizendo se prefere atendimento presencial ou online, em português ou em Libras. Você pode perguntar sobre horários, valores e como são as sessões.
 
-**Conversar com Klécio**
+**Mandar mensagem para Klécio**
 
 <!-- Mesmo destino do botão principal: aracaju.principal. -->
 
-Também é possível [conhecer os outros profissionais do grupo](/atendimento-remoto/).
+Você também pode [conhecer os outros psicólogos da rede](/atendimento-remoto/).

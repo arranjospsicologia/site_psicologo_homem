@@ -13,15 +13,15 @@ const doc = lerDocumento(textoFonte(p.fonte!));
 const contato = contatoDaPagina('remoto', 'principal')!;
 const secaoLista = doc.secoes.find((s) => s.titulo === 'Escolha com quem conversar');
 if (!secaoLista?.id) throw new Error('Seção da listagem não encontrada em atendimento-remoto.md');
-// Linhas de opções ("Todos · ...") são instruções de composição; as opções vêm do cadastro.
-const [textoLocalizacao, textoCombinacao] = paragrafos(secaoLista).filter((h) => !/^<p>Todos\b/.test(h));
+// Parágrafo opcional da seção: ajuda do filtro de cidade. As opções vêm do cadastro.
+const [textoLocalizacao] = paragrafos(secaoLista);
 ---
 <Base paginaId="remoto" tipoPagina={p.tipo} imagemOg={p.imagem ? '/og/pagina/remoto.jpg' : undefined}>
   <Secoes
     doc={doc}
-    acoes={{ 'Conversar com um psicólogo': { C: BotaoContato, props: { contato, rotulo: 'Conversar com um psicólogo', paginaId: 'remoto', tipoPagina: p.tipo, posicionamento: 'conteudo' } } }}
+    acoes={{ 'Pedir ajuda para escolher': { C: BotaoContato, props: { contato, rotulo: 'Pedir ajuda para escolher', paginaId: 'remoto', tipoPagina: p.tipo, posicionamento: 'conteudo' } } }}
     destaque={['prefere-ajuda-para-escolher']}
-    substituir={{ [secaoLista.id]: { C: ListaProfissionais, props: { textoLocalizacao, textoCombinacao } } }}
-    laterais={p.imagem ? { abertura: { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true } } } : {}}
+    substituir={{ [secaoLista.id]: { C: ListaProfissionais, props: { textoLocalizacao } } }}
+    laterais={p.imagem ? { abertura: { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true, soTelaLarga: true } } } : {}}
   />
 </Base>

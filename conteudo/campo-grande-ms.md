@@ -14,15 +14,17 @@ fonte_dados: https://leandrononato.com.br/ (consultado em 2026-12-16)
 
 # Psicólogo homem em Campo Grande–MS
 
-Se você procura um psicólogo homem em Campo Grande, conheça **Leandro Nonato**. O atendimento é dirigido a homens e mulheres que, neste momento, se sentiriam mais confortáveis em conversar com um homem.
+**Leandro Nonato Ramalho · Psicólogo · CRP 14/07892-7**
 
-**Conversar com Leandro**
+**Leandro Nonato** atende homens e mulheres na Chácara Cachoeira, em Campo Grande, e também online.
 
-<!-- Botão principal: campogrande.principal, com destino a Leandro. -->
+**Mandar mensagem para Leandro**
+
+<!-- Botão principal: campogrande.principal, em data/contatos.json. -->
+
+A mensagem vai direto para o WhatsApp de Leandro. Pergunte o que quiser e marque um horário.
 
 ## Conheça Leandro Nonato
-
-**Leandro Nonato Ramalho · Psicólogo · CRP 14/07892-7**
 
 Leandro é psicólogo em Campo Grande, formado pela UFMS, com formação em psicoterapia clínica na Abordagem Centrada na Pessoa e 11 anos de atendimento em consultório. De 2018 a 2022, organizou o **Coletivo MASSA** (Masculinidades Autênticas, Sensíveis, Saudáveis e Acolhedoras), com rodas de conversa entre homens. Nas sessões, o ponto de partida é a sua experiência, no seu tempo e com as palavras que você tiver.
 
@@ -42,18 +44,16 @@ Leandro também coordena grupos. Para quem quer conversar sobre ser homem com ou
 
 <!-- Componente de endereço: exibir local real, bairro e link de localização do cadastro de Leandro. Não publicar dados presumidos. -->
 
-Para saber sobre os horários e combinar seu atendimento presencial, converse com Leandro. Você pode esclarecer suas dúvidas antes de agendar.
-
 **Ver localização**
 
 <!-- Link de localização: endereço do cadastro de Leandro. -->
 
-## Para começar
+## Para marcar um horário
 
-Escreva para Leandro para saber sobre horários e funcionamento das sessões, individuais ou em grupo, presenciais ou online.
+Mande uma mensagem para Leandro dizendo se prefere atendimento presencial ou online. Você pode perguntar sobre horários, valores e como são as sessões.
 
-**Conversar com Leandro**
+**Mandar mensagem para Leandro**
 
 <!-- Mesmo destino do botão principal: campogrande.principal. -->
 
-Também é possível [conhecer as opções de atendimento online](/atendimento-remoto/).
+Você também pode [conhecer os outros psicólogos da rede](/atendimento-remoto/).

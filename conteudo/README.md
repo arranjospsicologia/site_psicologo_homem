@@ -4,7 +4,7 @@ Redigidos em 2 de novembro de 2026, conforme o escopo do item 1 da lista de pend
 
 | Página ou componente | Arquivo | Conteúdo |
 |---|---|---|
-| Home | [home.md](home.md) | Abertura curta, CTA, nota de formação e experiência, acessos locais e FAQ |
+| Home | [home.md](home.md) | Escolha por cidade ou online, psicólogos com contato direto, passos para marcar, artigos e FAQ |
 | Sobre Nós | [sobre.md](sobre.md) | Intenção do projeto, preferência, vínculo, ACP e autonomia |
 | Vitória–ES | [vitoria-es.md](vitoria-es.md) | Apresentação de Bernardo, endereço, convites de contato e redes |
 | São Paulo–SP | [sao-paulo-sp.md](sao-paulo-sp.md) | Apresentação de Raphael e convites de contato, redes e localização |
@@ -12,11 +12,11 @@ Redigidos em 2 de novembro de 2026, conforme o escopo do item 1 da lista de pend
 | Campo Grande–MS | [campo-grande-ms.md](campo-grande-ms.md) | Apresentação de Leandro e convites de contato, redes e localização |
 | Atendimento Remoto | [atendimento-remoto.md](atendimento-remoto.md) | Apresentação nacional, filtros por localização e serviço, escolha e início do atendimento |
 | Cards | [cards-profissionais.md](componentes/cards-profissionais.md) | Descrições, chamadas e microtextos dos estados da listagem |
-| Rodapé | [rodape.md](componentes/rodape.md) | Organização institucional, contato e links exigidos |
+| Rodapé | [rodape.md](componentes/rodape.md) | Apresentação da rede, contato, aviso de emergência e links exigidos |
 
 ## Como usar os arquivos
 
-O texto após os metadados é a copy de cada página. Chamadas em negrito como **“Conversar com Bernardo”** e **“Entrar em contato”** são os rótulos dos botões na posição indicada; não devem ser convertidas em parágrafos soltos na construção.
+O texto após os metadados é a copy de cada página. Chamadas em negrito como **“Mandar mensagem para Bernardo”** e **“Entrar em contato”** são os rótulos dos botões na posição indicada; não devem ser convertidas em parágrafos soltos na construção.
 
 Os comentários ocultos localizam componentes e vínculos de dados. Não fazem parte do texto público. Os metadados também são internos e não devem aparecer na página.
 

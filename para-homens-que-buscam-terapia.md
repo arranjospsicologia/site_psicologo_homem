@@ -40,4 +40,4 @@ Os profissionais do Psicólogo Homem trabalham com a Abordagem Centrada na Pesso
 
 Um psicólogo homem não compreende automaticamente outro homem, assim como uma psicóloga mulher pode construir com você uma relação acolhedora. Sua preferência merece espaço, junto da avaliação do profissional e do vínculo que se desenvolve.
 
-**Se você quer começar, entre em contato com a Arranjos para conhecer as possibilidades de atendimento.** Você pode trazer suas dúvidas antes mesmo de saber exatamente o que deseja trabalhar na terapia.
+Se você quer começar, [veja quem atende na sua cidade ou online](/atendimento-remoto/) e mande uma mensagem para quem você escolher. Você pode trazer suas dúvidas antes mesmo de saber exatamente o que deseja trabalhar na terapia.

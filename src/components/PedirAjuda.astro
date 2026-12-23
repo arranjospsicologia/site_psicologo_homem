@@ -1,0 +1,26 @@
+---
+/** Pedido de ajuda para escolher, em segundo plano: link discreto para o WhatsApp da organização do site. */
+import type { Contato } from '../lib/contatos';
+
+interface Props { contato: Contato; paginaId: string; tipoPagina: string; posicionamento?: 'abertura' | 'conteudo' }
+const { contato, paginaId, tipoPagina, posicionamento = 'conteudo' } = Astro.props;
+---
+{contato.href && (
+  <p class="ajuda">
+    Não sabe quem escolher? <a
+      href={contato.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-evento="contact_click"
+      data-page-id={paginaId}
+      data-page-type={tipoPagina}
+      data-placement={posicionamento}
+      data-recipient-id={contato.destinatarioId}
+    >Peça ajuda pelo WhatsApp<span class="visualmente-oculto"> (abre em nova aba)</span></a>. Quem responde é um dos psicólogos da rede.
+  </p>
+)}
+
+<style>
+  .ajuda { margin: 0; font-size: 0.9375rem; color: var(--ph-cinza); }
+  .ajuda a { font-weight: 600; }
+</style>

@@ -1,13 +1,13 @@
 ---
-/** Os artigos mais recentes, para a página inicial, com link para /artigos/. */
+/** Artigos da página inicial (masculinidades primeiro, depois os mais recentes), com link para /artigos/. */
 import CardArtigo from './CardArtigo.astro';
 import Icone from './Icone.astro';
-import { artigos } from '../lib/dados';
+import { artigosDaHome } from '../lib/dados';
 import { url } from '../lib/caminhos';
 
 interface Props { quantidade?: number }
 const { quantidade = 3 } = Astro.props;
-const lista = artigos.slice(0, quantidade);
+const lista = artigosDaHome(quantidade);
 ---
 <ul class="artigos-recentes">
   {lista.map((a) => <li><CardArtigo artigo={a} /></li>)}

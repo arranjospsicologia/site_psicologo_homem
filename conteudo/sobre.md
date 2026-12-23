@@ -9,15 +9,11 @@ whatsapp_flutuante: sobre.flutuante
 
 # Quem somos
 
-Somos um grupo de psicólogos homens de diferentes cidades do Brasil. Atendemos homens e mulheres que preferem, neste momento, conversar com um homem, e escrevemos para levar informação e um olhar maduro sobre o que é ser homem hoje.
+Somos uma rede de psicólogos homens de diferentes cidades do Brasil. Atendemos homens e mulheres que preferem, neste momento, conversar com um homem, e escrevemos para levar informação e um olhar maduro sobre o que é ser homem hoje.
 
-## Um projeto da Arranjos Psicologia
+**Encontrar um psicólogo**
 
-O Psicólogo Homem é um projeto da [Arranjos Psicologia](https://arranjospsicologia.com.br/), que organiza o site e reúne os participantes. A proposta é juntar, em um só lugar, psicólogos homens de diferentes cidades que possam ser uma referência para quem procura terapia e para quem quer pensar sobre masculinidades.
-
-Também queremos espalhar informação voltada ao cuidado do homem, nos artigos e nas conversas que eles abrem.
-
-O grupo é fechado e formado por recomendação. Cada participante atende no próprio consultório e também online, e conduz os próprios atendimentos: o site aproxima você de quem pode escutá-lo.
+<!-- Botão: leva à lista de psicólogos, /atendimento-remoto/. -->
 
 ## Masculinidades, no plural
 
@@ -25,7 +21,7 @@ Não existe uma única forma de ser homem. Família, raça, sexualidade, idade, 
 
 Quando um homem conhece outras formas de existir, pode se perguntar se precisa mesmo performar tudo aquilo que esperam dele. É esse tipo de pergunta que queremos abrir, sem dizer como cada um deve ser.
 
-O grupo é aberto a psicólogos de diferentes orientações sexuais e identidades de gênero, inclusive homens trans, e a perspectivas diversas sobre masculinidades. Alguns de nós têm experiência com rodas de conversa e grupos de homens.
+A rede é aberta a psicólogos de diferentes orientações sexuais e identidades de gênero, inclusive homens trans, e a perspectivas diversas sobre masculinidades. Alguns de nós têm experiência com rodas de conversa e grupos de homens.
 
 ## Sua preferência pode fazer parte da escolha
 
@@ -53,14 +49,16 @@ Os artigos do site respondem a dúvidas de quem procura terapia e comentam notí
 
 [Ler os artigos](/artigos/)
 
-## Conheça os profissionais
+## Como a rede funciona
 
-Você pode começar pela cidade do atendimento presencial ou conhecer quem atende online. Na lista de profissionais, é possível buscar por atendimento online ou presencial, por cidade e pelo serviço que você procura.
+A rede é fechada e formada por recomendação. Cada psicólogo atende no próprio consultório e também online, combina horários e valores direto com você e responde pelo próprio trabalho.
 
-[Conhecer os profissionais](/atendimento-remoto/)
+Você pode escolher pela cidade, pelo atendimento online ou pelo serviço que procura, e falar direto com o psicólogo.
 
-Se preferir, fale com a gente. Ajudamos você a encontrar o profissional certo.
+**Encontrar um psicólogo**
 
-**Conversar com um psicólogo**
+<!-- Componente pedir ajuda: sobre.principal, em data/contatos.json. -->
 
-<!-- Botão principal: sobre.principal, em data/contatos.json. -->
+## Quem organiza o site
+
+O Psicólogo Homem é um projeto da [Arranjos Psicologia](https://arranjospsicologia.com.br/), que cuida do site e reúne os participantes. Os atendimentos são de responsabilidade de cada psicólogo.

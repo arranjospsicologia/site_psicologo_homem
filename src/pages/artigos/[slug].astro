@@ -1,7 +1,8 @@
 ---
 /** Artigos: rota por página cadastrada em data/paginas.json (tipo "artigo"). */
 import Base from '../../layouts/Base.astro';
-import BotaoContato from '../../components/BotaoContato.astro';
+import LinkBotao from '../../components/LinkBotao.astro';
+import PedirAjuda from '../../components/PedirAjuda.astro';
 import Pendente from '../../components/Pendente.astro';
 import Icone from '../../components/Icone.astro';
 import ImagemAmbiente from '../../components/ImagemAmbiente.astro';
@@ -94,7 +95,9 @@ const jsonLd = {
       </div>
       <Autoria artigo={p} />
       <aside class="artigo__contato" aria-label="Contato">
-        <BotaoContato contato={contato} rotulo="Conversar com um psicólogo" paginaId={p.id} tipoPagina="artigo" posicionamento="conteudo" />
+        <h2>Quer conversar com um psicólogo homem?</h2>
+        <LinkBotao href="/atendimento-remoto/" rotulo="Encontrar um psicólogo" icone="busca" primario />
+        <PedirAjuda contato={contato} paginaId={p.id} tipoPagina="artigo" />
       </aside>
       <nav class="artigo__outros" aria-labelledby="outros-textos">
         <h2 id="outros-textos">Leia também</h2>
@@ -119,6 +122,8 @@ const jsonLd = {
   .artigo__corpo :global(ul) { padding-left: 1.2em; }
   .artigo__corpo :global(li::marker) { color: var(--ph-cobre); }
   .artigo__contato { max-width: var(--ph-largura-leitura); padding: 24px 0 8px; margin-top: 12px; border-top: 2px solid var(--ph-cobre); }
+  .artigo__contato h2 { font-size: 1.25rem; }
+  .artigo__contato :global(.ajuda) { margin-top: 14px; }
   .artigo__outros { padding-block: 32px 56px; }
   .artigo__outros h2 { font-size: 1.125rem; }
   .artigo__outros h2::before { display: none; }

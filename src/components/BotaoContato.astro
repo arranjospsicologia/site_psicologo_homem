@@ -15,8 +15,10 @@ interface Props {
   posicionamento: 'abertura' | 'perfil' | 'card' | 'conteudo' | 'rodape';
   profissionalId?: string;
   variante?: 'primario' | 'secundario';
+  /** Continuação do rótulo só para leitores de tela (ex.: "para Bernardo"). */
+  complemento?: string;
 }
-const { contato, rotulo, paginaId, tipoPagina, posicionamento, profissionalId, variante = 'primario' } = Astro.props;
+const { contato, rotulo, paginaId, tipoPagina, posicionamento, profissionalId, variante = 'primario', complemento } = Astro.props;
 const pendencia = pendenciaContato(contato);
 const classes = ['botao', variante === 'secundario' && 'botao--secundario'];
 ---
@@ -34,7 +36,7 @@ const classes = ['botao', variante === 'secundario' && 'botao--secundario'];
     data-recipient-id={contato.destinatarioId}
   >
     <Icone nome="conversa" />
-    <span>{rotulo}<span class="visualmente-oculto"> (abre o WhatsApp em nova aba)</span></span>
+    <span>{rotulo}<span class="visualmente-oculto">{complemento && ` ${complemento}`} (abre o WhatsApp em nova aba)</span></span>
   </a>
 ) : (
   <span class="acao-pendente">

@@ -1,21 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
 import Secoes from '../components/Secoes.astro';
-import BotaoContato from '../components/BotaoContato.astro';
 import PainelMarca from '../components/PainelMarca.astro';
 import ImagemAmbiente from '../components/ImagemAmbiente.astro';
-import ApoioAbertura from '../components/ApoioAbertura.astro';
+import EscolhaCidade from '../components/EscolhaCidade.astro';
 import ListaCompacta from '../components/ListaCompacta.astro';
 import ArtigosRecentes from '../components/ArtigosRecentes.astro';
 import { lerDocumento, textoFonte } from '../lib/conteudo';
-import { contatoDaPagina } from '../lib/contatos';
 import { pagina } from '../lib/dados';
 import { urlAbsoluta } from '../lib/caminhos';
 
 const p = pagina('home');
-const faqTitulo = 'Algumas dúvidas antes de começar';
+const faqTitulo = 'Dúvidas antes de marcar';
 const doc = lerDocumento(textoFonte(p.fonte!), { faq: [faqTitulo] });
-const contato = contatoDaPagina('home', 'principal')!;
 const siteUrl = Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site).href : undefined;
 
 // Perguntas frequentes também como dados estruturados (FAQPage).
@@ -38,7 +35,6 @@ const jsonLd = {
       name: 'Psicólogo Homem',
       url: siteUrl,
       logo: urlAbsoluta('/apple-touch-icon.png', Astro.site),
-      parentOrganization: { '@type': 'Organization', name: 'Arranjos Psicologia', url: 'https://arranjospsicologia.com.br/' },
     },
     ...(faq && faq.tipo === 'faq' ? [{
       '@type': 'FAQPage',
@@ -55,35 +51,32 @@ const jsonLd = {
   <div class="inicio">
     <Secoes
       doc={doc}
-      acoes={{
-        'Conversar com um psicólogo': { C: BotaoContato, props: { contato, rotulo: 'Conversar com um psicólogo', paginaId: 'home', tipoPagina: p.tipo, posicionamento: 'abertura' } },
-      }}
       comentarios={[
-        { padrao: /^Componente apoio da abertura/i, C: ApoioAbertura },
-        { padrao: /^Componente lista compacta/i, C: ListaCompacta },
+        { padrao: /^Componente escolha de cidade/i, C: EscolhaCidade, props: { paginaId: 'home', tipoPagina: p.tipo } },
+        { padrao: /^Componente lista compacta/i, C: ListaCompacta, props: { paginaId: 'home', tipoPagina: p.tipo } },
         { padrao: /^Componente artigos recentes/i, C: ArtigosRecentes },
       ]}
       laterais={{
         abertura: p.imagem
-          ? { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true } }
+          ? { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true, soTelaLarga: true } }
           : { C: PainelMarca },
         'mulheres-tambem-nos-procuram': { C: ImagemAmbiente, props: { arquivo: '/imagens/paginas/artigo-para-mulheres.png', variante: 'detalhe' } },
       }}
-      destaque={['conheca-os-profissionais', 'artigos']}
+      destaque={['conheca-os-psicologos', 'para-ler-e-pensar-sobre-ser-homem']}
     />
   </div>
 </Base>
 
 <style>
-  /* Profissionais e artigos usam a largura toda, não a coluna de leitura. */
-  .inicio :global(#conheca-os-profissionais .leitura),
-  .inicio :global(#artigos .leitura) { max-width: none; }
-  .inicio :global(#conheca-os-profissionais .leitura > p),
-  .inicio :global(#artigos .leitura > p:first-of-type) { max-width: var(--ph-largura-leitura); }
-  /* Três pontos para mulheres, lado a lado em telas largas. */
-  .inicio :global(#mulheres-tambem-nos-procuram ul) { list-style: none; padding: 0; display: grid; gap: 16px; margin: 20px 0 24px; }
-  .inicio :global(#mulheres-tambem-nos-procuram li) { margin: 0; padding-top: 10px; border-top: 2px solid var(--ph-cobre); font-size: 0.9375rem; line-height: 1.55; }
-  .inicio :global(#mulheres-tambem-nos-procuram li strong) { display: block; color: var(--ph-azul); font-size: 1rem; margin-bottom: 4px; }
-  @media (min-width: 720px) { .inicio :global(#mulheres-tambem-nos-procuram ul) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .inicio :global(#mulheres-tambem-nos-procuram .ambiente--detalhe) { max-width: none; }
+  /* Psicólogos, passos e artigos usam a largura toda, não a coluna de leitura. */
+  .inicio :global(#conheca-os-psicologos .leitura),
+  .inicio :global(#como-marcar .leitura),
+  .inicio :global(#para-ler-e-pensar-sobre-ser-homem .leitura) { max-width: none; }
+  .inicio :global(#para-ler-e-pensar-sobre-ser-homem .leitura > p:first-of-type) { max-width: var(--ph-largura-leitura); }
+  /* Três passos numerados, lado a lado em telas largas. */
+  .inicio :global(#como-marcar ol) { list-style: none; counter-reset: passo; padding: 0; margin: 0; display: grid; gap: 20px; }
+  .inicio :global(#como-marcar li) { counter-increment: passo; margin: 0; padding-top: 12px; border-top: 2px solid var(--ph-cobre); }
+  .inicio :global(#como-marcar li strong) { display: block; margin-bottom: 4px; font-size: 1.125rem; color: var(--ph-azul); }
+  .inicio :global(#como-marcar li strong::before) { content: counter(passo) '. '; }
+  @media (min-width: 720px) { .inicio :global(#como-marcar ol) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; } }
 </style>

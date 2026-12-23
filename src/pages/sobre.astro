@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Secoes from '../components/Secoes.astro';
-import BotaoContato from '../components/BotaoContato.astro';
+import LinkBotao from '../components/LinkBotao.astro';
+import PedirAjuda from '../components/PedirAjuda.astro';
 import ImagemAmbiente from '../components/ImagemAmbiente.astro';
 import { lerDocumento, textoFonte } from '../lib/conteudo';
 import { contatoDaPagina } from '../lib/contatos';
@@ -14,8 +15,9 @@ const contato = contatoDaPagina('sobre', 'principal')!;
 <Base paginaId="sobre" tipoPagina={p.tipo} imagemOg={p.imagem ? '/og/pagina/sobre.jpg' : undefined}>
   <Secoes
     doc={doc}
-    acoes={{ 'Conversar com um psicólogo': { C: BotaoContato, props: { contato, rotulo: 'Conversar com um psicólogo', paginaId: 'sobre', tipoPagina: p.tipo, posicionamento: 'conteudo' } } }}
-    destaque={['um-projeto-da-arranjos-psicologia', 'como-trabalhamos']}
+    acoes={{ 'Encontrar um psicólogo': { C: LinkBotao, props: { href: '/atendimento-remoto/', rotulo: 'Encontrar um psicólogo', icone: 'busca', primario: true } } }}
+    comentarios={[{ padrao: /^Componente pedir ajuda/i, C: PedirAjuda, props: { contato, paginaId: 'sobre', tipoPagina: p.tipo } }]}
+    destaque={['como-trabalhamos', 'como-a-rede-funciona']}
     laterais={p.imagem ? { abertura: { C: ImagemAmbiente, props: { arquivo: p.imagem, variante: 'abertura', prioridade: true } } } : {}}
   />
 </Base>

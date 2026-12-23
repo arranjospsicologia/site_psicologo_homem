@@ -120,6 +120,18 @@ export function revisorDe(p: Pagina): Profissional | undefined {
   return p.revisor ? profissionais.find((x) => x.id === p.revisor) : undefined;
 }
 
+/**
+ * Página inicial: abre com o texto mais recente sobre masculinidades, o assunto
+ * do site, e segue com os mais recentes, um por tema enquanto houver.
+ */
+export function artigosDaHome(quantidade = 3): Pagina[] {
+  const primeiro = artigos.find((a) => a.tema === 'Masculinidades');
+  const escolhidos = primeiro ? [primeiro] : [];
+  for (const a of artigos) if (!escolhidos.some((x) => x.id === a.id || (x.tema && x.tema === a.tema))) escolhidos.push(a);
+  for (const a of artigos) if (!escolhidos.includes(a)) escolhidos.push(a);
+  return escolhidos.slice(0, quantidade);
+}
+
 /** "29 de outubro de 2026" (data AAAA-MM-DD lida sem fuso). */
 export function dataPorExtenso(iso?: string): string {
   if (!iso) return '';

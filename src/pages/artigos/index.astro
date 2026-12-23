@@ -2,7 +2,8 @@
 /** Índice dos artigos: mais recentes primeiro, com tema, autoria e data. */
 import Base from '../../layouts/Base.astro';
 import CardArtigo from '../../components/CardArtigo.astro';
-import BotaoContato from '../../components/BotaoContato.astro';
+import LinkBotao from '../../components/LinkBotao.astro';
+import PedirAjuda from '../../components/PedirAjuda.astro';
 import { artigos, seoDe, autorDe } from '../../lib/dados';
 import { contatoDaPagina } from '../../lib/contatos';
 import { urlAbsoluta } from '../../lib/caminhos';
@@ -85,11 +86,12 @@ const jsonLd = {
 
   <section class="secao secao--pedra" aria-labelledby="t-conversar">
     <div class="recipiente leitura">
-      <h2 id="t-conversar">Quer conversar com um psicólogo?</h2>
-      <p>Fale com a gente pelo WhatsApp. Ajudamos você a encontrar o profissional certo.</p>
+      <h2 id="t-conversar">Quer conversar com um psicólogo homem?</h2>
+      <p>Escolha pela cidade ou pelo atendimento online e mande uma mensagem direto para ele.</p>
       <div class="acoes">
-        <BotaoContato contato={contato} rotulo="Conversar com um psicólogo" paginaId="artigos" tipoPagina="indice" posicionamento="conteudo" />
+        <LinkBotao href="/atendimento-remoto/" rotulo="Encontrar um psicólogo" icone="busca" primario />
       </div>
+      <PedirAjuda contato={contato} paginaId="artigos" tipoPagina="indice" />
     </div>
   </section>
 </Base>
