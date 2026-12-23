@@ -14,6 +14,7 @@ interface Props { limite?: number }
 const { limite = 8 } = Astro.props;
 const modalidades = (p: (typeof profissionais)[number]) =>
   textoModalidades([...new Set(p.servicos.flatMap((o) => o.modalidades))] as Modalidade[]);
+const todosOnline = profissionais.every((p) => p.servicos.some((o) => o.modalidades.includes('online')));
 const total = profissionais.length;
 const estados = new Set(profissionais.map((p) => p.uf)).size;
 ---
@@ -37,7 +38,7 @@ const estados = new Set(profissionais.map((p) => p.uf)).size;
       <Icone nome="profissionais" />
       {total > limite ? `Ver todos os ${total} profissionais` : 'Ver todos e filtrar por cidade e serviço'}
     </a>
-    <p class="compacta__resumo">{total} psicólogos em {estados} {estados === 1 ? 'estado' : 'estados'}, todos com atendimento online.</p>
+    <p class="compacta__resumo">{total} psicólogos em {estados} {estados === 1 ? 'estado' : 'estados'}{todosOnline && ', todos com atendimento online'}.</p>
   </div>
 </div>
 

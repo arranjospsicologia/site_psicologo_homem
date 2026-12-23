@@ -8,6 +8,7 @@ Redigidos em 2 de novembro de 2026, conforme o escopo do item 1 da lista de pend
 | Sobre Nós | [sobre.md](sobre.md) | Intenção do projeto, preferência, vínculo, ACP e autonomia |
 | Vitória–ES | [vitoria-es.md](vitoria-es.md) | Apresentação de Bernardo, endereço, convites de contato e redes |
 | São Paulo–SP | [sao-paulo-sp.md](sao-paulo-sp.md) | Apresentação de Raphael e convites de contato, redes e localização |
+| Aracaju–SE | [aracaju-se.md](aracaju-se.md) | Apresentação de Klécio e convites de contato, redes e localização |
 | Campo Grande–MS | [campo-grande-ms.md](campo-grande-ms.md) | Apresentação de Leandro e convites de contato, redes e localização |
 | Atendimento Remoto | [atendimento-remoto.md](atendimento-remoto.md) | Apresentação nacional, filtros por localização e serviço, escolha e início do atendimento |
 | Cards | [cards-profissionais.md](componentes/cards-profissionais.md) | Descrições, chamadas e microtextos dos estados da listagem |

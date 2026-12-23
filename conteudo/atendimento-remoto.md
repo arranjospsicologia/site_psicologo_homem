@@ -24,7 +24,7 @@ Todos · Online · Presencial
 
 **Cidade do profissional**
 
-Todos · Vitória–ES · São Paulo–SP · Campo Grande–MS
+Todos · Vitória–ES · São Paulo–SP · Campo Grande–MS · Aracaju–SE
 
 O filtro indica a cidade do profissional. Você pode procurar atendimento online mesmo morando em outra região do Brasil.
 

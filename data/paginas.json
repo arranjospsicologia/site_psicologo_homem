@@ -1,6 +1,6 @@
 {
   "status": "implementado",
-  "paginas_conteudo": 11,
+  "paginas_conteudo": 12,
   "paginas_apoio": 1,
   "paginas": [
     {
@@ -66,6 +66,18 @@
       "texto_atualizado_em": "2026-12-16"
     },
     {
+      "id": "aracaju",
+      "titulo": "Psicólogo homem em Aracaju–SE",
+      "url": "/aracaju-se/",
+      "tipo": "local",
+      "profissional": "klecio",
+      "conteudo_status": "redigido_para_revisao",
+      "contato_principal": "klecio",
+      "whatsapp_flutuante": "klecio",
+      "fonte": "conteudo/aracaju-se.md",
+      "texto_atualizado_em": "2026-12-23"
+    },
+    {
       "id": "remoto",
       "titulo": "Atendimento Remoto",
       "url": "/atendimento-remoto/",
@@ -75,7 +87,8 @@
       "contatos_cards": [
         "bernardo",
         "raphael",
-        "leandro"
+        "leandro",
+        "klecio"
       ],
       "whatsapp_flutuante": null,
       "fonte": "conteudo/atendimento-remoto.md",

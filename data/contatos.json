@@ -25,6 +25,12 @@
       "numero_internacional": "5567992619987",
       "fonte_numero": "https://leandrononato.com.br/",
       "status_numero": "localizado_no_site_do_profissional_a_confirmar"
+    },
+    "klecio": {
+      "nome_saudacao": "Klécio",
+      "numero_internacional": "557991030400",
+      "fonte_numero": "Enviado pelo usuário em 2026-12-23 como 55 79 9103-0400",
+      "status_numero": "a_confirmar: oito dígitos depois do DDD, pode faltar o 9"
     }
   },
   "mensagens": {
@@ -47,7 +53,9 @@
     "campogrande": "Olá, Leandro! Vim pela sua página de Campo Grande no Psicólogo Homem e queria saber sobre o atendimento presencial.",
     "remoto-leandro": "Olá, Leandro! Encontrei seu perfil na página de atendimento remoto do Psicólogo Homem e queria saber sobre terapia online.",
     "artigos": "Olá! Li os artigos do Psicólogo Homem e gostaria de ajuda para encontrar um psicólogo.",
-    "remoto-ajuda": "Olá! Vi a lista de profissionais do Psicólogo Homem e gostaria de ajuda para escolher um psicólogo."
+    "remoto-ajuda": "Olá! Vi a lista de profissionais do Psicólogo Homem e gostaria de ajuda para escolher um psicólogo.",
+    "aracaju": "Olá, Klécio! Vim pela sua página de Aracaju no Psicólogo Homem e queria saber sobre o atendimento presencial.",
+    "remoto-klecio": "Olá, Klécio! Encontrei seu perfil na lista de profissionais do Psicólogo Homem e queria saber sobre o atendimento."
   },
   "paginas": {
     "home": {
@@ -100,6 +108,16 @@
         "mensagem": "campogrande"
       }
     },
+    "aracaju": {
+      "principal": {
+        "destinatario": "klecio",
+        "mensagem": "aracaju"
+      },
+      "flutuante": {
+        "destinatario": "klecio",
+        "mensagem": "aracaju"
+      }
+    },
     "remoto": {
       "principal": {
         "destinatario": "arranjos",
@@ -118,6 +136,10 @@
         "leandro": {
           "destinatario": "leandro",
           "mensagem": "remoto-leandro"
+        },
+        "klecio": {
+          "destinatario": "klecio",
+          "mensagem": "remoto-klecio"
         }
       }
     },

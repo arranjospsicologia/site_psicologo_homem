@@ -99,6 +99,10 @@
           {
             "valor": "campo-grande-ms",
             "rotulo": "Campo Grande–MS"
+          },
+          {
+            "valor": "aracaju-se",
+            "rotulo": "Aracaju–SE"
           }
         ],
         "opcoes_dinamicas": "Cidades dos cadastros confirmados incluídos na listagem"
@@ -337,6 +341,41 @@
       ],
       "experiencia_fonte": "Tempo de consultório: Doctoralia (consultado em 2026-12-16). Coletivo MASSA: confirmado pelo usuário em 2026-12-16",
       "endereco_status": "CEP 79040-043 (Doctoralia), definido pelo usuário em 2026-12-22"
+    },
+    {
+      "id": "klecio",
+      "nome_exibicao": "Klécio Barbosa",
+      "foto": "/imagens/profissionais/klecio-barbosa-psicologo-homem-aracaju-se.png",
+      "foto_alt": "Klécio Barbosa, psicólogo em Aracaju, SE",
+      "foto_uso": "enviada_pelo_usuario_2026-12-23",
+      "cidade": "Aracaju",
+      "uf": "SE",
+      "pagina_local": "/aracaju-se/",
+      "contato": "klecio",
+      "abordagem": "Abordagem Centrada na Pessoa",
+      "abordagem_status": "a_confirmar: o texto recebido cita facilitação de atividades em ACP; a prática orientada pela ACP é requisito do grupo",
+      "cadastro_detalhado": "parcial",
+      "servicos": [],
+      "servicos_status": "a_informar",
+      "foto_aviso_publico": false,
+      "crp": "19/4639",
+      "nome_registro": "Klécio Barbosa da Silva Assis",
+      "formacao": [
+        "Graduação em Psicologia pela Universidade Federal de Sergipe"
+      ],
+      "experiencia": [
+        "Participação no Grupo de Trabalho em Psicologia e Relações Interétnicas do CRP-19, de 2018 a 2020",
+        "Facilitação de atividades de letramento racial e sobre a Abordagem Centrada na Pessoa",
+        "Participação em debates públicos sobre saúde mental da população negra",
+        "Experiência na área hospitalar e em psicologia escolar e educacional, com ênfase em educação inclusiva e juventudes",
+        "Trabalho voluntário com juventudes, em formação e desenvolvimento de lideranças, de 2013 a 2020"
+      ],
+      "experiencia_fonte": "Textos enviados pelo usuário em 2026-12-23 e https://www.escavador.com/sobre/4172506/klecio-barbosa-da-silva-assis. O trabalho voluntário foi na Pastoral da Juventude da Arquidiocese de Aracaju; o nome ficou fora da página até decisão do usuário.",
+      "endereco_presencial": null,
+      "endereco_status": "a_informar",
+      "redes": [],
+      "redes_status": "a_informar; LinkedIn desatualizado, segundo o usuário: https://www.linkedin.com/in/kl%C3%A9cio-barbosa/",
+      "fonte_cadastro": "Textos, foto e telefone enviados pelo usuário em 2026-12-23; atendimento em Aracaju confirmado por ele na mesma data"
     }
   ],
   "conteudo_paginas": {
@@ -345,7 +384,8 @@
     "vitoria": "conteudo/vitoria-es.md",
     "saopaulo": "conteudo/sao-paulo-sp.md",
     "remoto": "conteudo/atendimento-remoto.md",
-    "campogrande": "conteudo/campo-grande-ms.md"
+    "campogrande": "conteudo/campo-grande-ms.md",
+    "aracaju": "conteudo/aracaju-se.md"
   },
   "manual_desenvolvimento": "MANUAL-CRIACAO-DO-SITE.md",
   "design": {
@@ -428,6 +468,9 @@
     "campos_atuais": [
       "raphael.whatsapp (botões do perfil e do card)",
       "raphael.experiencia (perfil)",
+      "klecio.servicos (perfil e card)",
+      "klecio.endereco_presencial (perfil)",
+      "klecio.redes (perfil e card)",
       "privacidade: data de publicação da política"
     ],
     "conferir_sem_placeholder": [

@@ -61,6 +61,25 @@ Formado em Psicologia pela UFMS, com formação em psicoterapia clínica na Abor
 
 [Ver perfil e experiência de Leandro](/campo-grande-ms/)
 
+## Klécio Barbosa
+
+**Klécio Barbosa da Silva Assis · Psicólogo · CRP 19/4639**  
+Aracaju–SE
+
+Formado em Psicologia pela UFS, com atuação voltada a relações étnico-raciais, gênero e sexualidade. Integrou o Grupo de Trabalho em Psicologia e Relações Interétnicas do CRP-19. Um espaço para falar da sua história, das suas relações e do que você vive, com respeito ao seu ritmo.
+
+<!-- Campo visível do card: Serviços oferecidos. Renderizar as ofertas confirmadas em profissionais.klecio.servicos com rótulos de data/servicos.json e modalidade online/presencial de cada uma. Aguardar confirmação do cadastro; não publicar este comentário nem preencher serviços por suposição. -->
+
+**Conversar com Klécio**
+
+<!-- Botão principal do card: remoto.cards.klecio, em data/contatos.json. -->
+
+**Redes sociais**
+
+<!-- Link secundário: redes confirmadas de Klécio no cadastro. -->
+
+[Ver perfil e experiência de Klécio](/aracaju-se/)
+
 <!-- Microtextos de interface: aplicar as entradas abaixo ao estado correspondente, sem renderizá-las como um bloco adicional de conteúdo. -->
 
 ## Textos dos estados da listagem

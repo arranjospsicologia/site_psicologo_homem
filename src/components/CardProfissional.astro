@@ -13,6 +13,7 @@ import { url } from '../lib/caminhos';
 interface Props { profissional: Profissional; descricao?: string; rotuloServicos: string }
 const { profissional: p, descricao, rotuloServicos } = Astro.props;
 const ofertas = p.servicos.map((o) => `${o.servico_id}:${o.modalidades.join(',')}`).join(' ');
+const temOnline = p.servicos.some((o) => o.modalidades.includes('online'));
 const rotuloLocal = `Ver perfil e experiência de ${p.nome_exibicao.split(' ')[0]}`;
 ---
 <li class="card" data-card data-id={p.id} data-localizacao={idLocalizacao(p)} data-ofertas={ofertas}>
@@ -24,7 +25,7 @@ const rotuloLocal = `Ver perfil e experiência de ${p.nome_exibicao.split(' ')[0
         {p.nome_registro && p.nome_registro !== p.nome_exibicao && <span class="card__nome-completo">{p.nome_registro}</span>}
         Psicólogo · {p.crp ? `CRP ${p.crp}` : <Pendente descricao={`CRP de ${p.nome_exibicao}`} />}
       </p>
-      <p class="card__local"><Icone nome="localizacao" classe="ph-icon--p" />{cidadeUf(p)} · Atendimento online</p>
+      <p class="card__local"><Icone nome="localizacao" classe="ph-icon--p" />{cidadeUf(p)}{temOnline && ' · Atendimento online'}</p>
     </div>
     <div class="card__texto">
       {descricao ? <Fragment set:html={descricao} /> : <p><Pendente descricao={`Descrição de ${p.nome_exibicao}`} /></p>}
