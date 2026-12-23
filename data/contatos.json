@@ -28,9 +28,9 @@
     },
     "klecio": {
       "nome_saudacao": "Klécio",
-      "numero_internacional": "557991030400",
+      "numero_internacional": "5579991030400",
       "fonte_numero": "Enviado pelo usuário em 2026-12-23 como 55 79 9103-0400",
-      "status_numero": "a_confirmar: oito dígitos depois do DDD, pode faltar o 9"
+      "status_numero": "confirmado_pelo_usuario_2026-12-23, com o 9 acrescentado"
     }
   },
   "mensagens": {

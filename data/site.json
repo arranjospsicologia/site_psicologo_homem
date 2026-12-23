@@ -353,10 +353,18 @@
       "pagina_local": "/aracaju-se/",
       "contato": "klecio",
       "abordagem": "Abordagem Centrada na Pessoa",
-      "abordagem_status": "a_confirmar: o texto recebido cita facilitação de atividades em ACP; a prática orientada pela ACP é requisito do grupo",
+      "abordagem_status": "confirmado_pelo_usuario_2026-12-23",
       "cadastro_detalhado": "parcial",
-      "servicos": [],
-      "servicos_status": "a_informar",
+      "servicos": [
+        {
+          "servico_id": "psicoterapia-individual",
+          "modalidades": [
+            "online",
+            "presencial"
+          ]
+        }
+      ],
+      "servicos_status": "confirmado_pelo_usuario_2026-12-23",
       "foto_aviso_publico": false,
       "crp": "19/4639",
       "nome_registro": "Klécio Barbosa da Silva Assis",
@@ -364,13 +372,14 @@
         "Graduação em Psicologia pela Universidade Federal de Sergipe"
       ],
       "experiencia": [
+        "Atendimento em Libras (Língua Brasileira de Sinais)",
         "Participação no Grupo de Trabalho em Psicologia e Relações Interétnicas do CRP-19, de 2018 a 2020",
         "Facilitação de atividades de letramento racial e sobre a Abordagem Centrada na Pessoa",
         "Participação em debates públicos sobre saúde mental da população negra",
         "Experiência na área hospitalar e em psicologia escolar e educacional, com ênfase em educação inclusiva e juventudes",
         "Trabalho voluntário com juventudes, em formação e desenvolvimento de lideranças, de 2013 a 2020"
       ],
-      "experiencia_fonte": "Textos enviados pelo usuário em 2026-12-23 e https://www.escavador.com/sobre/4172506/klecio-barbosa-da-silva-assis. O trabalho voluntário foi na Pastoral da Juventude da Arquidiocese de Aracaju; o nome ficou fora da página até decisão do usuário.",
+      "experiencia_fonte": "Textos enviados pelo usuário em 2026-12-23 e https://www.escavador.com/sobre/4172506/klecio-barbosa-da-silva-assis. O trabalho voluntário foi na Pastoral da Juventude da Arquidiocese de Aracaju; o nome ficou fora da página até decisão do usuário. Atendimento em Libras: informado pelo usuário em 2026-12-23.",
       "endereco_presencial": null,
       "endereco_status": "a_informar",
       "redes": [],
@@ -468,7 +477,6 @@
     "campos_atuais": [
       "raphael.whatsapp (botões do perfil e do card)",
       "raphael.experiencia (perfil)",
-      "klecio.servicos (perfil e card)",
       "klecio.endereco_presencial (perfil)",
       "klecio.redes (perfil e card)",
       "privacidade: data de publicação da política"

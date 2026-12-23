@@ -26,6 +26,8 @@ Se você procura um psicólogo homem em Aracaju, conheça **Klécio Barbosa**. O
 
 Klécio é psicólogo em Aracaju, formado pela Universidade Federal de Sergipe, com atuação voltada a relações étnico-raciais, gênero e sexualidade. De 2018 a 2020, integrou o Grupo de Trabalho em Psicologia e Relações Interétnicas do Conselho Regional de Psicologia de Sergipe, e já participou de debates públicos sobre a saúde mental da população negra.
 
+Klécio também atende em **Libras**, a Língua Brasileira de Sinais.
+
 Raça, gênero e sexualidade fazem parte da maneira como cada pessoa vive e é vista pelos outros. Na terapia, você pode falar dessas experiências, das suas relações e do que mais for importante para você, no seu ritmo e com as suas palavras.
 
 <!-- Componente perfil: experiência, formação, abordagem e registro do cadastro de Klécio em data/site.json. -->
@@ -48,7 +50,7 @@ Para saber sobre os horários e combinar seu atendimento presencial, converse co
 
 ## Para começar
 
-Escreva para Klécio para saber sobre horários e funcionamento das sessões.
+Escreva para Klécio para saber sobre horários e funcionamento das sessões individuais, presenciais ou online, em português ou em Libras.
 
 **Conversar com Klécio**
 
