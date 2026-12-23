@@ -15,7 +15,7 @@ const rotulo = prof
 const complemento = prof ? ` ${contato?.destinatarioId === prof.contato ? 'para' : 'sobre'} ${prof.nome_exibicao}` : '';
 ---
 {contato?.href && (
-  <aside class="flutuante__regiao" aria-label="Contato rápido">
+  <aside class="flutuante__regiao" aria-label="Contato pelo WhatsApp">
   <a
     class="flutuante"
     href={contato.href}

@@ -18,7 +18,7 @@ Escolha com quem quer conversar e mande uma mensagem direto para ele. Online, vo
 
 ## Prefere ajuda para escolher?
 
-Mande uma mensagem dizendo sua cidade ou se prefere atendimento online. Quem responde é um dos psicólogos da rede, que apresenta as opções para você escolher. Não é preciso contar o motivo da procura.
+Mande uma mensagem dizendo sua cidade ou se prefere atendimento online. Quem responde é um dos psicólogos da rede, que apresenta as opções para você escolher. A resposta pode demorar, porque ele também atende. Se preferir, escreva direto para um dos psicólogos da lista. Não é preciso contar o motivo da procura.
 
 **Pedir ajuda para escolher**
 
