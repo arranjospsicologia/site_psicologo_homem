@@ -28,7 +28,7 @@ const rotuloLocal = `Ver a página de ${p.nome_exibicao.split(' ')[0]}`;
       <p class="card__local"><Icone nome="localizacao" classe="ph-icon--p" />{cidadeUf(p)}{temOnline && ' · Atendimento online'}</p>
     </div>
     <div class="card__contato">
-      <BotaoContato contato={contatoDoCard(p.id)} rotulo={`Mandar mensagem para ${p.nome_exibicao.split(' ')[0]}`} paginaId="remoto" tipoPagina="diretorio" posicionamento="card" profissionalId={p.id} />
+      <BotaoContato contato={contatoDoCard(p.id)} rotulo="Mandar mensagem" complemento={`para ${p.nome_exibicao}`} paginaId="remoto" tipoPagina="diretorio" posicionamento="card" profissionalId={p.id} />
     </div>
     <div class="card__texto">
       {descricao ? <Fragment set:html={descricao} /> : <p><Pendente descricao={`Descrição de ${p.nome_exibicao}`} /></p>}
