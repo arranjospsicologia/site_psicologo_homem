@@ -4,7 +4,7 @@ Redigidos em 2 de novembro de 2026, conforme o escopo do item 1 da lista de pend
 
 | Página ou componente | Arquivo | Conteúdo |
 |---|---|---|
-| Home | [home.md](home.md) | Escolha por cidade ou online, psicólogos com contato direto, passos para marcar, artigos e FAQ |
+| Home | [home.md](home.md) | Botão para a busca por cidade ou online, psicólogos com contato direto, passos para marcar, artigos e FAQ |
 | Sobre Nós | [sobre.md](sobre.md) | Intenção do projeto, preferência, vínculo, ACP e autonomia |
 | Vitória–ES | [vitoria-es.md](vitoria-es.md) | Apresentação de Bernardo, endereço, convites de contato e redes |
 | São Paulo–SP | [sao-paulo-sp.md](sao-paulo-sp.md) | Apresentação de Raphael e convites de contato, redes e localização |

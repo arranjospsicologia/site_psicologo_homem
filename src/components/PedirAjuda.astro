@@ -16,11 +16,12 @@ const { contato, paginaId, tipoPagina, posicionamento = 'conteudo' } = Astro.pro
       data-page-type={tipoPagina}
       data-placement={posicionamento}
       data-recipient-id={contato.destinatarioId}
-    >Peça ajuda pelo WhatsApp<span class="visualmente-oculto"> (abre em nova aba)</span></a>. Quem responde é um dos psicólogos da rede, quando estiver disponível.
+    >Peça ajuda pelo WhatsApp<span class="visualmente-oculto"> (abre em nova aba)</span></a>. <span class="ajuda__quem">Um psicólogo da rede responde quando puder.</span>
   </p>
 )}
 
 <style>
   .ajuda { margin: 0; font-size: 0.9375rem; color: var(--ph-cinza); }
   .ajuda a { font-weight: 600; }
+  .ajuda__quem { display: block; }
 </style>

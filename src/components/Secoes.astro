@@ -61,6 +61,8 @@ const idDe = (s: Secao, i: number) => (i === 0 ? 'abertura' : s.id ?? `secao-${i
   .abertura__grade { display: grid; gap: 32px; }
   .secao__grade { display: grid; gap: 28px; }
   .secao__lateral { max-width: 360px; }
+  /* Imagem que só aparece em tela larga não deixa espaço vazio no celular. */
+  @media (max-width: 899px) { .abertura__lateral:has(> :global(.ambiente--so-larga)) { display: none; } }
   @media (min-width: 900px) {
     .abertura--lateral .abertura__grade { grid-template-columns: minmax(0, 1fr) 380px; align-items: center; gap: 64px; }
     .secao__grade { grid-template-columns: 340px minmax(0, 1fr); gap: 56px; align-items: start; }

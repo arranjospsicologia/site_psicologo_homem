@@ -3,16 +3,19 @@ import Base from '../layouts/Base.astro';
 import Secoes from '../components/Secoes.astro';
 import PainelMarca from '../components/PainelMarca.astro';
 import ImagemAmbiente from '../components/ImagemAmbiente.astro';
-import EscolhaCidade from '../components/EscolhaCidade.astro';
+import LinkBotao from '../components/LinkBotao.astro';
+import PedirAjuda from '../components/PedirAjuda.astro';
 import ListaCompacta from '../components/ListaCompacta.astro';
 import ArtigosRecentes from '../components/ArtigosRecentes.astro';
 import { lerDocumento, textoFonte } from '../lib/conteudo';
+import { contatoDaPagina } from '../lib/contatos';
 import { pagina } from '../lib/dados';
 import { urlAbsoluta } from '../lib/caminhos';
 
 const p = pagina('home');
 const faqTitulo = 'Dúvidas antes de marcar';
 const doc = lerDocumento(textoFonte(p.fonte!), { faq: [faqTitulo] });
+const contato = contatoDaPagina('home', 'principal')!;
 const siteUrl = Astro.site ? new URL(import.meta.env.BASE_URL, Astro.site).href : undefined;
 
 // Perguntas frequentes também como dados estruturados (FAQPage).
@@ -51,8 +54,9 @@ const jsonLd = {
   <div class="inicio">
     <Secoes
       doc={doc}
+      acoes={{ 'Encontrar um psicólogo': { C: LinkBotao, props: { href: '/atendimento-remoto/#escolha-com-quem-conversar', rotulo: 'Encontrar um psicólogo', icone: 'busca', primario: true } } }}
       comentarios={[
-        { padrao: /^Componente escolha de cidade/i, C: EscolhaCidade, props: { paginaId: 'home', tipoPagina: p.tipo } },
+        { padrao: /^Componente pedir ajuda/i, C: PedirAjuda, props: { contato, paginaId: 'home', tipoPagina: p.tipo, posicionamento: 'abertura' } },
         { padrao: /^Componente lista compacta/i, C: ListaCompacta, props: { paginaId: 'home', tipoPagina: p.tipo } },
         { padrao: /^Componente artigos recentes/i, C: ArtigosRecentes },
       ]}
@@ -68,6 +72,8 @@ const jsonLd = {
 </Base>
 
 <style>
+  /* Abertura: linhas parelhas no texto e respiro antes do botão. */
+  .inicio :global(.abertura__texto > p:first-of-type) { text-wrap: balance; margin-bottom: 28px; }
   /* Psicólogos, passos e artigos usam a largura toda, não a coluna de leitura. */
   .inicio :global(#conheca-os-psicologos .leitura),
   .inicio :global(#como-marcar .leitura),

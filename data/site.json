@@ -86,7 +86,7 @@
         "opcoes_iniciais": [
           {
             "valor": "todos",
-            "rotulo": "Todos"
+            "rotulo": "Todas as cidades"
           },
           {
             "valor": "vitoria-es",

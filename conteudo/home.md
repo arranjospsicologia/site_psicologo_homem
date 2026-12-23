@@ -7,11 +7,13 @@ cta_principal: home.principal
 whatsapp_flutuante: home.flutuante
 ---
 
-# Encontre um psicólogo homem perto de você ou online
+# Encontre um psicólogo&nbsp;homem perto&nbsp;de&nbsp;você ou&nbsp;online
 
-Somos uma rede de psicólogos homens, para homens e mulheres. Escolha onde quer ser atendido, mande uma mensagem e marque um horário.
+Somos uma rede de psicólogos homens em várias cidades do Brasil e online, para homens e mulheres. Mande uma mensagem e marque um horário.
 
-<!-- Componente escolha de cidade: um link por cidade com psicólogo cadastrado, em ordem alfabética, e um para o atendimento online. Abaixo, em segundo plano, o pedido de ajuda para escolher (home.principal, em data/contatos.json). -->
+**Encontrar um psicólogo**
+
+<!-- Componente pedir ajuda: home.principal, em data/contatos.json. -->
 
 ## Conheça os psicólogos
 
