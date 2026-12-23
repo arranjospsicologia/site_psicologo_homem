@@ -61,4 +61,4 @@ Você pode escolher pela cidade, pelo atendimento online ou pelo serviço que pr
 
 ## Quem organiza o site
 
-O Psicólogo Homem é um projeto da [Arranjos Psicologia](https://arranjospsicologia.com.br/), que cuida do site e reúne os participantes. Os atendimentos são de responsabilidade de cada psicólogo.
+O Psicólogo Homem é um projeto da [Arranjos Psicologia](https://arranjospsicologia.com.br/) (CRP 16/PJ-501), que cuida do site e reúne os participantes. Os atendimentos são de responsabilidade de cada psicólogo.
